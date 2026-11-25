@@ -132,3 +132,43 @@ def evidence_problems(out: AnnotatorOutput, turn: Turn) -> list[str]:
 def annotator_json_schema() -> dict:
     """JSON schema to pass as Ollama's `format` argument."""
     return AnnotatorOutput.model_json_schema()
+
+
+def repair(data: dict) -> dict:
+    """Deterministic fixes for common model slips, applied before validation.
+
+    - duplicate codes: keep the first
+    - NONE combined with other codes: drop NONE (the substantive codes win)
+    - primary_code missing from labels: use the first remaining code
+    Every fix is recorded in `notes` so repaired labels can be audited:
+      jq 'select(.notes | contains("auto-repaired"))' data/out/labels.jsonl
+    """
+    labels = data.get("labels")
+    if not isinstance(labels, list):
+        return data
+    fixes: list[str] = []
+
+    seen: set = set()
+    kept = []
+    for lab in labels:
+        code = lab.get("code") if isinstance(lab, dict) else None
+        if code in seen:
+            fixes.append(f"dropped duplicate {code}")
+            continue
+        seen.add(code)
+        kept.append(lab)
+
+    if len(kept) > 1 and any(isinstance(l, dict) and l.get("code") == "NONE" for l in kept):
+        kept = [l for l in kept if not (isinstance(l, dict) and l.get("code") == "NONE")]
+        fixes.append("dropped NONE alongside other codes")
+
+    data["labels"] = kept
+    codes = [l.get("code") for l in kept if isinstance(l, dict)]
+    if codes and data.get("primary_code") not in codes:
+        fixes.append(f"primary_code {data.get('primary_code')!r} -> {codes[0]!r}")
+        data["primary_code"] = codes[0]
+
+    if fixes:
+        note = (data.get("notes") or "").strip()
+        data["notes"] = f"{note} [auto-repaired: {'; '.join(fixes)}]".strip()
+    return data

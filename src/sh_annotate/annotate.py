@@ -20,7 +20,17 @@ from .schema import (
     UtteranceLabel,
     annotator_json_schema,
     evidence_problems,
+    repair,
 )
+
+
+def short_error(e: Exception) -> str:
+    """Compact error text for the retry prompt (no URLs, no input dumps)."""
+    if isinstance(e, ValidationError):
+        return "; ".join(
+            f"{'.'.join(map(str, x['loc'])) or 'output'}: {x['msg']}" for x in e.errors()
+        )
+    return str(e)
 
 
 def load_turns(path: Path) -> list[Turn]:
@@ -64,13 +74,13 @@ def annotate_turn(
         )
         raw = resp.message.content
         try:
-            out = AnnotatorOutput.model_validate_json(raw)
+            out = AnnotatorOutput.model_validate(repair(json.loads(raw)))
             problems = evidence_problems(out, turn)
             if not problems:
                 return out
             err = "; ".join(problems)
-        except ValidationError as e:
-            err = str(e)
+        except ValueError as e:  # includes JSONDecodeError and ValidationError
+            err = short_error(e)
         messages += [
             {"role": "assistant", "content": raw},
             {
@@ -99,7 +109,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("input", type=Path, help="JSONL of turns")
     ap.add_argument("--model", default="qwen2.5:7b")
-    ap.add_argument("--prompt", type=Path, default=Path("prompts/system.md"))
+    ap.add_argument("--prompt", type=Path, default=Path("prompts/annotator.md"))
     ap.add_argument("--out", type=Path, default=Path("data/out/labels.jsonl"))
     ap.add_argument("--context-turns", type=int, default=6)
     ap.add_argument("--num-ctx", type=int, default=8192)
@@ -113,6 +123,21 @@ def main() -> None:
     errors_path = args.out.with_suffix(".errors.jsonl")
     done = done_keys(args.out)
     client = ollama.Client()  # honors OLLAMA_HOST
+
+    # Preflight: fail fast with a clear message instead of logging one error per turn.
+    try:
+        client.show(args.model)
+    except ConnectionError:
+        sys.exit("Cannot reach Ollama. Start it with: ollama-up")
+    except ollama.ResponseError as e:
+        if e.status_code == 404:
+            installed = [m.model for m in client.list().models]
+            sys.exit(
+                f"Model '{args.model}' is not installed.\n"
+                f"Pull it with: ollama pull {args.model}\n"
+                f"Installed models: {', '.join(installed) or '(none)'}"
+            )
+        raise
 
     history: dict[str, list[Turn]] = {}
     n_ok = n_err = n_skip = 0
@@ -141,6 +166,16 @@ def main() -> None:
                 fout.write(record.model_dump_json() + "\n")
                 fout.flush()
                 n_ok += 1
+            except ConnectionError:
+                raise  # server went away: stop, don't log every remaining turn
+            except ollama.ResponseError as e:
+                if e.status_code == 404:
+                    raise  # model vanished mid-run
+                ferr.write(json.dumps({"session_id": turn.session_id,
+                                       "turn_id": turn.turn_id,
+                                       "error": str(e)[:500]}) + "\n")
+                ferr.flush()
+                n_err += 1
             except Exception as e:  # keep going; inspect the errors file later
                 ferr.write(
                     json.dumps(

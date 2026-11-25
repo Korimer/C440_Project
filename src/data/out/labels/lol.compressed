@@ -1,0 +1,44 @@
+{"session_id":"Game10","turn_id":"wx_00001","speaker":"UNKNOWN","text":"Next","start":0.062,"end":0.206,"speaker_candidates":[],"source_ids":["wx_00001"]}
+{"session_id":"Game10","turn_id":"wx_00002","speaker":"SPEAKER_02","text":"one.","start":0.329,"end":0.453,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00002"]}
+{"session_id":"Game10","turn_id":"wx_00003","speaker":"UNKNOWN","text":"Let's go.","start":0.474,"end":0.679,"speaker_candidates":["SPEAKER_00","SPEAKER_02"],"source_ids":["wx_00003"]}
+{"session_id":"Game10","turn_id":"wx_00004","speaker":"UNKNOWN","text":"All right. There's a new rule.","start":6.504,"end":8.052,"speaker_candidates":[],"source_ids":["wx_00004"]}
+{"session_id":"Game10","turn_id":"wx_00005","speaker":"SPEAKER_05","text":"Everybody can only speak in Korean.","start":8.113,"end":9.259,"speaker_candidates":["SPEAKER_05"],"source_ids":["wx_00005"]}
+{"session_id":"Game10","turn_id":"wx_00006","speaker":"SPEAKER_05","text":"I just don't","start":11.147,"end":11.96,"speaker_candidates":["SPEAKER_05"],"source_ids":["wx_00006"]}
+{"session_id":"Game10","turn_id":"wx_00007","speaker":"UNKNOWN","text":"know.","start":11.98,"end":12.08,"speaker_candidates":["SPEAKER_01","SPEAKER_05"],"source_ids":["wx_00007"]}
+{"session_id":"Game10","turn_id":"wx_00008","speaker":"UNKNOWN","text":"In Korean, it's banana. Who knows? Yeah, it's like","start":27.341,"end":29.689,"speaker_candidates":["SPEAKER_01","SPEAKER_04"],"source_ids":["wx_00008","wx_00009"]}
+{"session_id":"Game10","turn_id":"wx_00010","speaker":"SPEAKER_04","text":"the Korean word is the regular sound. These are not mine.","start":30.13,"end":32.498,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00010","wx_00011"]}
+{"session_id":"Game10","turn_id":"wx_00012","speaker":"UNKNOWN","text":"Nice. And it","start":32.579,"end":34.646,"speaker_candidates":["SPEAKER_04","SPEAKER_05"],"source_ids":["wx_00012","wx_00013"]}
+{"session_id":"Game10","turn_id":"wx_00014","speaker":"SPEAKER_05","text":"means the same thing.","start":34.686,"end":35.391,"speaker_candidates":["SPEAKER_05"],"source_ids":["wx_00014"]}
+{"session_id":"Game10","turn_id":"wx_00015","speaker":"UNKNOWN","text":"Four is there.","start":35.855,"end":36.298,"speaker_candidates":["SPEAKER_00","SPEAKER_04","SPEAKER_05"],"source_ids":["wx_00015","wx_00016"]}
+{"session_id":"Game10","turn_id":"wx_00017","speaker":"UNKNOWN","text":"Two is there. Yeah, the sound did not fit.","start":39.441,"end":42.124,"speaker_candidates":["SPEAKER_00","SPEAKER_02","SPEAKER_04","SPEAKER_05"],"source_ids":["wx_00017","wx_00018","wx_00019","wx_00020","wx_00021"]}
+{"session_id":"Game10","turn_id":"wx_00022","speaker":"SPEAKER_05","text":"Yeah, very flat.","start":42.305,"end":43.286,"speaker_candidates":["SPEAKER_05"],"source_ids":["wx_00022"]}
+{"session_id":"Game10","turn_id":"wx_00023","speaker":"UNKNOWN","text":"It didn't fit? I think","start":43.346,"end":44.147,"speaker_candidates":["SPEAKER_03","SPEAKER_05"],"source_ids":["wx_00023"]}
+{"session_id":"Game10","turn_id":"wx_00024","speaker":"SPEAKER_02","text":"they were big. Banana.","start":44.247,"end":45.108,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00024"]}
+{"session_id":"Game10","turn_id":"wx_00025","speaker":"SPEAKER_03","text":"Oh. All","start":45.329,"end":45.829,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00025"]}
+{"session_id":"Game10","turn_id":"wx_00026","speaker":"UNKNOWN","text":"right.","start":46.53,"end":46.851,"speaker_candidates":["SPEAKER_02","SPEAKER_03"],"source_ids":["wx_00026"]}
+{"session_id":"Game10","turn_id":"wx_00027","speaker":"SPEAKER_02","text":"What the hell? Why is this not working? What's the percentage","start":46.871,"end":49.715,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00027","wx_00028"]}
+{"session_id":"Game10","turn_id":"wx_00029","speaker":"UNKNOWN","text":"at? Take","start":49.755,"end":49.995,"speaker_candidates":["SPEAKER_02","SPEAKER_03"],"source_ids":["wx_00029"]}
+{"session_id":"Game10","turn_id":"wx_00030","speaker":"SPEAKER_03","text":"a deep","start":50.055,"end":50.235,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00030"]}
+{"session_id":"Game10","turn_id":"wx_00031","speaker":"UNKNOWN","text":"breath.","start":50.255,"end":50.476,"speaker_candidates":["SPEAKER_03","SPEAKER_05"],"source_ids":["wx_00031"]}
+{"session_id":"Game10","turn_id":"wx_00032","speaker":"SPEAKER_00","text":"What's this","start":50.876,"end":51.177,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00032"]}
+{"session_id":"Game10","turn_id":"wx_00033","speaker":"UNKNOWN","text":"percentage at? Are you trying to put the GoPro in there? That's fine. I'm fine.","start":51.217,"end":53.58,"speaker_candidates":["SPEAKER_00","SPEAKER_01"],"source_ids":["wx_00033","wx_00034"]}
+{"session_id":"Game10","turn_id":"wx_00035","speaker":"SPEAKER_01","text":"Good answer.","start":54.372,"end":54.64,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00035"]}
+{"session_id":"Game10","turn_id":"wx_00036","speaker":"SPEAKER_05","text":"I think","start":56.221,"end":56.665,"speaker_candidates":["SPEAKER_05"],"source_ids":["wx_00036"]}
+{"session_id":"Game10","turn_id":"wx_00037","speaker":"UNKNOWN","text":"you're liberal based on that. It's fine.","start":56.685,"end":58.34,"speaker_candidates":["SPEAKER_00","SPEAKER_01","SPEAKER_05"],"source_ids":["wx_00037","wx_00038","wx_00039","wx_00040"]}
+{"session_id":"Game10","turn_id":"wx_00041","speaker":"UNKNOWN","text":"Not for 10","start":60.006,"end":60.515,"speaker_candidates":["SPEAKER_00","SPEAKER_05"],"source_ids":["wx_00041"]}
+{"session_id":"Game10","turn_id":"wx_00042","speaker":"SPEAKER_00","text":"minutes.","start":60.535,"end":60.8,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00042"]}
+{"session_id":"Game10","turn_id":"wx_00043","speaker":"UNKNOWN","text":"Is it","start":63.567,"end":63.792,"speaker_candidates":["SPEAKER_00","SPEAKER_05"],"source_ids":["wx_00043"]}
+{"session_id":"Game10","turn_id":"wx_00044","speaker":"SPEAKER_00","text":"at 4K?","start":63.833,"end":63.997,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00044"]}
+{"session_id":"Game10","turn_id":"wx_00045","speaker":"SPEAKER_02","text":"No, it's at 1040.","start":65.066,"end":65.56,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00045"]}
+{"session_id":"Game10","turn_id":"wx_00046","speaker":"SPEAKER_00","text":"I think it's","start":66.961,"end":67.221,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00046"]}
+{"session_id":"Game10","turn_id":"wx_00047","speaker":"UNKNOWN","text":"at 10. Go to one game. Oh, just go.","start":67.261,"end":68.584,"speaker_candidates":["SPEAKER_00","SPEAKER_02"],"source_ids":["wx_00047","wx_00048"]}
+{"session_id":"Game10","turn_id":"wx_00049","speaker":"SPEAKER_02","text":"Okay, go,","start":68.604,"end":69.105,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00049"]}
+{"session_id":"Game10","turn_id":"wx_00050","speaker":"UNKNOWN","text":"go, go. We'll see. I don't know.","start":69.767,"end":70.989,"speaker_candidates":["SPEAKER_00","SPEAKER_02"],"source_ids":["wx_00050"]}
+{"session_id":"Game10","turn_id":"wx_00051","speaker":"SPEAKER_00","text":"I think it'll be","start":71.35,"end":71.771,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00051"]}
+{"session_id":"Game10","turn_id":"wx_00052","speaker":"UNKNOWN","text":"at 10. This is fine. Wait, let's make sure everybody's in the lobby.","start":71.791,"end":74.917,"speaker_candidates":["SPEAKER_00","SPEAKER_01","SPEAKER_02"],"source_ids":["wx_00052","wx_00053"]}
+{"session_id":"Game10","turn_id":"wx_00054","speaker":"SPEAKER_01","text":"Everyone has cards. Oh, yeah. Yeah,","start":74.937,"end":77.244,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00054","wx_00055","wx_00056"]}
+{"session_id":"Game10","turn_id":"wx_00057","speaker":"UNKNOWN","text":"probably. Chungsoo's in.","start":77.265,"end":78.459,"speaker_candidates":["SPEAKER_01","SPEAKER_02"],"source_ids":["wx_00057"]}
+{"session_id":"Game10","turn_id":"wx_00058","speaker":"SPEAKER_02","text":"Okay. Okay, everyone take a look at your thing.","start":78.479,"end":81.319,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00058","wx_00059"]}
+{"session_id":"Game10","turn_id":"wx_00060","speaker":"SPEAKER_04","text":"Yeah, start the game. You are reserved for losing.","start":87.52,"end":90.673,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00060","wx_00061"]}
+{"session_id":"Game10","turn_id":"wx_00062","speaker":"UNKNOWN","text":"Liberal.","start":90.714,"end":91.12,"speaker_candidates":["SPEAKER_00","SPEAKER_02"],"source_ids":["wx_00062"]}
+

@@ -1,0 +1,159 @@
+"""MVP annotator: turns JSONL in -> labels JSONL out, resumable.
+
+Usage:
+  python -m sh_annotate.annotate data/sample.jsonl --model qwen2.5:7b
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+import ollama
+from pydantic import ValidationError
+
+from .schema import (
+    AnnotatorOutput,
+    Turn,
+    UtteranceLabel,
+    annotator_json_schema,
+    evidence_problems,
+)
+
+
+def load_turns(path: Path) -> list[Turn]:
+    with path.open() as f:
+        return [Turn.model_validate_json(line) for line in f if line.strip()]
+
+
+def build_context(history: list[Turn], n: int) -> str:
+    recent = history[-n:]
+    if not recent:
+        return "(start of game)"
+    return "\n".join(f"{t.speaker}: {t.text}" for t in recent)
+
+
+def annotate_turn(
+    client: ollama.Client,
+    model: str,
+    system: str,
+    turn: Turn,
+    context: str,
+    num_ctx: int = 8192,
+    max_attempts: int = 3,
+) -> AnnotatorOutput:
+    messages = [
+        {"role": "system", "content": system},
+        {
+            "role": "user",
+            "content": (
+                f"Previous turns (context only, do not label these):\n{context}\n\n"
+                f"Label THIS turn.\nSpeaker: {turn.speaker}\nText: {turn.text}"
+            ),
+        },
+    ]
+    err = ""
+    for _ in range(max_attempts):
+        resp = client.chat(
+            model=model,
+            messages=messages,
+            format=annotator_json_schema(),
+            options={"temperature": 0, "num_ctx": num_ctx},
+        )
+        raw = resp.message.content
+        try:
+            out = AnnotatorOutput.model_validate_json(raw)
+            problems = evidence_problems(out, turn)
+            if not problems:
+                return out
+            err = "; ".join(problems)
+        except ValidationError as e:
+            err = str(e)
+        messages += [
+            {"role": "assistant", "content": raw},
+            {
+                "role": "user",
+                "content": f"Your output was invalid: {err}\n"
+                "Return corrected JSON only. Evidence spans must be verbatim "
+                "substrings of the turn text.",
+            },
+        ]
+    raise RuntimeError(err)
+
+
+def done_keys(path: Path) -> set[tuple[str, str]]:
+    if not path.exists():
+        return set()
+    keys = set()
+    with path.open() as f:
+        for line in f:
+            if line.strip():
+                d = json.loads(line)
+                keys.add((d["session_id"], d["turn_id"]))
+    return keys
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("input", type=Path, help="JSONL of turns")
+    ap.add_argument("--model", default="qwen2.5:7b")
+    ap.add_argument("--prompt", type=Path, default=Path("prompts/system.md"))
+    ap.add_argument("--out", type=Path, default=Path("data/out/labels.jsonl"))
+    ap.add_argument("--context-turns", type=int, default=6)
+    ap.add_argument("--num-ctx", type=int, default=8192)
+    args = ap.parse_args()
+
+    system = args.prompt.read_text()
+    prompt_version = hashlib.sha256(system.encode()).hexdigest()[:8]
+    turns = load_turns(args.input)
+
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    errors_path = args.out.with_suffix(".errors.jsonl")
+    done = done_keys(args.out)
+    client = ollama.Client()  # honors OLLAMA_HOST
+
+    history: dict[str, list[Turn]] = {}
+    n_ok = n_err = n_skip = 0
+
+    with args.out.open("a") as fout, errors_path.open("a") as ferr:
+        for turn in turns:
+            hist = history.setdefault(turn.session_id, [])
+            context = build_context(hist, args.context_turns)
+            hist.append(turn)
+
+            if (turn.session_id, turn.turn_id) in done:
+                n_skip += 1
+                continue
+            try:
+                out = annotate_turn(
+                    client, args.model, system, turn, context, args.num_ctx
+                )
+                record = UtteranceLabel(
+                    **out.model_dump(),
+                    session_id=turn.session_id,
+                    turn_id=turn.turn_id,
+                    speaker=turn.speaker,
+                    model=args.model,
+                    prompt_version=prompt_version,
+                )
+                fout.write(record.model_dump_json() + "\n")
+                fout.flush()
+                n_ok += 1
+            except Exception as e:  # keep going; inspect the errors file later
+                ferr.write(
+                    json.dumps(
+                        {"session_id": turn.session_id, "turn_id": turn.turn_id,
+                         "error": str(e)[:500]}
+                    )
+                    + "\n"
+                )
+                ferr.flush()
+                n_err += 1
+            print(f"\r ok={n_ok} err={n_err} skipped={n_skip}", end="", file=sys.stderr)
+    print(file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

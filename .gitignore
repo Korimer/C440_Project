@@ -1,0 +1,8 @@
+.ollama/
+data/out/
+__pycache__/
+*.pyc
+.pylibs/
+.direnv
+.venv
+venv

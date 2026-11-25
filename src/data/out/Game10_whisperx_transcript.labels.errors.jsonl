@@ -1,0 +1,7 @@
+{"session_id": "Game10", "turn_id": "wx_00248", "error": "INT: span not found in turn: 'Did you pull out? I have chance'"}
+{"session_id": "Game10", "turn_id": "wx_00444", "error": "EVI: span not found in turn: 'triangle for me'"}
+{"session_id": "Game10", "turn_id": "wx_00527", "error": "DEF: span not found in turn: 'but you were forced'"}
+{"session_id": "Game10", "turn_id": "wx_00708", "error": "ACC: span not found in turn: 'You played two of the three fascist cards.'; INT: span not found in turn: 'Did you play'"}
+{"session_id": "Game10", "turn_id": "wx_00723", "error": "ACC: span not found in turn: \"you're good at being fascist\"; DEF: span not found in turn: \"I don't know. I'm second in your triangle.\""}
+{"session_id": "Game10", "turn_id": "wx_00789", "error": "DEF: span not found in turn: \"don't believe him\""}
+{"session_id": "Game10", "turn_id": "wx_00822", "error": "DEF: span not found in turn: 'You are not the fashionist?'"}

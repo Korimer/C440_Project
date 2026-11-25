@@ -1,0 +1,21 @@
+utt_id,time,speaker,text,ID,ACC,INT,CFA,DEF,EVI,NONE,unsure,note,source_ids
+wx_00001,0:06,Ethan,Who's got just arrows?,,,,,,,1,,,wx_00001
+wx_00002,0:09,Maria,who has nine?,,,,,,,1,,,wx_00002
+wx_00003,0:10,(unknown),Uh,,,,,,,1,,,wx_00003
+wx_00004,0:11,Videep,mine.,,,,,,,1,,,wx_00004
+wx_00005,0:13,(unknown),Four is me and two is red.,,,,,,1,,,,wx_00005
+wx_00006,0:16,Manon,aw its stuck.,,,,,,,1,,,wx_00006
+wx_00007,0:23,(unknown),Is,,,1,,,,,,,wx_00007
+wx_00008,0:23,(unknown),that arrows?,,,,,,,1,,,wx_00008
+wx_00009,0:27,Ethan,Good thing this doesn't track my heart rate.,,,,,,,1,,,wx_00009
+wx_00010,0:31,(unknown),"Alright, everyone",,,,,,,1,,This is a procedural statement likely indicating the start of a new phase or turn in the game.,wx_00010
+wx_00011,0:32,(unknown),take a,,,,,,,1,,,wx_00011
+wx_00012,0:32,(unknown),look.,,,,,,,1,,,wx_00012
+wx_00013,0:33,Videep,Now.,,,,,,,1,,,wx_00013
+wx_00014,0:41,Videep,And then is everyone in the game?,,,,,,,1,,,wx_00014
+wx_00015,0:43,(unknown),I,,,,,,,1,,The text is incomplete and does not form a complete speech act. It is labeled as procedural because it appears to be part of the game setup or rules explanation.,wx_00015
+wx_00016,0:43,Ethan,think so.,,,,,,,1,,,wx_00016
+wx_00017,0:44,Ethan,"Make sure your phone doesn't close, right?",,,,,,,1,,,wx_00017
+wx_00018,0:46,(unknown),"yeah,",,,,,,,1,,,wx_00018
+wx_00019,0:47,Videep,I'm going to start the game. Everyone look at your card and then put your roll in.,,,,,,,1,,,wx_00019
+wx_00020,0:54,Videep,Pick your roll.,,,,,,,1,,,wx_00020

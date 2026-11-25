@@ -105,36 +105,38 @@ def done_keys(path: Path) -> set[tuple[str, str]]:
     return keys
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("input", type=Path, help="JSONL of turns")
-    ap.add_argument("--model", default="qwen2.5:7b")
-    ap.add_argument("--prompt", type=Path, default=Path("prompts/annotator.md"))
-    ap.add_argument("--out", type=Path, default=Path("data/out/labels.jsonl"))
-    ap.add_argument("--context-turns", type=int, default=6)
-    ap.add_argument("--num-ctx", type=int, default=8192)
-    args = ap.parse_args()
-
-    system = args.prompt.read_text()
+def annotate_file(
+    turns_path: Path,
+    model: str = "qwen2.5:7b",
+    prompt_path: Path = Path("prompts/annotator.md"),
+    out_path: Path = Path("data/out/labels.jsonl"),
+    context_turns: int = 6,
+    num_ctx: int = 8192,
+    limit: int | None = None,
+) -> Path:
+    """Annotate a turns JSONL; resumable. Returns the labels path."""
+    system = prompt_path.read_text()
     prompt_version = hashlib.sha256(system.encode()).hexdigest()[:8]
-    turns = load_turns(args.input)
+    turns = load_turns(turns_path)
+    if limit:
+        turns = turns[:limit]
 
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    errors_path = args.out.with_suffix(".errors.jsonl")
-    done = done_keys(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    errors_path = out_path.with_suffix(".errors.jsonl")
+    done = done_keys(out_path)
     client = ollama.Client()  # honors OLLAMA_HOST
 
     # Preflight: fail fast with a clear message instead of logging one error per turn.
     try:
-        client.show(args.model)
+        client.show(model)
     except ConnectionError:
         sys.exit("Cannot reach Ollama. Start it with: ollama-up")
     except ollama.ResponseError as e:
         if e.status_code == 404:
             installed = [m.model for m in client.list().models]
             sys.exit(
-                f"Model '{args.model}' is not installed.\n"
-                f"Pull it with: ollama pull {args.model}\n"
+                f"Model '{model}' is not installed.\n"
+                f"Pull it with: ollama pull {model}\n"
                 f"Installed models: {', '.join(installed) or '(none)'}"
             )
         raise
@@ -142,10 +144,10 @@ def main() -> None:
     history: dict[str, list[Turn]] = {}
     n_ok = n_err = n_skip = 0
 
-    with args.out.open("a") as fout, errors_path.open("a") as ferr:
+    with out_path.open("a") as fout, errors_path.open("a") as ferr:
         for turn in turns:
             hist = history.setdefault(turn.session_id, [])
-            context = build_context(hist, args.context_turns)
+            context = build_context(hist, context_turns)
             hist.append(turn)
 
             if (turn.session_id, turn.turn_id) in done:
@@ -153,14 +155,14 @@ def main() -> None:
                 continue
             try:
                 out = annotate_turn(
-                    client, args.model, system, turn, context, args.num_ctx
+                    client, model, system, turn, context, num_ctx
                 )
                 record = UtteranceLabel(
                     **out.model_dump(),
                     session_id=turn.session_id,
                     turn_id=turn.turn_id,
                     speaker=turn.speaker,
-                    model=args.model,
+                    model=model,
                     prompt_version=prompt_version,
                 )
                 fout.write(record.model_dump_json() + "\n")
@@ -188,6 +190,21 @@ def main() -> None:
                 n_err += 1
             print(f"\r ok={n_ok} err={n_err} skipped={n_skip}", end="", file=sys.stderr)
     print(file=sys.stderr)
+    return out_path
+
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("input", type=Path, help="JSONL of turns")
+    ap.add_argument("--model", default="qwen2.5:7b")
+    ap.add_argument("--prompt", type=Path, default=Path("prompts/annotator.md"))
+    ap.add_argument("--out", type=Path, default=Path("data/out/labels.jsonl"))
+    ap.add_argument("--context-turns", type=int, default=6)
+    ap.add_argument("--num-ctx", type=int, default=8192)
+    ap.add_argument("--limit", type=int, help="only the first N turns (smoke tests)")
+    a = ap.parse_args()
+    annotate_file(a.input, a.model, a.prompt, a.out, a.context_turns, a.num_ctx, a.limit)
 
 
 if __name__ == "__main__":

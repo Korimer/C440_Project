@@ -89,6 +89,35 @@ def convert(
     return turns
 
 
+def ingest_file(
+    input_path: Path,
+    out_path: Path,
+    speaker_map: Path | None = None,
+    gap_s: float = 1.5,
+    max_words: int = 60,
+    start_s: float | None = None,
+    end_s: float | None = None,
+) -> list[Turn]:
+    """Convert a WhisperX export to Turn JSONL at out_path. Returns the turns."""
+    data = json.loads(input_path.read_text())
+    mapping = json.loads(speaker_map.read_text()) if speaker_map else {}
+    turns = convert(data, mapping, gap_s, max_words, start_s, end_s)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w") as f:
+        for t in turns:
+            f.write(t.model_dump_json() + "\n")
+
+    n_raw = len(data["utterances"])
+    unk = sum(t.speaker == "UNKNOWN" for t in turns)
+    print(f"{n_raw} utterances -> {len(turns)} turns "
+          f"({unk} UNKNOWN speaker, {unk / max(len(turns), 1):.0%})")
+    for spk, n in Counter(t.speaker for t in turns).most_common():
+        print(f"  {spk}: {n}")
+    return turns
+
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("input", type=Path)
@@ -99,23 +128,8 @@ def main() -> None:
     ap.add_argument("--max-words", type=int, default=60)
     ap.add_argument("--start", type=float, help="drop everything before this time (s)")
     ap.add_argument("--end", type=float, help="drop everything after this time (s)")
-    args = ap.parse_args()
-
-    data = json.loads(args.input.read_text())
-    mapping = json.loads(args.speaker_map.read_text()) if args.speaker_map else {}
-    turns = convert(data, mapping, args.gap, args.max_words, args.start, args.end)
-
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    with args.out.open("w") as f:
-        for t in turns:
-            f.write(t.model_dump_json() + "\n")
-
-    n_raw = len(data["utterances"])
-    unk = sum(t.speaker == "UNKNOWN" for t in turns)
-    print(f"{n_raw} utterances -> {len(turns)} turns "
-          f"({unk} UNKNOWN speaker, {unk / max(len(turns), 1):.0%})")
-    for spk, n in Counter(t.speaker for t in turns).most_common():
-        print(f"  {spk}: {n}")
+    a = ap.parse_args()
+    ingest_file(a.input, a.out, a.speaker_map, a.gap, a.max_words, a.start, a.end)
 
 
 if __name__ == "__main__":

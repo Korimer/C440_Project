@@ -1,4 +1,4 @@
-A1,time,speaker,text,ID,ACC,INT,CFA,DEF,EVI,NONE,unsure,note,source_ids
+utt_id,time,speaker,text,ID,ACC,INT,CFA,DEF,EVI,NONE,unsure,note,source_ids
 wx_00001,0:06,Ethan,Who's got just arrows?,,,,,,,1,,,wx_00001
 wx_00002,0:09,Maria,who has nine?,,,,,,,1,,,wx_00002
 wx_00003,0:10,(unknown),Uh,,,,,,,1,,,wx_00003

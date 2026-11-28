@@ -12,12 +12,26 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 from pathlib import Path
+
+# Review CSVs land in <EXPORT_ROOT>/<model>_annotation/, relative to the working directory.
+EXPORT_ROOT = Path("../../game_transcripts")
 
 CODES = ["ID", "ACC", "INT", "CFA", "DEF", "EVI", "NONE"]
 BASE_COLS = ["utt_id", "time", "speaker", "text", *CODES, "unsure", "note", "source_ids"]
 DETAIL_COLS = ["primary_code", "subtypes", "target", "about_player", "hedged",
                "confidence", "evidence", "model", "prompt_version"]
+
+
+def safe_model_name(model: str) -> str:
+    """Filesystem-safe model name: 'qwen2.5:7b' -> 'qwen2.5-7b', 'org/m:q4' -> 'org-m-q4'."""
+    return re.sub(r"[^A-Za-z0-9._-]+", "-", model).strip("-") or "model"
+
+
+def default_csv_path(model: str, name: str, root: Path | str = EXPORT_ROOT) -> Path:
+    """<root>/<model>_annotation/<name>.labels.csv"""
+    return Path(root) / f"{safe_model_name(model)}_annotation" / f"{name}.labels.csv"
 
 
 def fmt_time(sec: float | None) -> str:

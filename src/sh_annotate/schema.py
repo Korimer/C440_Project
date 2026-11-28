@@ -104,6 +104,7 @@ class UtteranceLabel(AnnotatorOutput):
     model: str
     prompt_version: str
     codebook_version: str = CODEBOOK_VERSION
+    text_hash: str = ""  # keys.turn_fingerprint(speaker, text); "" on legacy records
 
 
 def _norm(s: str) -> str:

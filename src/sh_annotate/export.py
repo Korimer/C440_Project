@@ -15,6 +15,8 @@ import json
 import re
 from pathlib import Path
 
+from .keys import turn_fingerprint
+
 # Review CSVs land in <EXPORT_ROOT>/<model>_annotation/, relative to the working directory.
 EXPORT_ROOT = Path("../../game_transcripts")
 
@@ -56,12 +58,23 @@ def export_csv(
     detail: bool = False,
     delimiter: str = ",",
     limit: int | None = None,
+    model: str | None = None,
 ) -> Path:
-    """Write the review CSV. A row is `unsure` if unlabeled or confidence <= unsure_at."""
+    """Write the review CSV. A row is `unsure` if unlabeled or confidence <= unsure_at.
+
+    A label is used only if its text_hash matches the turn's current text (so labels from
+    a different merge are ignored, never shown against the wrong text) and, when `model`
+    is given, it came from that model. Later records win.
+    """
     turns = _read_jsonl(turns_path)
     if limit:
         turns = turns[:limit]
-    labels = {(d["session_id"], d["turn_id"]): d for d in _read_jsonl(labels_path)}
+    fp = {(t["session_id"], t["turn_id"]): turn_fingerprint(t["speaker"], t["text"]) for t in turns}
+    labels = {}
+    for d in _read_jsonl(labels_path):
+        key = (d["session_id"], d["turn_id"])
+        if fp.get(key) == d.get("text_hash") and (model is None or d.get("model") == model):
+            labels[key] = d
 
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -122,9 +135,10 @@ def main() -> None:
                     help="append primary_code, subtypes, target, evidence, model, ...")
     ap.add_argument("--delimiter", default=",", help="use '\\t' for tab-separated")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--model", help="only use labels produced by this model")
     a = ap.parse_args()
     delim = "\t" if a.delimiter == "\\t" else a.delimiter
-    export_csv(a.turns, a.labels, a.out, a.unsure_at, a.detail, delim, a.limit)
+    export_csv(a.turns, a.labels, a.out, a.unsure_at, a.detail, delim, a.limit, a.model)
 
 
 if __name__ == "__main__":

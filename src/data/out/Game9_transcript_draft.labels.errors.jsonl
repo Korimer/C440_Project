@@ -19,3 +19,4 @@
 {"session_id": "Game9", "turn_id": "wx_00585", "error": "INT: span not found in turn: 'Wait. Is'"}
 {"session_id": "Game9", "turn_id": "wx_00681", "error": "CFA: span not found in turn: 'We all vote no'"}
 {"session_id": "Game9", "turn_id": "wx_00684", "error": "CFA: span not found in turn: 'it. We all vote no?'"}
+{"session_id": "Game9", "turn_id": "wx_00078", "error": "ID: span not found in turn: '49% now'"}

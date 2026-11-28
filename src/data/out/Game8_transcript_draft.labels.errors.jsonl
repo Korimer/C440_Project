@@ -9,3 +9,5 @@
 {"session_id": "Game8", "turn_id": "wx_00579", "error": "INT: span not found in turn: 'You played the last liberal card'"}
 {"session_id": "Game8", "turn_id": "wx_00626", "error": "ACC: span not found in turn: 'was deliberate He'"}
 {"session_id": "Game8", "turn_id": "wx_00670", "error": "INT: span not found in turn: 'why would we trust Videep Like why would we blindly Trust Videep anyways'; DEF: span not found in turn: 'that would be'"}
+{"session_id": "Game8", "turn_id": "wx_00041", "error": "DEF: span not found in turn: 'like two games ago I was Liberal'"}
+{"session_id": "Game8", "turn_id": "wx_00403", "error": "EVI: span not found in turn: 'all of these are fascist cards.'"}

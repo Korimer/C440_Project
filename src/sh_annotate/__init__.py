@@ -46,4 +46,4 @@ def run_pipeline(
                 Path(sheet_out) if sheet_out else None)
     annotate_file(turns_out, model, Path(prompt), labels_out,
                   context_turns, num_ctx, limit)
-    return export_csv(turns_out, labels_out, csv_out, detail=detail, limit=limit)
+    return export_csv(turns_out, labels_out, csv_out, detail=detail, limit=limit, model=model)

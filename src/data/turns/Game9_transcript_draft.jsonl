@@ -1,38 +1,23 @@
 {"session_id":"Game9","turn_id":"manual_a436a52f-0178-4afd-b629-47d3d077197f","speaker":"Mariah","text":"It was Ethan","start":5.06,"end":5.6,"speaker_candidates":[],"source_ids":["manual_a436a52f-0178-4afd-b629-47d3d077197f"]}
 {"session_id":"Game9","turn_id":"wx_00001","speaker":"Videep","text":"Is everyone still in the game?","start":21.125,"end":22.315,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00001"]}
 {"session_id":"Game9","turn_id":"wx_00003","speaker":"Ethan","text":"huh.","start":22.819,"end":22.92,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00003"]}
-{"session_id":"Game9","turn_id":"wx_00004","speaker":"Videep","text":"Where's","start":24.242,"end":24.403,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00004"]}
-{"session_id":"Game9","turn_id":"wx_00005","speaker":"Videep","text":"my","start":24.464,"end":24.605,"speaker_candidates":[],"source_ids":["wx_00005"]}
-{"session_id":"Game9","turn_id":"wx_00006","speaker":"Videep","text":"phone?","start":24.786,"end":25.371,"speaker_candidates":[],"source_ids":["wx_00006"]}
+{"session_id":"Game9","turn_id":"wx_00004","speaker":"Videep","text":"Where's my phone?","start":24.242,"end":25.371,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00004","wx_00005","wx_00006"]}
 {"session_id":"Game9","turn_id":"wx_00007","speaker":"Ethan","text":"EA Sports, get your head in the game.","start":25.491,"end":26.64,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00007"]}
 {"session_id":"Game9","turn_id":"wx_00008","speaker":"UNKNOWN","text":"Everyone has cards.","start":28.422,"end":29.13,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00008"]}
-{"session_id":"Game9","turn_id":"wx_00009","speaker":"Videep","text":"Where's","start":29.15,"end":29.311,"speaker_candidates":[],"source_ids":["wx_00009"]}
-{"session_id":"Game9","turn_id":"wx_00010","speaker":"Videep","text":"my phone?","start":29.332,"end":29.513,"speaker_candidates":[],"source_ids":["wx_00010"]}
-{"session_id":"Game9","turn_id":"wx_00011","speaker":"Matthew","text":"Of course Hitler would","start":29.534,"end":29.998,"speaker_candidates":[],"source_ids":["wx_00011"]}
-{"session_id":"Game9","turn_id":"wx_00012","speaker":"Matthew","text":"meow.","start":30.019,"end":30.16,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00012"]}
+{"session_id":"Game9","turn_id":"wx_00009","speaker":"Videep","text":"Where's my phone?","start":29.15,"end":29.513,"speaker_candidates":[],"source_ids":["wx_00009","wx_00010"]}
+{"session_id":"Game9","turn_id":"wx_00011","speaker":"Matthew","text":"Of course Hitler would meow.","start":29.534,"end":30.16,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00011","wx_00012"]}
 {"session_id":"Game9","turn_id":"wx_00013","speaker":"Ethan","text":"Oh, Hitler.","start":31.322,"end":31.652,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00013"]}
 {"session_id":"Game9","turn_id":"wx_00015","speaker":"Videep","text":"Oh, yeah.","start":32.68,"end":32.901,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00015"]}
-{"session_id":"Game9","turn_id":"wx_00016","speaker":"Ethan","text":"Don't throw that shit","start":33.0,"end":33.663,"speaker_candidates":[],"source_ids":["wx_00016"]}
-{"session_id":"Game9","turn_id":"wx_00017","speaker":"Ethan","text":"at me.","start":33.683,"end":34.0,"speaker_candidates":[],"source_ids":["wx_00017"]}
+{"session_id":"Game9","turn_id":"wx_00016","speaker":"Ethan","text":"Don't throw that shit at me.","start":33.0,"end":34.0,"speaker_candidates":[],"source_ids":["wx_00016","wx_00017"]}
 {"session_id":"Game9","turn_id":"manual_887d9da5-12c0-4650-b01d-8a9371be8603","speaker":"Matthew","text":"Fascists would Meow.","start":33.683,"end":34.5,"speaker_candidates":[],"source_ids":["manual_887d9da5-12c0-4650-b01d-8a9371be8603"]}
 {"session_id":"Game9","turn_id":"wx_00020","speaker":"Videep","text":"Alright, I'm gonna start a new game.","start":34.947,"end":36.552,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00020"]}
-{"session_id":"Game9","turn_id":"wx_00021","speaker":"Ethan","text":"I didn't","start":36.593,"end":36.753,"speaker_candidates":[],"source_ids":["wx_00021"]}
-{"session_id":"Game9","turn_id":"wx_00022","speaker":"Ethan","text":"know what I was doing. He said he was gonna run the economy.","start":36.773,"end":39.2,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00022"]}
-{"session_id":"Game9","turn_id":"wx_00023","speaker":"Videep","text":"Oh wait, never mind.","start":38.418,"end":38.94,"speaker_candidates":[],"source_ids":["wx_00023"]}
-{"session_id":"Game9","turn_id":"wx_00024","speaker":"Videep","text":"Alright, everyone take a look at your roll.","start":39.64,"end":41.24,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00024"]}
-{"session_id":"Game9","turn_id":"wx_00025","speaker":"Matthew","text":"Oh wait, that's not my roll.","start":43.28,"end":44.502,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00025"]}
-{"session_id":"Game9","turn_id":"wx_00026","speaker":"Matthew","text":"But ok","start":44.662,"end":44.923,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00026"]}
+{"session_id":"Game9","turn_id":"wx_00021","speaker":"Ethan","text":"I didn't know what I was doing. He said he was gonna run the economy.","start":36.593,"end":39.2,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00021","wx_00022"]}
+{"session_id":"Game9","turn_id":"wx_00023","speaker":"Videep","text":"Oh wait, never mind. Alright, everyone take a look at your roll.","start":38.418,"end":41.24,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00023","wx_00024"]}
+{"session_id":"Game9","turn_id":"wx_00025","speaker":"Matthew","text":"Oh wait, that's not my roll. But ok","start":43.28,"end":44.923,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00025","wx_00026"]}
 {"session_id":"Game9","turn_id":"wx_00027","speaker":"Manon","text":"What do you mean that's not your roll?","start":46.806,"end":47.827,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00027"]}
-{"session_id":"Game9","turn_id":"wx_00028","speaker":"Matthew","text":"I was looking at","start":47.867,"end":48.408,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00028"]}
-{"session_id":"Game9","turn_id":"wx_00029","speaker":"Matthew","text":"my","start":48.428,"end":48.528,"speaker_candidates":[],"source_ids":["wx_00029"]}
-{"session_id":"Game9","turn_id":"wx_00030","speaker":"Matthew","text":"phone.","start":48.548,"end":49.209,"speaker_candidates":[],"source_ids":["wx_00030"]}
-{"session_id":"Game9","turn_id":"wx_00031","speaker":"Ethan","text":"Uh, who ended as president?","start":49.229,"end":50.251,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00031"]}
-{"session_id":"Game9","turn_id":"wx_00032","speaker":"Ethan","text":"Mariah","start":50.331,"end":50.731,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00032"]}
-{"session_id":"Game9","turn_id":"wx_00033","speaker":"Ethan","text":"Jacks's president, or","start":50.751,"end":51.112,"speaker_candidates":[],"source_ids":["wx_00033"]}
-{"session_id":"Game9","turn_id":"wx_00034","speaker":"Ethan","text":"what?","start":51.152,"end":51.452,"speaker_candidates":[],"source_ids":["wx_00034"]}
-{"session_id":"Game9","turn_id":"wx_00035","speaker":"Matthew","text":"I'm","start":52.0,"end":52.334,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00035"]}
-{"session_id":"Game9","turn_id":"wx_00036","speaker":"Matthew","text":"a","start":52.394,"end":52.454,"speaker_candidates":[],"source_ids":["wx_00036"]}
-{"session_id":"Game9","turn_id":"wx_00037","speaker":"Matthew","text":"liberal.","start":52.474,"end":52.814,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00037"]}
+{"session_id":"Game9","turn_id":"wx_00028","speaker":"Matthew","text":"I was looking at my phone.","start":47.867,"end":49.209,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00028","wx_00029","wx_00030"]}
+{"session_id":"Game9","turn_id":"wx_00031","speaker":"Ethan","text":"Uh, who ended as president? Mariah Jacks's president, or what?","start":49.229,"end":51.452,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00031","wx_00032","wx_00033","wx_00034"]}
+{"session_id":"Game9","turn_id":"wx_00035","speaker":"Matthew","text":"I'm a liberal.","start":52.0,"end":52.814,"speaker_candidates":["SPEAKER_02","SPEAKER_03"],"source_ids":["wx_00035","wx_00036","wx_00037"]}
 {"session_id":"Game9","turn_id":"wx_00038","speaker":"Videep","text":"Alright, I'm gonna start the game in 3, 2, 1, start.","start":52.875,"end":56.761,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00038"]}
 {"session_id":"Game9","turn_id":"wx_00040","speaker":"Videep","text":"Select your roll.","start":57.781,"end":58.829,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00040"]}
 {"session_id":"Game9","turn_id":"wx_00041","speaker":"Manon","text":"It didn't ask me for a roll.","start":58.97,"end":60.18,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00041"]}
@@ -41,9 +26,7 @@
 {"session_id":"Game9","turn_id":"wx_00044","speaker":"Videep","text":"It asked me for a roll.","start":68.364,"end":69.3,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00044"]}
 {"session_id":"Game9","turn_id":"wx_00045","speaker":"Jack","text":"It asked me.","start":69.254,"end":69.78,"speaker_candidates":[],"source_ids":["wx_00045"]}
 {"session_id":"Game9","turn_id":"wx_00046","speaker":"Manon","text":"Should I restart?","start":71.451,"end":71.8,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00046"]}
-{"session_id":"Game9","turn_id":"wx_00048","speaker":"Ethan","text":"We could just end","start":73.246,"end":73.71,"speaker_candidates":[],"source_ids":["wx_00048"]}
-{"session_id":"Game9","turn_id":"wx_00049","speaker":"Ethan","text":"the game","start":73.73,"end":73.952,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00049"]}
-{"session_id":"Game9","turn_id":"wx_00050","speaker":"Ethan","text":"and restart. It doesn't matter, right?","start":73.992,"end":75.1,"speaker_candidates":[],"source_ids":["wx_00050"]}
+{"session_id":"Game9","turn_id":"wx_00048","speaker":"Ethan","text":"We could just end the game and restart. It doesn't matter, right?","start":73.246,"end":75.1,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00048","wx_00049","wx_00050"]}
 {"session_id":"Game9","turn_id":"manual_b6933bcd-e958-43e4-bd13-4b36076b1901","speaker":"UNKNOWN","text":"Yeah, let's just end game.","start":74.5,"end":77.219,"speaker_candidates":[],"source_ids":["manual_b6933bcd-e958-43e4-bd13-4b36076b1901"]}
 {"session_id":"Game9","turn_id":"wx_00051","speaker":"Videep","text":"We new game.","start":79.1,"end":80.0,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00051"]}
 {"session_id":"Game9","turn_id":"wx_00053","speaker":"Ethan","text":"Delete that CSV.","start":81.062,"end":82.55,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00053"]}
@@ -55,10 +38,8 @@
 {"session_id":"Game9","turn_id":"wx_00059","speaker":"Jack","text":"ready,","start":97.205,"end":97.466,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00059"]}
 {"session_id":"Game9","turn_id":"wx_00060","speaker":"Ethan","text":"Alright.","start":97.646,"end":97.726,"speaker_candidates":[],"source_ids":["wx_00060"]}
 {"session_id":"Game9","turn_id":"wx_00061","speaker":"Videep","text":"Alright,","start":97.746,"end":97.866,"speaker_candidates":[],"source_ids":["wx_00061"]}
-{"session_id":"Game9","turn_id":"wx_00062","speaker":"Ethan","text":"everybody","start":97.886,"end":98.247,"speaker_candidates":[],"source_ids":["wx_00062"]}
-{"session_id":"Game9","turn_id":"wx_00063","speaker":"Ethan","text":"close your eyes,","start":98.327,"end":98.948,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00063"]}
-{"session_id":"Game9","turn_id":"wx_00064","speaker":"Ethan","text":"fascists","start":100.37,"end":100.81,"speaker_candidates":[],"source_ids":["wx_00064"]}
-{"session_id":"Game9","turn_id":"wx_00065","speaker":"Ethan","text":"and Hitler both wake up and look at each other,","start":100.91,"end":102.753,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00065"]}
+{"session_id":"Game9","turn_id":"wx_00062","speaker":"Ethan","text":"everybody close your eyes,","start":97.886,"end":98.948,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00062","wx_00063"]}
+{"session_id":"Game9","turn_id":"wx_00064","speaker":"Ethan","text":"fascists and Hitler both wake up and look at each other,","start":100.37,"end":102.753,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00064","wx_00065"]}
 {"session_id":"Game9","turn_id":"wx_00066","speaker":"Ethan","text":"and everybody close your eyes,","start":106.899,"end":107.96,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00066"]}
 {"session_id":"Game9","turn_id":"wx_00067","speaker":"Ethan","text":"everybody wake up,","start":109.001,"end":109.722,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00067"]}
 {"session_id":"Game9","turn_id":"wx_00068","speaker":"Ethan","text":"all right, Jack, you are our president,","start":111.685,"end":113.568,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00068"]}
@@ -66,16 +47,14 @@
 {"session_id":"Game9","turn_id":"wx_00070","speaker":"Ethan","text":"statistically, Videep is over","start":115.951,"end":117.47,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00070"]}
 {"session_id":"Game9","turn_id":"wx_00072","speaker":"UNKNOWN","text":"50 % Hitler, right,","start":117.5,"end":118.635,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00072"]}
 {"session_id":"Game9","turn_id":"manual_93ba1a40-4122-489f-b25f-d95d2d176b02","speaker":"Ethan","text":"And he wasn't Hitler last game.","start":118.7,"end":120.5,"speaker_candidates":[],"source_ids":["manual_93ba1a40-4122-489f-b25f-d95d2d176b02"]}
-{"session_id":"Game9","turn_id":"wx_00073","speaker":"Videep","text":"no, no, I think it's, I think, I think","start":119.216,"end":120.798,"speaker_candidates":[],"source_ids":["wx_00073"]}
-{"session_id":"Game9","turn_id":"wx_00074","speaker":"Videep","text":"I'm closer to 49 now,","start":120.838,"end":122.397,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00074"]}
+{"session_id":"Game9","turn_id":"wx_00073","speaker":"Videep","text":"no, no, I think it's, I think, I think I'm closer to 49 now,","start":119.216,"end":122.397,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00073","wx_00074"]}
 {"session_id":"Game9","turn_id":"wx_00075","speaker":"Mariah","text":"49%,","start":122.9,"end":123.982,"speaker_candidates":[],"source_ids":["wx_00075"]}
 {"session_id":"Game9","turn_id":"manual_ea75932b-cfc0-48bc-a024-57280a24550c","speaker":"Jack","text":"49%?","start":123.7,"end":124.888,"speaker_candidates":[],"source_ids":["manual_ea75932b-cfc0-48bc-a024-57280a24550c"]}
 {"session_id":"Game9","turn_id":"wx_00077","speaker":"Matthew","text":"You know, that's impressive.","start":124.242,"end":125.103,"speaker_candidates":[],"source_ids":["wx_00077"]}
 {"session_id":"Game9","turn_id":"wx_00078","speaker":"Videep","text":"yeah, like, I","start":125.444,"end":126.706,"speaker_candidates":[],"source_ids":["wx_00078"]}
 {"session_id":"Game9","turn_id":"wx_00079","speaker":"Manon","text":"You already just chose him, like, without thinking,","start":126.0,"end":128.228,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00079"]}
 {"session_id":"Game9","turn_id":"wx_00080","speaker":"Jack","text":"what, Ethan?","start":129.069,"end":129.901,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00080"]}
-{"session_id":"Game9","turn_id":"wx_00081","speaker":"Ethan","text":"Ethan, I'm like one","start":129.9,"end":130.551,"speaker_candidates":[],"source_ids":["wx_00081"]}
-{"session_id":"Game9","turn_id":"wx_00082","speaker":"Ethan","text":"of the UFC card holders,","start":130.571,"end":131.873,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00082"]}
+{"session_id":"Game9","turn_id":"wx_00081","speaker":"Ethan","text":"Ethan, I'm like one of the UFC card holders,","start":129.9,"end":131.873,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00081","wx_00082"]}
 {"session_id":"Game9","turn_id":"manual_9b9cb0a5-dd55-47f7-a6a9-6a6364c8fc97","speaker":"Videep","text":"Actually yeah, I, I would say no.","start":134.183,"end":135.613,"speaker_candidates":[],"source_ids":["manual_9b9cb0a5-dd55-47f7-a6a9-6a6364c8fc97"]}
 {"session_id":"Game9","turn_id":"manual_1df12c98-8d35-4a2c-8e85-a4e6e88af0c7","speaker":"Jack","text":"He's the ringman.","start":134.3,"end":135.9,"speaker_candidates":[],"source_ids":["manual_1df12c98-8d35-4a2c-8e85-a4e6e88af0c7"]}
 {"session_id":"Game9","turn_id":"wx_00083","speaker":"Ethan","text":"Except I'm way cuter,","start":135.315,"end":136.058,"speaker_candidates":[],"source_ids":["wx_00083"]}
@@ -96,17 +75,13 @@
 {"session_id":"Game9","turn_id":"manual_dcdd3d85-d4ca-48fb-b948-ee9ce13b49c3","speaker":"Ethan","text":"Jack has to pass it to me.","start":153.3,"end":154.346,"speaker_candidates":[],"source_ids":["manual_dcdd3d85-d4ca-48fb-b948-ee9ce13b49c3"]}
 {"session_id":"Game9","turn_id":"wx_00096","speaker":"Mariah","text":"wait, no, they weren't, though- but they,","start":154.92,"end":157.443,"speaker_candidates":[],"source_ids":["wx_00096"]}
 {"session_id":"Game9","turn_id":"manual_868a788f-2736-4b1c-9ca5-115eb14e8a1c","speaker":"Matthew","text":"No they weren't, exactly, that's my point.","start":155.3,"end":156.92,"speaker_candidates":[],"source_ids":["manual_868a788f-2736-4b1c-9ca5-115eb14e8a1c"]}
-{"session_id":"Game9","turn_id":"wx_00097","speaker":"Matthew","text":"they're just having a fun time,","start":158.545,"end":159.707,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00097"]}
-{"session_id":"Game9","turn_id":"wx_00098","speaker":"Matthew","text":"that means nothing about the game,","start":159.807,"end":161.609,"speaker_candidates":[],"source_ids":["wx_00098"]}
-{"session_id":"Game9","turn_id":"wx_00099","speaker":"Matthew","text":"it's just their vibe,","start":161.649,"end":162.35,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00099"]}
+{"session_id":"Game9","turn_id":"wx_00097","speaker":"Matthew","text":"they're just having a fun time, that means nothing about the game, it's just their vibe,","start":158.545,"end":162.35,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00097","wx_00098","wx_00099"]}
 {"session_id":"Game9","turn_id":"wx_00100","speaker":"Mariah","text":"I know, I really thought that it was Jack last time, I feel like I","start":163.772,"end":166.636,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00100"]}
 {"session_id":"Game9","turn_id":"manual_8500dc90-0635-485c-92dc-3fa204500c9d","speaker":"Videep","text":"I, I knew it, yeah.","start":166.6,"end":168.0,"speaker_candidates":[],"source_ids":["manual_8500dc90-0635-485c-92dc-3fa204500c9d"]}
 {"session_id":"Game9","turn_id":"wx_00101","speaker":"Mariah","text":"should be able to read him.","start":166.656,"end":168.098,"speaker_candidates":[],"source_ids":["wx_00101"]}
 {"session_id":"Game9","turn_id":"wx_00102","speaker":"Ethan","text":"don't screw me on this,","start":168.959,"end":169.64,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00102"]}
 {"session_id":"Game9","turn_id":"wx_00103","speaker":"Matthew","text":"Jack is back to being odd.","start":170.345,"end":172.871,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00103"]}
-{"session_id":"Game9","turn_id":"wx_00104","speaker":"Manon","text":"Let's","start":177.76,"end":177.941,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00104"]}
-{"session_id":"Game9","turn_id":"wx_00105","speaker":"Manon","text":"go, yes, let's go, nice, I was","start":177.981,"end":180.905,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00105"]}
-{"session_id":"Game9","turn_id":"manual_fc7af8ad-6b68-4717-9e01-d276165d7965","speaker":"Manon","text":"going, I was like, why are you playing fascist guard.","start":180.9,"end":183.489,"speaker_candidates":[],"source_ids":["manual_fc7af8ad-6b68-4717-9e01-d276165d7965"]}
+{"session_id":"Game9","turn_id":"wx_00104","speaker":"Manon","text":"Let's go, yes, let's go, nice, I was going, I was like, why are you playing fascist guard.","start":177.76,"end":183.489,"speaker_candidates":["SPEAKER_02","SPEAKER_04"],"source_ids":["wx_00104","wx_00105","manual_fc7af8ad-6b68-4717-9e01-d276165d7965"]}
 {"session_id":"Game9","turn_id":"manual_29b61309-474c-45cc-9160-4dab6dbfddac","speaker":"Mariah","text":"Did you give him a choice?","start":181.49,"end":182.925,"speaker_candidates":[],"source_ids":["manual_29b61309-474c-45cc-9160-4dab6dbfddac"]}
 {"session_id":"Game9","turn_id":"manual_55770dfe-a908-4fdb-8edd-147b4e96c499","speaker":"Jack","text":"I did.","start":183.0,"end":183.404,"speaker_candidates":[],"source_ids":["manual_55770dfe-a908-4fdb-8edd-147b4e96c499"]}
 {"session_id":"Game9","turn_id":"manual_bb5c7be0-4657-4864-8fe5-a01189655031","speaker":"Ethan","text":"I had a choice, I don't know what he discarded, though.","start":183.0,"end":185.216,"speaker_candidates":[],"source_ids":["manual_bb5c7be0-4657-4864-8fe5-a01189655031"]}
@@ -117,48 +92,28 @@
 {"session_id":"Game9","turn_id":"manual_ea7c785a-ef6b-4108-9dc2-c24c9d1c8b58","speaker":"Ethan","text":"Fascist? Cool.","start":188.3,"end":189.0,"speaker_candidates":[],"source_ids":["manual_ea7c785a-ef6b-4108-9dc2-c24c9d1c8b58"]}
 {"session_id":"Game9","turn_id":"manual_7f181283-f65c-4482-97e5-4459a7a1a795","speaker":"Manon","text":"What did you discard?","start":189.016,"end":189.926,"speaker_candidates":[],"source_ids":["manual_7f181283-f65c-4482-97e5-4459a7a1a795"]}
 {"session_id":"Game9","turn_id":"manual_f24701bb-32af-4db9-8f72-bd053ed7c4aa","speaker":"Ethan","text":"I discarded a fascist.","start":190.045,"end":191.216,"speaker_candidates":[],"source_ids":["manual_f24701bb-32af-4db9-8f72-bd053ed7c4aa"]}
-{"session_id":"Game9","turn_id":"wx_00108","speaker":"Jack","text":"yeah, he","start":191.118,"end":191.338,"speaker_candidates":[],"source_ids":["wx_00108"]}
-{"session_id":"Game9","turn_id":"wx_00109","speaker":"Jack","text":"did, he did,","start":191.359,"end":191.839,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00109"]}
-{"session_id":"Game9","turn_id":"wx_00110","speaker":"Videep","text":"okay, so,","start":193.131,"end":193.54,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00110"]}
-{"session_id":"Game9","turn_id":"manual_ed976ff4-8c06-43d0-ba8a-5b9b1b3db0d8","speaker":"Videep","text":"Chancellor,","start":194.1,"end":195.3,"speaker_candidates":[],"source_ids":["manual_ed976ff4-8c06-43d0-ba8a-5b9b1b3db0d8"]}
-{"session_id":"Game9","turn_id":"manual_f6066d30-793a-4f72-9e2d-228ccc8acee6","speaker":"Videep","text":"Mariah?","start":195.541,"end":196.0,"speaker_candidates":[],"source_ids":["manual_f6066d30-793a-4f72-9e2d-228ccc8acee6"]}
+{"session_id":"Game9","turn_id":"wx_00108","speaker":"Jack","text":"yeah, he did, he did,","start":191.118,"end":191.839,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00108","wx_00109"]}
+{"session_id":"Game9","turn_id":"wx_00110","speaker":"Videep","text":"okay, so, Chancellor, Mariah?","start":193.131,"end":196.0,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00110","manual_ed976ff4-8c06-43d0-ba8a-5b9b1b3db0d8","manual_f6066d30-793a-4f72-9e2d-228ccc8acee6"]}
 {"session_id":"Game9","turn_id":"wx_00111","speaker":"Ethan","text":"Cannot be me,","start":195.541,"end":196.242,"speaker_candidates":[],"source_ids":["wx_00111"]}
-{"session_id":"Game9","turn_id":"wx_00112","speaker":"Matthew","text":"apparently, there","start":197.684,"end":198.125,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00112"]}
-{"session_id":"Game9","turn_id":"wx_00113","speaker":"Matthew","text":"is a Star","start":198.165,"end":198.525,"speaker_candidates":[],"source_ids":["wx_00113"]}
-{"session_id":"Game9","turn_id":"wx_00114","speaker":"Matthew","text":"Wars version of this game,","start":198.545,"end":199.366,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00114"]}
+{"session_id":"Game9","turn_id":"wx_00112","speaker":"Matthew","text":"apparently, there is a Star Wars version of this game,","start":197.684,"end":199.366,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00112","wx_00113","wx_00114"]}
 {"session_id":"Game9","turn_id":"wx_00115","speaker":"Videep","text":"yeah,","start":199.607,"end":199.847,"speaker_candidates":[],"source_ids":["wx_00115"]}
-{"session_id":"Game9","turn_id":"wx_00116","speaker":"Matthew","text":"it's","start":199.867,"end":199.987,"speaker_candidates":[],"source_ids":["wx_00116"]}
-{"session_id":"Game9","turn_id":"wx_00117","speaker":"Matthew","text":"like Palpatine,","start":200.007,"end":200.748,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00117"]}
-{"session_id":"Game9","turn_id":"wx_00118","speaker":"Ethan","text":"I thought, we could 3D print it.","start":201.049,"end":202.804,"speaker_candidates":[],"source_ids":["wx_00118"]}
-{"session_id":"Game9","turn_id":"wx_00119","speaker":"Ethan","text":"it, but, I was asking, I actually brought that to Jack.","start":201.97,"end":206.1,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00119"]}
-{"session_id":"Game9","turn_id":"wx_00121","speaker":"Ethan","text":"we could, see if we wanted to 3d print it a version, it'd be funny.","start":206.0,"end":208.5,"speaker_candidates":[],"source_ids":["wx_00121"]}
+{"session_id":"Game9","turn_id":"wx_00116","speaker":"Matthew","text":"it's like Palpatine,","start":199.867,"end":200.748,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00116","wx_00117"]}
+{"session_id":"Game9","turn_id":"wx_00118","speaker":"Ethan","text":"I thought, we could 3D print it. it, but, I was asking, I actually brought that to Jack. we could, see if we wanted to 3d print it a version, it'd be funny.","start":201.049,"end":208.5,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00118","wx_00119","wx_00121"]}
 {"session_id":"Game9","turn_id":"wx_00123","speaker":"Jack","text":"yeah,","start":208.64,"end":208.76,"speaker_candidates":[],"source_ids":["wx_00123"]}
 {"session_id":"Game9","turn_id":"wx_00125","speaker":"Ethan","text":"we skip that round?","start":215.651,"end":216.672,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00125"]}
-{"session_id":"Game9","turn_id":"wx_00126","speaker":"Videep","text":"oh, yeah,","start":218.195,"end":218.8,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00126"]}
-{"session_id":"Game9","turn_id":"wx_00127","speaker":"Videep","text":"you're right. Alright, everyone, do your thing. it's good,","start":218.717,"end":222.0,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00127"]}
-{"session_id":"Game9","turn_id":"wx_00129","speaker":"Videep","text":"everyone, is","start":228.03,"end":228.811,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00129"]}
-{"session_id":"Game9","turn_id":"wx_00130","speaker":"Videep","text":"everyone good,","start":228.831,"end":229.292,"speaker_candidates":[],"source_ids":["wx_00130"]}
+{"session_id":"Game9","turn_id":"wx_00126","speaker":"Videep","text":"oh, yeah, you're right. Alright, everyone, do your thing. it's good,","start":218.195,"end":222.0,"speaker_candidates":["SPEAKER_02","SPEAKER_04"],"source_ids":["wx_00126","wx_00127"]}
+{"session_id":"Game9","turn_id":"wx_00129","speaker":"Videep","text":"everyone, is everyone good,","start":228.03,"end":229.292,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00129","wx_00130"]}
 {"session_id":"Game9","turn_id":"wx_00131","speaker":"Ethan","text":"ready","start":229.312,"end":229.552,"speaker_candidates":[],"source_ids":["wx_00131"]}
 {"session_id":"Game9","turn_id":"wx_00132","speaker":"Jack","text":"yeah, I'm ready,","start":229.593,"end":230.414,"speaker_candidates":[],"source_ids":["wx_00132"]}
 {"session_id":"Game9","turn_id":"wx_00133","speaker":"Videep","text":"yeah, cool, all right,","start":231.175,"end":232.097,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00133"]}
 {"session_id":"Game9","turn_id":"wx_00134","speaker":"Ethan","text":"all right,","start":233.939,"end":234.22,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00134"]}
 {"session_id":"Game9","turn_id":"wx_00135","speaker":"Mariah","text":"He did","start":242.407,"end":242.6,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00135"]}
-{"session_id":"Game9","turn_id":"wx_00136","speaker":"Manon","text":"ah, you","start":243.5,"end":244.75,"speaker_candidates":[],"source_ids":["wx_00136"]}
-{"session_id":"Game9","turn_id":"wx_00137","speaker":"Manon","text":"it back in the draw pile.","start":244.77,"end":245.92,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00137"]}
-{"session_id":"Game9","turn_id":"wx_00138","speaker":"Ethan","text":"let me","start":249.363,"end":249.786,"speaker_candidates":[],"source_ids":["wx_00138"]}
-{"session_id":"Game9","turn_id":"wx_00139","speaker":"Ethan","text":"just","start":249.827,"end":249.968,"speaker_candidates":[],"source_ids":["wx_00139"]}
-{"session_id":"Game9","turn_id":"wx_00140","speaker":"Ethan","text":"stack","start":250.008,"end":250.29,"speaker_candidates":[],"source_ids":["wx_00140"]}
-{"session_id":"Game9","turn_id":"wx_00141","speaker":"Ethan","text":"this","start":250.31,"end":250.431,"speaker_candidates":[],"source_ids":["wx_00141"]}
-{"session_id":"Game9","turn_id":"wx_00142","speaker":"Ethan","text":"fascist","start":250.451,"end":250.774,"speaker_candidates":[],"source_ids":["wx_00142"]}
-{"session_id":"Game9","turn_id":"wx_00143","speaker":"Ethan","text":"on top real quick,","start":250.834,"end":251.52,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00143"]}
-{"session_id":"Game9","turn_id":"wx_00144","speaker":"Videep","text":"no, but, like, that was her,","start":253.721,"end":254.802,"speaker_candidates":[],"source_ids":["wx_00144"]}
-{"session_id":"Game9","turn_id":"wx_00145","speaker":"Videep","text":"so, like, I was, I forced her","start":254.822,"end":257.265,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00145"]}
+{"session_id":"Game9","turn_id":"wx_00136","speaker":"Manon","text":"ah, you it back in the draw pile.","start":243.5,"end":245.92,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00136","wx_00137"]}
+{"session_id":"Game9","turn_id":"wx_00138","speaker":"Ethan","text":"let me just stack this fascist on top real quick,","start":249.363,"end":251.52,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00138","wx_00139","wx_00140","wx_00141","wx_00142","wx_00143"]}
+{"session_id":"Game9","turn_id":"wx_00144","speaker":"Videep","text":"no, but, like, that was her, so, like, I was, I forced her","start":253.721,"end":257.265,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00144","wx_00145"]}
 {"session_id":"Game9","turn_id":"manual_63064e53-ec1b-41ee-8930-d2833c2d7dd2","speaker":"Jack","text":"Wait, what?","start":255.8,"end":256.3,"speaker_candidates":[],"source_ids":["manual_63064e53-ec1b-41ee-8930-d2833c2d7dd2"]}
 {"session_id":"Game9","turn_id":"manual_a31d67b7-a8a5-476a-baa8-c9f1948e2617","speaker":"Matthew","text":"Wait, who hasn't been chancellor yet?","start":256.384,"end":258.369,"speaker_candidates":[],"source_ids":["manual_a31d67b7-a8a5-476a-baa8-c9f1948e2617"]}
-{"session_id":"Game9","turn_id":"wx_00146","speaker":"Manon","text":"are","start":257.285,"end":257.586,"speaker_candidates":[],"source_ids":["wx_00146"]}
-{"session_id":"Game9","turn_id":"wx_00147","speaker":"Manon","text":"there","start":257.606,"end":257.746,"speaker_candidates":[],"source_ids":["wx_00147"]}
-{"session_id":"Game9","turn_id":"wx_00148","speaker":"Manon","text":"four","start":257.766,"end":258.067,"speaker_candidates":[],"source_ids":["wx_00148"]}
-{"session_id":"Game9","turn_id":"wx_00149","speaker":"Manon","text":"cards, there","start":258.247,"end":259.128,"speaker_candidates":[],"source_ids":["wx_00149"]}
+{"session_id":"Game9","turn_id":"wx_00146","speaker":"Manon","text":"are there four cards, there","start":257.285,"end":259.128,"speaker_candidates":[],"source_ids":["wx_00146","wx_00147","wx_00148","wx_00149"]}
 {"session_id":"Game9","turn_id":"manual_5da89c38-a181-4a76-b9d7-05e93cb92499","speaker":"Jack","text":"There should, there's four cards there.","start":258.247,"end":260.247,"speaker_candidates":[],"source_ids":["manual_5da89c38-a181-4a76-b9d7-05e93cb92499"]}
 {"session_id":"Game9","turn_id":"wx_00151","speaker":"Ethan","text":"Only Manon has not been President or Chancellor,","start":259.5,"end":263.194,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00151"]}
 {"session_id":"Game9","turn_id":"wx_00152","speaker":"Jack","text":"okay, Manon,","start":263.814,"end":265.5,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00152"]}
@@ -166,51 +121,36 @@
 {"session_id":"Game9","turn_id":"wx_00153","speaker":"Manon","text":"thank you,","start":265.697,"end":266.158,"speaker_candidates":[],"source_ids":["wx_00153"]}
 {"session_id":"Game9","turn_id":"wx_00154","speaker":"Mariah","text":"And, what did you discard?","start":265.697,"end":266.756,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00154"]}
 {"session_id":"Game9","turn_id":"manual_9e06c22e-0ea4-44df-ae86-6b11b7230abe","speaker":"Videep","text":"A fascist card.","start":266.9,"end":268.0,"speaker_candidates":[],"source_ids":["manual_9e06c22e-0ea4-44df-ae86-6b11b7230abe"]}
-{"session_id":"Game9","turn_id":"wx_00155","speaker":"Matthew","text":"Oh, we","start":268.366,"end":268.509,"speaker_candidates":[],"source_ids":["wx_00155"]}
-{"session_id":"Game9","turn_id":"wx_00156","speaker":"Matthew","text":"have both.","start":268.53,"end":268.837,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00156"]}
+{"session_id":"Game9","turn_id":"wx_00155","speaker":"Matthew","text":"Oh, we have both.","start":268.366,"end":268.837,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00155","wx_00156"]}
 {"session_id":"Game9","turn_id":"wx_00157","speaker":"Videep","text":"Do we have to do it for","start":272.761,"end":273.703,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00157"]}
 {"session_id":"Game9","turn_id":"wx_00158","speaker":"Manon","text":"this round?","start":273.743,"end":274.112,"speaker_candidates":[],"source_ids":["wx_00158"]}
 {"session_id":"Game9","turn_id":"manual_91d97f32-bbb7-4b28-b4b8-7047c95102bb","speaker":"Ethan","text":"There's a lot of fascist cards in this deck.","start":273.9,"end":276.224,"speaker_candidates":[],"source_ids":["manual_91d97f32-bbb7-4b28-b4b8-7047c95102bb"]}
 {"session_id":"Game9","turn_id":"manual_53c8edff-aa38-469c-994f-2d30bb384844","speaker":"Manon","text":"We have to do it for this round.","start":274.837,"end":276.4,"speaker_candidates":[],"source_ids":["manual_53c8edff-aa38-469c-994f-2d30bb384844"]}
 {"session_id":"Game9","turn_id":"wx_00160","speaker":"Videep","text":"What am I doing?","start":277.329,"end":278.651,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00160"]}
-{"session_id":"Game9","turn_id":"wx_00161","speaker":"Jack","text":"there's only, what, three","start":278.3,"end":280.054,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00161"]}
-{"session_id":"Game9","turn_id":"wx_00162","speaker":"Jack","text":"liberal","start":280.174,"end":280.495,"speaker_candidates":[],"source_ids":["wx_00162"]}
+{"session_id":"Game9","turn_id":"wx_00161","speaker":"Jack","text":"there's only, what, three liberal","start":278.3,"end":280.495,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00161","wx_00162"]}
 {"session_id":"Game9","turn_id":"manual_bb9f1713-948e-416e-9fe9-5959e24b2577","speaker":"Matthew","text":"All of you are liberal, even though that's literally impossible.","start":281.0,"end":285.552,"speaker_candidates":[],"source_ids":["manual_bb9f1713-948e-416e-9fe9-5959e24b2577"]}
 {"session_id":"Game9","turn_id":"wx_00164","speaker":"Jack","text":"Did you discard a fascist?","start":285.664,"end":286.81,"speaker_candidates":[],"source_ids":["wx_00164"]}
-{"session_id":"Game9","turn_id":"wx_00165","speaker":"Videep","text":"I discarded a fascist.","start":287.312,"end":288.096,"speaker_candidates":[],"source_ids":["wx_00165"]}
-{"session_id":"Game9","turn_id":"wx_00166","speaker":"Videep","text":"Well, you know what?","start":288.117,"end":288.76,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00166"]}
-{"session_id":"Game9","turn_id":"wx_00167","speaker":"Videep","text":"Was, like, you know,","start":289.72,"end":290.704,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00167"]}
+{"session_id":"Game9","turn_id":"wx_00165","speaker":"Videep","text":"I discarded a fascist. Well, you know what? Was, like, you know,","start":287.312,"end":290.704,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00165","wx_00166","wx_00167"]}
 {"session_id":"Game9","turn_id":"wx_00168","speaker":"Matthew","text":"a good point, but I know that that's not true.","start":291.546,"end":294.0,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00168"]}
-{"session_id":"Game9","turn_id":"wx_00169","speaker":"Ethan","text":"Alright, it passed.","start":293.5,"end":294.516,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00169"]}
-{"session_id":"Game9","turn_id":"wx_00170","speaker":"Ethan","text":"Three cards to Sir Manon.","start":294.556,"end":295.8,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00170"]}
+{"session_id":"Game9","turn_id":"wx_00169","speaker":"Ethan","text":"Alright, it passed. Three cards to Sir Manon.","start":293.5,"end":295.8,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00169","wx_00170"]}
 {"session_id":"Game9","turn_id":"wx_00171","speaker":"Ethan","text":"Or should I say a Doctrine of Manon?","start":296.984,"end":298.033,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00171"]}
 {"session_id":"Game9","turn_id":"wx_00172","speaker":"Manon","text":"Either way works.","start":298.638,"end":299.4,"speaker_candidates":[],"source_ids":["wx_00172"]}
 {"session_id":"Game9","turn_id":"wx_00173","speaker":"Matthew","text":"Discard.","start":304.66,"end":305.02,"speaker_candidates":[],"source_ids":["wx_00173"]}
 {"session_id":"Game9","turn_id":"wx_00174","speaker":"Ethan","text":"Pleasure.","start":305.881,"end":306.156,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00174"]}
-{"session_id":"Game9","turn_id":"wx_00175","speaker":"Ethan","text":"You look very happy for this.","start":307.722,"end":308.967,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00175"]}
-{"session_id":"Game9","turn_id":"wx_00176","speaker":"Ethan","text":"Whatever this comes out to be.","start":309.027,"end":310.092,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00176"]}
-{"session_id":"Game9","turn_id":"wx_00177","speaker":"Manon","text":"There's someone at the door.","start":310.253,"end":311.117,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00177"]}
-{"session_id":"Game9","turn_id":"wx_00178","speaker":"Manon","text":"I think it's Junk 2.","start":311.137,"end":311.88,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00178"]}
+{"session_id":"Game9","turn_id":"wx_00175","speaker":"Ethan","text":"You look very happy for this. Whatever this comes out to be.","start":307.722,"end":310.092,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00175","wx_00176"]}
+{"session_id":"Game9","turn_id":"wx_00177","speaker":"Manon","text":"There's someone at the door. I think it's Junk 2.","start":310.253,"end":311.88,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00177","wx_00178"]}
 {"session_id":"Game9","turn_id":"wx_00179","speaker":"Jack","text":"Oh, yeah.","start":312.705,"end":313.04,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00179"]}
 {"session_id":"Game9","turn_id":"wx_00180","speaker":"Ethan","text":"Which one are you playing? Play?","start":314.387,"end":315.34,"speaker_candidates":[],"source_ids":["wx_00180"]}
 {"session_id":"Game9","turn_id":"wx_00181","speaker":"Jack","text":"Darn.","start":317.88,"end":318.325,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00181"]}
-{"session_id":"Game9","turn_id":"wx_00182","speaker":"Manon","text":"I","start":318.851,"end":318.912,"speaker_candidates":[],"source_ids":["wx_00182"]}
-{"session_id":"Game9","turn_id":"wx_00183","speaker":"Manon","text":"was not given a choice.","start":318.952,"end":319.68,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00183"]}
-{"session_id":"Game9","turn_id":"wx_00184","speaker":"Ethan","text":"Alright,","start":320.962,"end":321.164,"speaker_candidates":[],"source_ids":["wx_00184"]}
-{"session_id":"Game9","turn_id":"wx_00185","speaker":"Ethan","text":"we have","start":321.184,"end":321.366,"speaker_candidates":[],"source_ids":["wx_00185"]}
-{"session_id":"Game9","turn_id":"wx_00186","speaker":"Ethan","text":"a","start":321.386,"end":321.407,"speaker_candidates":[],"source_ids":["wx_00186"]}
-{"session_id":"Game9","turn_id":"wx_00187","speaker":"Ethan","text":"moderator.","start":321.427,"end":322.013,"speaker_candidates":[],"source_ids":["wx_00187"]}
+{"session_id":"Game9","turn_id":"wx_00182","speaker":"Manon","text":"I was not given a choice.","start":318.851,"end":319.68,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00182","wx_00183"]}
+{"session_id":"Game9","turn_id":"wx_00184","speaker":"Ethan","text":"Alright, we have a moderator.","start":320.962,"end":322.013,"speaker_candidates":[],"source_ids":["wx_00184","wx_00185","wx_00186","wx_00187"]}
 {"session_id":"Game9","turn_id":"wx_00188","speaker":"Matthew","text":"not given a choice.","start":322.053,"end":322.74,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00188"]}
-{"session_id":"Game9","turn_id":"wx_00189","speaker":"Ethan","text":"Not given a choice.","start":323.963,"end":324.768,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00189"]}
-{"session_id":"Game9","turn_id":"wx_00190","speaker":"Ethan","text":"Matthew also said he was","start":324.97,"end":325.976,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00190"]}
-{"session_id":"Game9","turn_id":"wx_00191","speaker":"Ethan","text":"Not given a choice.","start":325.996,"end":326.479,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00191"]}
+{"session_id":"Game9","turn_id":"wx_00189","speaker":"Ethan","text":"Not given a choice. Matthew also said he was Not given a choice.","start":323.963,"end":326.479,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00189","wx_00190","wx_00191"]}
 {"session_id":"Game9","turn_id":"wx_00192","speaker":"Ethan","text":"Okay.","start":327.843,"end":328.207,"speaker_candidates":[],"source_ids":["wx_00192"]}
 {"session_id":"Game9","turn_id":"wx_00193","speaker":"Jack","text":"Matthew's not... Okay.","start":328.732,"end":329.5,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00193"]}
 {"session_id":"Game9","turn_id":"wx_00194","speaker":"Ethan","text":"Very suspicious.","start":331.162,"end":332.2,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00194"]}
-{"session_id":"Game9","turn_id":"manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e","speaker":"Matthew","text":"I am","start":332.254,"end":333.374,"speaker_candidates":[],"source_ids":["manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e"]}
-{"session_id":"Game9","turn_id":"wx_00195","speaker":"Matthew","text":"not fascist, though.","start":333.375,"end":333.979,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00195"]}
-{"session_id":"Game9","turn_id":"wx_00196","speaker":"Manon","text":"I mean,","start":336.283,"end":336.504,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00196"]}
-{"session_id":"Game9","turn_id":"wx_00197","speaker":"Manon","text":"so was Hester.","start":336.524,"end":337.812,"speaker_candidates":[],"source_ids":["wx_00197"]}
+{"session_id":"Game9","turn_id":"manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e","speaker":"Matthew","text":"I am not fascist, though.","start":332.254,"end":333.979,"speaker_candidates":["SPEAKER_01"],"source_ids":["manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e","wx_00195"]}
+{"session_id":"Game9","turn_id":"wx_00196","speaker":"Manon","text":"I mean, so was Hester.","start":336.283,"end":337.812,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00196","wx_00197"]}
 {"session_id":"Game9","turn_id":"wx_00198","speaker":"Mariah","text":"But you think all of us are liberal.","start":337.832,"end":339.8,"speaker_candidates":[],"source_ids":["wx_00198"]}
 {"session_id":"Game9","turn_id":"wx_00199","speaker":"Manon","text":"He was sponsored by the church.","start":337.953,"end":339.3,"speaker_candidates":[],"source_ids":["wx_00199"]}
 {"session_id":"Game9","turn_id":"wx_00202","speaker":"Matthew","text":"Yeah, because you've all played liberal cards.","start":340.06,"end":342.027,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00202"]}
@@ -221,118 +161,76 @@
 {"session_id":"Game9","turn_id":"wx_00207","speaker":"Matthew","text":"You know, I'm mixing it up.","start":350.082,"end":351.39,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00207"]}
 {"session_id":"Game9","turn_id":"wx_00208","speaker":"Ethan","text":"I'll trust him for once.","start":351.43,"end":352.306,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00208"]}
 {"session_id":"Game9","turn_id":"manual_7ddefe05-630d-482c-a767-784e27354c3a","speaker":"Matthew","text":"It's a good time.","start":352.341,"end":354.341,"speaker_candidates":[],"source_ids":["manual_7ddefe05-630d-482c-a767-784e27354c3a"]}
-{"session_id":"Game9","turn_id":"wx_00209","speaker":"Videep","text":"Alright,","start":355.061,"end":355.302,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00209"]}
-{"session_id":"Game9","turn_id":"wx_00210","speaker":"Videep","text":"everyone finish your thing.","start":355.382,"end":356.124,"speaker_candidates":[],"source_ids":["wx_00210"]}
-{"session_id":"Game9","turn_id":"wx_00211","speaker":"Manon","text":"Alright,","start":356.144,"end":356.666,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00211"]}
-{"session_id":"Game9","turn_id":"wx_00212","speaker":"Manon","text":"dude. Yeah,","start":356.686,"end":357.528,"speaker_candidates":[],"source_ids":["wx_00212"]}
-{"session_id":"Game9","turn_id":"wx_00213","speaker":"Ethan","text":"I'm not","start":358.13,"end":358.431,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00213"]}
-{"session_id":"Game9","turn_id":"wx_00214","speaker":"Ethan","text":"necessarily...","start":358.491,"end":359.334,"speaker_candidates":[],"source_ids":["wx_00214"]}
-{"session_id":"Game9","turn_id":"wx_00215","speaker":"Ethan","text":"I already had","start":359.374,"end":360.296,"speaker_candidates":[],"source_ids":["wx_00215"]}
+{"session_id":"Game9","turn_id":"wx_00209","speaker":"Videep","text":"Alright, everyone finish your thing.","start":355.061,"end":356.124,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00209","wx_00210"]}
+{"session_id":"Game9","turn_id":"wx_00211","speaker":"Manon","text":"Alright, dude. Yeah,","start":356.144,"end":357.528,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00211","wx_00212"]}
+{"session_id":"Game9","turn_id":"wx_00213","speaker":"Ethan","text":"I'm not necessarily... I already had","start":358.13,"end":360.296,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00213","wx_00214","wx_00215"]}
 {"session_id":"Game9","turn_id":"manual_a145ee3c-e5f7-4530-8169-3243d8f97ef8","speaker":"Videep","text":"Yep. I just did round four now.","start":360.3,"end":363.602,"speaker_candidates":[],"source_ids":["manual_a145ee3c-e5f7-4530-8169-3243d8f97ef8"]}
 {"session_id":"Game9","turn_id":"wx_00216","speaker":"UNKNOWN","text":"Matthew as Fascist.","start":360.437,"end":361.48,"speaker_candidates":[],"source_ids":["wx_00216"]}
-{"session_id":"Game9","turn_id":"wx_00217","speaker":"Matthew","text":"Alright,","start":363.741,"end":365.171,"speaker_candidates":[],"source_ids":["wx_00217"]}
-{"session_id":"Game9","turn_id":"wx_00218","speaker":"Matthew","text":"Ethan thinks I am fascist.","start":365.251,"end":366.48,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00218"]}
+{"session_id":"Game9","turn_id":"wx_00217","speaker":"Matthew","text":"Alright, Ethan thinks I am fascist.","start":363.741,"end":366.48,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00217","wx_00218"]}
 {"session_id":"Game9","turn_id":"wx_00219","speaker":"Matthew","text":"By process of elimination.","start":368.708,"end":369.62,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00219"]}
 {"session_id":"Game9","turn_id":"wx_00221","speaker":"Manon","text":"It's gone.","start":376.613,"end":376.9,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00221"]}
 {"session_id":"Game9","turn_id":"wx_00222","speaker":"Manon","text":"Nice. let's","start":379.321,"end":380.042,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00222"]}
 {"session_id":"Game9","turn_id":"wx_00223","speaker":"Jack","text":"cool.","start":380.082,"end":380.444,"speaker_candidates":[],"source_ids":["wx_00223"]}
 {"session_id":"Game9","turn_id":"manual_d9a56cdd-053d-4337-b180-131eb087f304","speaker":"Matthew","text":"Yes.","start":380.523,"end":382.523,"speaker_candidates":[],"source_ids":["manual_d9a56cdd-053d-4337-b180-131eb087f304"]}
 {"session_id":"Game9","turn_id":"wx_00225","speaker":"Jack","text":"did you discard a fascist?","start":381.2,"end":383.368,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00225"]}
-{"session_id":"Game9","turn_id":"wx_00226","speaker":"Ethan","text":"I","start":383.529,"end":383.589,"speaker_candidates":[],"source_ids":["wx_00226"]}
-{"session_id":"Game9","turn_id":"wx_00227","speaker":"Ethan","text":"was going to give Vadip a chance to be my Chancellor.","start":383.649,"end":385.974,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00227"]}
-{"session_id":"Game9","turn_id":"wx_00228","speaker":"Ethan","text":"But now, here we are.","start":386.054,"end":386.975,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00228"]}
-{"session_id":"Game9","turn_id":"wx_00229","speaker":"Jack","text":"What did you","start":387.777,"end":388.098,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00229"]}
-{"session_id":"Game9","turn_id":"wx_00230","speaker":"Jack","text":"discard?","start":388.138,"end":388.599,"speaker_candidates":[],"source_ids":["wx_00230"]}
-{"session_id":"Game9","turn_id":"wx_00231","speaker":"Manon","text":"A","start":388.619,"end":388.639,"speaker_candidates":[],"source_ids":["wx_00231"]}
-{"session_id":"Game9","turn_id":"wx_00232","speaker":"Manon","text":"fascist. Okay.","start":388.819,"end":389.26,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00232"]}
-{"session_id":"Game9","turn_id":"wx_00233","speaker":"Jack","text":"Everyone's discarding a lot","start":391.84,"end":392.844,"speaker_candidates":[],"source_ids":["wx_00233"]}
-{"session_id":"Game9","turn_id":"wx_00234","speaker":"Jack","text":"of fascists.","start":392.884,"end":394.108,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00234"]}
-{"session_id":"Game9","turn_id":"wx_00235","speaker":"Jack","text":"Fascists, yeah.","start":394.449,"end":395.345,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00235"]}
+{"session_id":"Game9","turn_id":"wx_00226","speaker":"Ethan","text":"I was going to give Vadip a chance to be my Chancellor. But now, here we are.","start":383.529,"end":386.975,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00226","wx_00227","wx_00228"]}
+{"session_id":"Game9","turn_id":"wx_00229","speaker":"Jack","text":"What did you discard?","start":387.777,"end":388.599,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00229","wx_00230"]}
+{"session_id":"Game9","turn_id":"wx_00231","speaker":"Manon","text":"A fascist. Okay.","start":388.619,"end":389.26,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00231","wx_00232"]}
+{"session_id":"Game9","turn_id":"wx_00233","speaker":"Jack","text":"Everyone's discarding a lot of fascists. Fascists, yeah.","start":391.84,"end":395.345,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00233","wx_00234","wx_00235"]}
 {"session_id":"Game9","turn_id":"manual_e463a242-b73a-4430-8080-030da06848ef","speaker":"Manon","text":"Isn't that how we win?","start":395.447,"end":397.447,"speaker_candidates":[],"source_ids":["manual_e463a242-b73a-4430-8080-030da06848ef"]}
 {"session_id":"Game9","turn_id":"wx_00237","speaker":"Ethan","text":"Alright.","start":398.301,"end":398.722,"speaker_candidates":[],"source_ids":["wx_00237"]}
 {"session_id":"Game9","turn_id":"manual_dd0bada1-bec5-472a-a0bd-a189519e6b49","speaker":"Matthew","text":"I feel like that's just what everyone's going to say.","start":398.5,"end":400.945,"speaker_candidates":[],"source_ids":["manual_dd0bada1-bec5-472a-a0bd-a189519e6b49"]}
 {"session_id":"Game9","turn_id":"wx_00238","speaker":"Manon","text":"Why are you so...","start":400.295,"end":400.859,"speaker_candidates":[],"source_ids":["wx_00238"]}
 {"session_id":"Game9","turn_id":"wx_00239","speaker":"Matthew","text":"Interesting.","start":401.96,"end":402.28,"speaker_candidates":[],"source_ids":["wx_00239"]}
 {"session_id":"Game9","turn_id":"wx_00240","speaker":"Matthew","text":"That is a good point, though.","start":404.766,"end":405.75,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00240"]}
-{"session_id":"Game9","turn_id":"wx_00241","speaker":"Manon","text":"This","start":405.87,"end":406.031,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00241"]}
-{"session_id":"Game9","turn_id":"wx_00242","speaker":"Manon","text":"is","start":406.071,"end":406.151,"speaker_candidates":[],"source_ids":["wx_00242"]}
-{"session_id":"Game9","turn_id":"wx_00243","speaker":"Manon","text":"going to be round five.","start":406.272,"end":407.235,"speaker_candidates":[],"source_ids":["wx_00243"]}
+{"session_id":"Game9","turn_id":"wx_00241","speaker":"Manon","text":"This is going to be round five.","start":405.87,"end":407.235,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00241","wx_00242","wx_00243"]}
 {"session_id":"Game9","turn_id":"wx_00244","speaker":"Matthew","text":"If you hink about it, though.","start":406.9,"end":408.058,"speaker_candidates":[],"source_ids":["wx_00244"]}
 {"session_id":"Game9","turn_id":"wx_00245","speaker":"Videep","text":"Is everyone done?","start":408.099,"end":408.48,"speaker_candidates":[],"source_ids":["wx_00245"]}
-{"session_id":"Game9","turn_id":"wx_00246","speaker":"Matthew","text":"If you","start":409.541,"end":409.721,"speaker_candidates":[],"source_ids":["wx_00246"]}
-{"session_id":"Game9","turn_id":"wx_00247","speaker":"Matthew","text":"think","start":409.741,"end":409.881,"speaker_candidates":[],"source_ids":["wx_00247"]}
-{"session_id":"Game9","turn_id":"wx_00248","speaker":"Matthew","text":"about","start":409.901,"end":410.001,"speaker_candidates":[],"source_ids":["wx_00248"]}
-{"session_id":"Game9","turn_id":"wx_00249","speaker":"Matthew","text":"it, that means...","start":410.022,"end":410.5,"speaker_candidates":[],"source_ids":["wx_00249"]}
+{"session_id":"Game9","turn_id":"wx_00246","speaker":"Matthew","text":"If you think about it, that means...","start":409.541,"end":410.5,"speaker_candidates":[],"source_ids":["wx_00246","wx_00247","wx_00248","wx_00249"]}
 {"session_id":"Game9","turn_id":"wx_00250","speaker":"Jack","text":"There's two more left in there.","start":410.302,"end":411.8,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00250"]}
 {"session_id":"Game9","turn_id":"wx_00251","speaker":"Matthew","text":"That makes me think...","start":411.7,"end":412.8,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00251"]}
-{"session_id":"Game9","turn_id":"wx_00252","speaker":"Ethan","text":"Who should I give a","start":411.825,"end":412.507,"speaker_candidates":[],"source_ids":["wx_00252"]}
-{"session_id":"Game9","turn_id":"wx_00253","speaker":"Ethan","text":"choice to? Jack","start":412.547,"end":413.308,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00253"]}
+{"session_id":"Game9","turn_id":"wx_00252","speaker":"Ethan","text":"Who should I give a choice to? Jack","start":411.825,"end":413.308,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00252","wx_00253"]}
 {"session_id":"Game9","turn_id":"wx_00255","speaker":"Videep","text":"Is everyone good?","start":413.3,"end":414.23,"speaker_candidates":[],"source_ids":["wx_00255"]}
 {"session_id":"Game9","turn_id":"wx_00254","speaker":"Ethan","text":"or Matthew?","start":413.328,"end":414.6,"speaker_candidates":[],"source_ids":["wx_00254"]}
 {"session_id":"Game9","turn_id":"wx_00256","speaker":"Matthew","text":"Yes.","start":414.25,"end":414.471,"speaker_candidates":[],"source_ids":["wx_00256"]}
-{"session_id":"Game9","turn_id":"wx_00257","speaker":"Ethan","text":"I know the least about","start":414.8,"end":416.214,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00257"]}
-{"session_id":"Game9","turn_id":"wx_00258","speaker":"Ethan","text":"you. Do you want to do it?","start":416.234,"end":416.936,"speaker_candidates":[],"source_ids":["wx_00258"]}
+{"session_id":"Game9","turn_id":"wx_00257","speaker":"Ethan","text":"I know the least about you. Do you want to do it?","start":414.8,"end":416.936,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00257","wx_00258"]}
 {"session_id":"Game9","turn_id":"wx_00259","speaker":"Matthew","text":"Yeah. I think you need more information about me.","start":417.196,"end":418.9,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00259"]}
 {"session_id":"Game9","turn_id":"wx_00260","speaker":"Ethan","text":"I have a lot of friends.","start":421.08,"end":422.082,"speaker_candidates":[],"source_ids":["wx_00260"]}
 {"session_id":"Game9","turn_id":"wx_00261","speaker":"Matthew","text":"I'm being very honest.","start":422.142,"end":423.043,"speaker_candidates":[],"source_ids":["wx_00261"]}
 {"session_id":"Game9","turn_id":"wx_00262","speaker":"Manon","text":"These two things were just sus.","start":423.063,"end":423.925,"speaker_candidates":[],"source_ids":["wx_00262"]}
 {"session_id":"Game9","turn_id":"wx_00263","speaker":"Matthew","text":"I think you need more information.","start":424.005,"end":424.986,"speaker_candidates":[],"source_ids":["wx_00263"]}
-{"session_id":"Game9","turn_id":"wx_00264","speaker":"Manon","text":"They were pretty sus. What?","start":425.007,"end":426.028,"speaker_candidates":[],"source_ids":["wx_00264"]}
-{"session_id":"Game9","turn_id":"wx_00266","speaker":"Manon","text":"it to me. And he was like, yeah, give it to me.","start":426.749,"end":428.392,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00266"]}
-{"session_id":"Game9","turn_id":"wx_00267","speaker":"Manon","text":"You need more information about me.","start":428.412,"end":429.814,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00267"]}
-{"session_id":"Game9","turn_id":"wx_00268","speaker":"Manon","text":"Just give it","start":430.375,"end":430.916,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00268"]}
-{"session_id":"Game9","turn_id":"wx_00269","speaker":"Manon","text":"to Mariah.","start":430.936,"end":431.539,"speaker_candidates":[],"source_ids":["wx_00269"]}
+{"session_id":"Game9","turn_id":"wx_00264","speaker":"Manon","text":"They were pretty sus. What? it to me. And he was like, yeah, give it to me. You need more information about me. Just give it to Mariah.","start":425.007,"end":431.539,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00264","wx_00266","wx_00267","wx_00268","wx_00269"]}
 {"session_id":"Game9","turn_id":"manual_92ac4d63-8d06-4865-ab87-11dbb876a961","speaker":"Jack","text":"You can give it to me because I'll play Liberal.","start":431.0,"end":433.557,"speaker_candidates":[],"source_ids":["manual_92ac4d63-8d06-4865-ab87-11dbb876a961"]}
 {"session_id":"Game9","turn_id":"wx_00270","speaker":"Ethan","text":"You want me to give it to Mariah?","start":432.478,"end":433.56,"speaker_candidates":[],"source_ids":["wx_00270"]}
 {"session_id":"Game9","turn_id":"wx_00271","speaker":"Manon","text":"Yeah.","start":433.6,"end":433.7,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00271"]}
-{"session_id":"Game9","turn_id":"wx_00272","speaker":"Mariah","text":"I","start":434.48,"end":434.56,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00272"]}
-{"session_id":"Game9","turn_id":"wx_00273","speaker":"Mariah","text":"guess...","start":434.6,"end":435.28,"speaker_candidates":[],"source_ids":["wx_00273"]}
+{"session_id":"Game9","turn_id":"wx_00272","speaker":"Mariah","text":"I guess...","start":434.48,"end":435.28,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00272","wx_00273"]}
 {"session_id":"Game9","turn_id":"manual_71124063-90e9-4994-b7e9-b20c42c5dcfc","speaker":"Matthew","text":"I'm saying that because I've played fascist","start":435.388,"end":437.6,"speaker_candidates":[],"source_ids":["manual_71124063-90e9-4994-b7e9-b20c42c5dcfc"]}
 {"session_id":"Game9","turn_id":"wx_00274","speaker":"Mariah","text":"I... I wan't given a choice, but he was.","start":436.024,"end":440.0,"speaker_candidates":[],"source_ids":["wx_00274"]}
 {"session_id":"Game9","turn_id":"wx_00275","speaker":"Jack","text":"I think he's trying to avoid Liberals.","start":437.547,"end":438.93,"speaker_candidates":[],"source_ids":["wx_00275"]}
 {"session_id":"Game9","turn_id":"wx_00277","speaker":"Videep","text":"He's trying to what?","start":439.716,"end":440.413,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00277"]}
-{"session_id":"Game9","turn_id":"wx_00278","speaker":"Jack","text":"He's","start":440.453,"end":440.554,"speaker_candidates":[],"source_ids":["wx_00278"]}
-{"session_id":"Game9","turn_id":"wx_00279","speaker":"Jack","text":"trying to avoid the","start":440.574,"end":441.195,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00279"]}
-{"session_id":"Game9","turn_id":"wx_00280","speaker":"Jack","text":"Liberals.","start":441.235,"end":441.4,"speaker_candidates":[],"source_ids":["wx_00280"]}
+{"session_id":"Game9","turn_id":"wx_00278","speaker":"Jack","text":"He's trying to avoid the Liberals.","start":440.453,"end":441.4,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00278","wx_00279","wx_00280"]}
 {"session_id":"Game9","turn_id":"manual_cfefd72b-49f8-4336-9bd4-d5dc136a4f95","speaker":"Manon","text":"That's why I played Matthew- Videep chancellor.","start":441.551,"end":443.7,"speaker_candidates":[],"source_ids":["manual_cfefd72b-49f8-4336-9bd4-d5dc136a4f95"]}
 {"session_id":"Game9","turn_id":"wx_00281","speaker":"Ethan","text":"So you're not Liberal?","start":442.899,"end":443.48,"speaker_candidates":[],"source_ids":["wx_00281"]}
 {"session_id":"Game9","turn_id":"wx_00282","speaker":"Jack","text":"No, I said he's trying to avoid the Liberals.","start":444.862,"end":446.892,"speaker_candidates":[],"source_ids":["wx_00282"]}
-{"session_id":"Game9","turn_id":"wx_00283","speaker":"Mariah","text":"Who has been given","start":446.932,"end":448.057,"speaker_candidates":[],"source_ids":["wx_00283"]}
-{"session_id":"Game9","turn_id":"wx_00284","speaker":"Mariah","text":"a choice","start":448.097,"end":448.399,"speaker_candidates":[],"source_ids":["wx_00284"]}
-{"session_id":"Game9","turn_id":"wx_00285","speaker":"Mariah","text":"so far?","start":448.419,"end":448.68,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00285"]}
+{"session_id":"Game9","turn_id":"wx_00283","speaker":"Mariah","text":"Who has been given a choice so far?","start":446.932,"end":448.68,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00283","wx_00284","wx_00285"]}
 {"session_id":"Game9","turn_id":"wx_00286","speaker":"Mariah","text":"Like, who has","start":449.701,"end":450.082,"speaker_candidates":[],"source_ids":["wx_00286"]}
 {"session_id":"Game9","turn_id":"wx_00287","speaker":"UNKNOWN","text":"gotten a choice at","start":450.102,"end":450.844,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00287"]}
-{"session_id":"Game9","turn_id":"wx_00288","speaker":"Mariah","text":"some","start":450.884,"end":451.084,"speaker_candidates":[],"source_ids":["wx_00288"]}
-{"session_id":"Game9","turn_id":"wx_00289","speaker":"Mariah","text":"point?","start":451.104,"end":451.445,"speaker_candidates":[],"source_ids":["wx_00289"]}
-{"session_id":"Game9","turn_id":"wx_00290","speaker":"Ethan","text":"I have. Jack gave me a","start":452.027,"end":452.949,"speaker_candidates":[],"source_ids":["wx_00290"]}
-{"session_id":"Game9","turn_id":"wx_00291","speaker":"Ethan","text":"choice.","start":452.969,"end":453.27,"speaker_candidates":[],"source_ids":["wx_00291"]}
-{"session_id":"Game9","turn_id":"wx_00292","speaker":"Ethan","text":"That's","start":453.29,"end":453.451,"speaker_candidates":[],"source_ids":["wx_00292"]}
-{"session_id":"Game9","turn_id":"wx_00293","speaker":"Ethan","text":"why","start":453.491,"end":453.591,"speaker_candidates":[],"source_ids":["wx_00293"]}
-{"session_id":"Game9","turn_id":"wx_00294","speaker":"Ethan","text":"I kind of...","start":453.611,"end":454.061,"speaker_candidates":[],"source_ids":["wx_00294"]}
+{"session_id":"Game9","turn_id":"wx_00288","speaker":"Mariah","text":"some point?","start":450.884,"end":451.445,"speaker_candidates":[],"source_ids":["wx_00288","wx_00289"]}
+{"session_id":"Game9","turn_id":"wx_00290","speaker":"Ethan","text":"I have. Jack gave me a choice. That's why I kind of...","start":452.027,"end":454.061,"speaker_candidates":[],"source_ids":["wx_00290","wx_00291","wx_00292","wx_00293","wx_00294"]}
 {"session_id":"Game9","turn_id":"manual_63063b27-a36e-4ab2-b1a0-300d663d2abe","speaker":"Mariah","text":"You've had a choice. Ok, so,","start":453.9,"end":456.142,"speaker_candidates":[],"source_ids":["manual_63063b27-a36e-4ab2-b1a0-300d663d2abe"]}
-{"session_id":"Game9","turn_id":"wx_00295","speaker":"Ethan","text":"Give","start":454.854,"end":454.995,"speaker_candidates":[],"source_ids":["wx_00295"]}
-{"session_id":"Game9","turn_id":"wx_00296","speaker":"Ethan","text":"it","start":455.015,"end":455.055,"speaker_candidates":[],"source_ids":["wx_00296"]}
-{"session_id":"Game9","turn_id":"wx_00297","speaker":"Ethan","text":"to Jack. Jack gave me a","start":455.075,"end":455.837,"speaker_candidates":[],"source_ids":["wx_00297"]}
-{"session_id":"Game9","turn_id":"wx_00298","speaker":"Ethan","text":"choice.","start":455.857,"end":456.098,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00298"]}
+{"session_id":"Game9","turn_id":"wx_00295","speaker":"Ethan","text":"Give it to Jack. Jack gave me a choice.","start":454.854,"end":456.098,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00295","wx_00296","wx_00297","wx_00298"]}
 {"session_id":"Game9","turn_id":"wx_00299","speaker":"Jack","text":"All right.","start":456.118,"end":456.92,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00299"]}
 {"session_id":"Game9","turn_id":"wx_00300","speaker":"Matthew","text":"Okay.","start":458.613,"end":458.74,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00300"]}
 {"session_id":"Game9","turn_id":"wx_00301","speaker":"Ethan","text":"Somebody should still suss out Matthew, though.","start":461.163,"end":462.6,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00301"]}
-{"session_id":"Game9","turn_id":"wx_00302","speaker":"Ethan","text":"All right.","start":463.941,"end":464.262,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00302"]}
-{"session_id":"Game9","turn_id":"wx_00303","speaker":"Ethan","text":"It passes.","start":464.282,"end":464.608,"speaker_candidates":[],"source_ids":["wx_00303"]}
+{"session_id":"Game9","turn_id":"wx_00302","speaker":"Ethan","text":"All right. It passes.","start":463.941,"end":464.608,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00302","wx_00303"]}
 {"session_id":"Game9","turn_id":"manual_1b95c8fe-e9af-4203-b14b-8d4057f5ad57","speaker":"Mariah","text":"Well, I'll be next, so...","start":464.6,"end":466.836,"speaker_candidates":[],"source_ids":["manual_1b95c8fe-e9af-4203-b14b-8d4057f5ad57"]}
 {"session_id":"Game9","turn_id":"wx_00304","speaker":"Matthew","text":"I think I know.","start":465.625,"end":466.086,"speaker_candidates":[],"source_ids":["wx_00304"]}
-{"session_id":"Game9","turn_id":"wx_00305","speaker":"Mariah","text":"But I","start":466.106,"end":466.527,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00305"]}
-{"session_id":"Game9","turn_id":"wx_00306","speaker":"Mariah","text":"think either of","start":467.429,"end":468.391,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00306"]}
-{"session_id":"Game9","turn_id":"wx_00307","speaker":"Mariah","text":"you two.","start":468.411,"end":468.6,"speaker_candidates":[],"source_ids":["wx_00307"]}
-{"session_id":"Game9","turn_id":"manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48","speaker":"Ethan","text":"Which one's wrong?","start":468.8,"end":469.6,"speaker_candidates":[],"source_ids":["manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48"]}
-{"session_id":"Game9","turn_id":"wx_00308","speaker":"Ethan","text":"No, this one. Ok.","start":469.653,"end":470.52,"speaker_candidates":[],"source_ids":["wx_00308"]}
+{"session_id":"Game9","turn_id":"wx_00305","speaker":"Mariah","text":"But I think either of you two.","start":466.106,"end":468.6,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00305","wx_00306","wx_00307"]}
+{"session_id":"Game9","turn_id":"manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48","speaker":"Ethan","text":"Which one's wrong? No, this one. Ok.","start":468.8,"end":470.52,"speaker_candidates":[],"source_ids":["manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48","wx_00308"]}
 {"session_id":"Game9","turn_id":"manual_5684da6f-7a40-421c-8ff1-62c5839bf9a5","speaker":"Jack","text":"Yeah, yeah, yeah.","start":470.0,"end":470.872,"speaker_candidates":[],"source_ids":["manual_5684da6f-7a40-421c-8ff1-62c5839bf9a5"]}
-{"session_id":"Game9","turn_id":"wx_00309","speaker":"Matthew","text":"This is a","start":470.956,"end":471.317,"speaker_candidates":[],"source_ids":["wx_00309"]}
-{"session_id":"Game9","turn_id":"wx_00310","speaker":"Matthew","text":"big","start":471.337,"end":471.397,"speaker_candidates":[],"source_ids":["wx_00310"]}
-{"session_id":"Game9","turn_id":"wx_00311","speaker":"Matthew","text":"one.","start":471.417,"end":471.658,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00311"]}
+{"session_id":"Game9","turn_id":"wx_00309","speaker":"Matthew","text":"This is a big one.","start":470.956,"end":471.658,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00309","wx_00310","wx_00311"]}
 {"session_id":"Game9","turn_id":"wx_00312","speaker":"Manon","text":"One more.","start":472.5,"end":472.64,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00312"]}
-{"session_id":"Game9","turn_id":"wx_00313","speaker":"Manon","text":"Yeah. See, now there are like two left.","start":473.921,"end":475.565,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00313"]}
-{"session_id":"Game9","turn_id":"wx_00314","speaker":"Manon","text":"I think somebody put one card back","start":475.585,"end":478.493,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00314"]}
+{"session_id":"Game9","turn_id":"wx_00313","speaker":"Manon","text":"Yeah. See, now there are like two left. I think somebody put one card back","start":473.921,"end":478.493,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00313","wx_00314"]}
 {"session_id":"Game9","turn_id":"wx_00315","speaker":"Manon","text":"in the last game.","start":479.677,"end":480.338,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00315"]}
 {"session_id":"Game9","turn_id":"wx_00316","speaker":"Matthew","text":"Mm -hmm.","start":480.78,"end":480.94,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00316"]}
 {"session_id":"Game9","turn_id":"wx_00317","speaker":"Mariah","text":"Oh, like on the deck? Yeah.","start":482.286,"end":483.098,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00317"]}
@@ -345,163 +243,88 @@
 {"session_id":"Game9","turn_id":"wx_00323","speaker":"Jack","text":"Three...","start":496.223,"end":496.825,"speaker_candidates":[],"source_ids":["wx_00323"]}
 {"session_id":"Game9","turn_id":"wx_00324","speaker":"Manon","text":"choice to give him? No.","start":496.845,"end":498.13,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00324"]}
 {"session_id":"Game9","turn_id":"wx_00325","speaker":"Jack","text":"Three fascists.","start":498.271,"end":498.793,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00325"]}
-{"session_id":"Game9","turn_id":"wx_00326","speaker":"Mariah","text":"What does that make","start":499.455,"end":499.937,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00326"]}
-{"session_id":"Game9","turn_id":"wx_00327","speaker":"Mariah","text":"you feel? I have three","start":499.957,"end":500.519,"speaker_candidates":[],"source_ids":["wx_00327"]}
+{"session_id":"Game9","turn_id":"wx_00326","speaker":"Mariah","text":"What does that make you feel? I have three","start":499.455,"end":500.519,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00326","wx_00327"]}
 {"session_id":"Game9","turn_id":"wx_00328","speaker":"Manon","text":"fascists.","start":500.579,"end":500.76,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00328"]}
-{"session_id":"Game9","turn_id":"wx_00329","speaker":"Ethan","text":"You can't mark","start":503.581,"end":504.064,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00329"]}
-{"session_id":"Game9","turn_id":"wx_00330","speaker":"Ethan","text":"yourself as fascist.","start":504.084,"end":504.869,"speaker_candidates":[],"source_ids":["wx_00330"]}
+{"session_id":"Game9","turn_id":"wx_00329","speaker":"Ethan","text":"You can't mark yourself as fascist.","start":503.581,"end":504.869,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00329","wx_00330"]}
 {"session_id":"Game9","turn_id":"wx_00331","speaker":"Videep","text":"Is everyone","start":507.724,"end":508.068,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00331"]}
 {"session_id":"Game9","turn_id":"wx_00332","speaker":"UNKNOWN","text":"good? Oh, no.","start":508.088,"end":509.12,"speaker_candidates":[],"source_ids":["wx_00332"]}
 {"session_id":"Game9","turn_id":"wx_00333","speaker":"Ethan","text":"Yeah, I'm sorry, Jack.","start":510.844,"end":511.497,"speaker_candidates":[],"source_ids":["wx_00333"]}
-{"session_id":"Game9","turn_id":"wx_00334","speaker":"Jack","text":"It's","start":512.782,"end":513.032,"speaker_candidates":[],"source_ids":["wx_00334"]}
-{"session_id":"Game9","turn_id":"wx_00335","speaker":"Jack","text":"okay.","start":513.053,"end":513.219,"speaker_candidates":[],"source_ids":["wx_00335"]}
+{"session_id":"Game9","turn_id":"wx_00334","speaker":"Jack","text":"It's okay.","start":512.782,"end":513.219,"speaker_candidates":[],"source_ids":["wx_00334","wx_00335"]}
 {"session_id":"Game9","turn_id":"wx_00336","speaker":"Videep","text":"Everyone good? Okay.","start":514.68,"end":516.807,"speaker_candidates":[],"source_ids":["wx_00336"]}
 {"session_id":"Game9","turn_id":"manual_72b2afa4-1baf-42ab-b01c-7cebbaeb1d6d","speaker":"Mariah","text":"Ok, so you still say you were not given a choice.","start":515.234,"end":517.417,"speaker_candidates":[],"source_ids":["manual_72b2afa4-1baf-42ab-b01c-7cebbaeb1d6d"]}
 {"session_id":"Game9","turn_id":"wx_00337","speaker":"Jack","text":"Yeah, I wasn't.","start":517.164,"end":517.825,"speaker_candidates":[],"source_ids":["wx_00337"]}
 {"session_id":"Game9","turn_id":"wx_00338","speaker":"Ethan","text":"He was not given a choice.","start":518.446,"end":519.427,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00338"]}
-{"session_id":"Game9","turn_id":"wx_00339","speaker":"Jack","text":"Yeah.","start":519.447,"end":519.748,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00339"]}
-{"session_id":"Game9","turn_id":"wx_00340","speaker":"Jack","text":"So there's two Liberals right there.","start":520.008,"end":521.41,"speaker_candidates":[],"source_ids":["wx_00340"]}
-{"session_id":"Game9","turn_id":"wx_00341","speaker":"Jack","text":"Right, guys?","start":521.791,"end":522.326,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00341"]}
+{"session_id":"Game9","turn_id":"wx_00339","speaker":"Jack","text":"Yeah. So there's two Liberals right there. Right, guys?","start":519.447,"end":522.326,"speaker_candidates":["SPEAKER_02","SPEAKER_03"],"source_ids":["wx_00339","wx_00340","wx_00341"]}
 {"session_id":"Game9","turn_id":"manual_bf740d13-80f0-4d0a-aae7-5ecd2fd20698","speaker":"Manon","text":"You never know.","start":522.399,"end":524.399,"speaker_candidates":[],"source_ids":["manual_bf740d13-80f0-4d0a-aae7-5ecd2fd20698"]}
-{"session_id":"Game9","turn_id":"wx_00342","speaker":"Matthew","text":"I'm not","start":523.393,"end":523.634,"speaker_candidates":[],"source_ids":["wx_00342"]}
-{"session_id":"Game9","turn_id":"wx_00343","speaker":"Matthew","text":"a","start":523.694,"end":523.794,"speaker_candidates":[],"source_ids":["wx_00343"]}
-{"session_id":"Game9","turn_id":"wx_00344","speaker":"Matthew","text":"How I keep ending up in these situations.","start":523.834,"end":525.401,"speaker_candidates":[],"source_ids":["wx_00344"]}
-{"session_id":"Game9","turn_id":"wx_00345","speaker":"Manon","text":"I","start":524.715,"end":524.735,"speaker_candidates":[],"source_ids":["wx_00345"]}
-{"session_id":"Game9","turn_id":"wx_00346","speaker":"Manon","text":"don't","start":524.775,"end":524.916,"speaker_candidates":[],"source_ids":["wx_00346"]}
-{"session_id":"Game9","turn_id":"wx_00347","speaker":"Manon","text":"trust the mouth of a fascist.","start":524.936,"end":525.897,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00347"]}
-{"session_id":"Game9","turn_id":"wx_00348","speaker":"Manon","text":"I don't","start":525.917,"end":526.097,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00348"]}
-{"session_id":"Game9","turn_id":"wx_00349","speaker":"Manon","text":"trust the mouth of","start":526.959,"end":527.359,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00349"]}
-{"session_id":"Game9","turn_id":"wx_00350","speaker":"Manon","text":"a fascist. I'm a Liberal.","start":527.379,"end":527.94,"speaker_candidates":[],"source_ids":["wx_00350"]}
-{"session_id":"Game9","turn_id":"wx_00351","speaker":"Mariah","text":"I don't","start":529.741,"end":529.963,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00351"]}
-{"session_id":"Game9","turn_id":"wx_00352","speaker":"Mariah","text":"trust","start":530.043,"end":530.164,"speaker_candidates":[],"source_ids":["wx_00352"]}
+{"session_id":"Game9","turn_id":"wx_00342","speaker":"Matthew","text":"I'm not a How I keep ending up in these situations.","start":523.393,"end":525.401,"speaker_candidates":[],"source_ids":["wx_00342","wx_00343","wx_00344"]}
+{"session_id":"Game9","turn_id":"wx_00345","speaker":"Manon","text":"I don't trust the mouth of a fascist. I don't trust the mouth of a fascist. I'm a Liberal.","start":524.715,"end":527.94,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00345","wx_00346","wx_00347","wx_00348","wx_00349","wx_00350"]}
+{"session_id":"Game9","turn_id":"wx_00351","speaker":"Mariah","text":"I don't trust","start":529.741,"end":530.164,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00351","wx_00352"]}
 {"session_id":"Game9","turn_id":"manual_547ce630-d635-489d-97a0-6fa14f2a3cc8","speaker":"Matthew","text":"I'm convinced.","start":530.793,"end":532.793,"speaker_candidates":[],"source_ids":["manual_547ce630-d635-489d-97a0-6fa14f2a3cc8"]}
 {"session_id":"Game9","turn_id":"manual_f9a529c5-9e36-43a8-b6da-ecaa28da34f3","speaker":"Manon","text":"I don't trust fascist mouths.","start":530.827,"end":532.827,"speaker_candidates":[],"source_ids":["manual_f9a529c5-9e36-43a8-b6da-ecaa28da34f3"]}
 {"session_id":"Game9","turn_id":"wx_00355","speaker":"Videep","text":"fascists.","start":532.797,"end":533.44,"speaker_candidates":[],"source_ids":["wx_00355"]}
-{"session_id":"Game9","turn_id":"wx_00356","speaker":"Mariah","text":"Who? Okay, wait. Ethan, you put down...","start":534.561,"end":536.283,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00356"]}
-{"session_id":"Game9","turn_id":"wx_00357","speaker":"Mariah","text":"Well, okay. You were president.","start":537.124,"end":538.225,"speaker_candidates":[],"source_ids":["wx_00357"]}
-{"session_id":"Game9","turn_id":"wx_00358","speaker":"Mariah","text":"I play both a Liberal and a fascist now.","start":538.246,"end":539.487,"speaker_candidates":[],"source_ids":["wx_00358"]}
-{"session_id":"Game9","turn_id":"wx_00359","speaker":"Mariah","text":"But you were","start":539.507,"end":539.868,"speaker_candidates":[],"source_ids":["wx_00359"]}
-{"session_id":"Game9","turn_id":"wx_00360","speaker":"Mariah","text":"president for both of the fascists, right?","start":539.928,"end":541.55,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00360"]}
+{"session_id":"Game9","turn_id":"wx_00356","speaker":"Mariah","text":"Who? Okay, wait. Ethan, you put down... Well, okay. You were president. I play both a Liberal and a fascist now. But you were president for both of the fascists, right?","start":534.561,"end":541.55,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00356","wx_00357","wx_00358","wx_00359","wx_00360"]}
 {"session_id":"Game9","turn_id":"wx_00361","speaker":"Jack","text":"No, no, no. Who was","start":541.83,"end":543.112,"speaker_candidates":[],"source_ids":["wx_00361"]}
 {"session_id":"Game9","turn_id":"wx_00362","speaker":"Mariah","text":"fascist?","start":543.152,"end":543.573,"speaker_candidates":[],"source_ids":["wx_00362"]}
-{"session_id":"Game9","turn_id":"wx_00363","speaker":"Manon","text":"That was","start":544.053,"end":544.374,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00363"]}
-{"session_id":"Game9","turn_id":"wx_00364","speaker":"Manon","text":"me.","start":544.394,"end":544.454,"speaker_candidates":[],"source_ids":["wx_00364"]}
-{"session_id":"Game9","turn_id":"wx_00365","speaker":"Ethan","text":"Matthew","start":544.474,"end":544.834,"speaker_candidates":[],"source_ids":["wx_00365"]}
-{"session_id":"Game9","turn_id":"wx_00366","speaker":"Ethan","text":"was","start":545.335,"end":545.475,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00366"]}
-{"session_id":"Game9","turn_id":"wx_00367","speaker":"Ethan","text":"president for that.","start":545.495,"end":546.276,"speaker_candidates":[],"source_ids":["wx_00367"]}
+{"session_id":"Game9","turn_id":"wx_00363","speaker":"Manon","text":"That was me.","start":544.053,"end":544.454,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00363","wx_00364"]}
+{"session_id":"Game9","turn_id":"wx_00365","speaker":"Ethan","text":"Matthew was president for that.","start":544.474,"end":546.276,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00365","wx_00366","wx_00367"]}
 {"session_id":"Game9","turn_id":"wx_00368","speaker":"Matthew","text":"We did.","start":545.7,"end":546.477,"speaker_candidates":[],"source_ids":["wx_00368"]}
-{"session_id":"Game9","turn_id":"wx_00369","speaker":"Manon","text":"Yeah, I didn't have a choice for","start":546.737,"end":548.039,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00369"]}
-{"session_id":"Game9","turn_id":"wx_00370","speaker":"Manon","text":"that one. Okay.","start":548.059,"end":548.559,"speaker_candidates":[],"source_ids":["wx_00370"]}
+{"session_id":"Game9","turn_id":"wx_00369","speaker":"Manon","text":"Yeah, I didn't have a choice for that one. Okay.","start":546.737,"end":548.559,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00369","wx_00370"]}
 {"session_id":"Game9","turn_id":"wx_00371","speaker":"Matthew","text":"And I did not have a choice.","start":548.9,"end":549.962,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00371"]}
 {"session_id":"Game9","turn_id":"manual_3b5ba2d1-6b71-48ff-81a1-a2d0c3e9c19d","speaker":"Ethan","text":"I didn't either.","start":550.403,"end":551.058,"speaker_candidates":[],"source_ids":["manual_3b5ba2d1-6b71-48ff-81a1-a2d0c3e9c19d"]}
-{"session_id":"Game9","turn_id":"wx_00372","speaker":"Mariah","text":"And these two say","start":550.403,"end":551.164,"speaker_candidates":[],"source_ids":["wx_00372"]}
-{"session_id":"Game9","turn_id":"wx_00373","speaker":"Mariah","text":"they also didn't have a choice.","start":551.184,"end":552.387,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00373"]}
-{"session_id":"Game9","turn_id":"wx_00374","speaker":"Ethan","text":"I mean, there was three Liberals","start":552.747,"end":553.829,"speaker_candidates":[],"source_ids":["wx_00374"]}
-{"session_id":"Game9","turn_id":"wx_00375","speaker":"Ethan","text":"already on the board before two fascists came","start":553.849,"end":555.573,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00375"]}
-{"session_id":"Game9","turn_id":"wx_00376","speaker":"Ethan","text":"down, though.","start":555.613,"end":555.933,"speaker_candidates":[],"source_ids":["wx_00376"]}
-{"session_id":"Game9","turn_id":"wx_00377","speaker":"Mariah","text":"Okay.","start":555.953,"end":556.094,"speaker_candidates":[],"source_ids":["wx_00377"]}
-{"session_id":"Game9","turn_id":"wx_00378","speaker":"Mariah","text":"So maybe potential","start":556.114,"end":557.316,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00378"]}
-{"session_id":"Game9","turn_id":"wx_00379","speaker":"Mariah","text":"duo? I don't know.","start":558.218,"end":559.36,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00379"]}
+{"session_id":"Game9","turn_id":"wx_00372","speaker":"Mariah","text":"And these two say they also didn't have a choice.","start":550.403,"end":552.387,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00372","wx_00373"]}
+{"session_id":"Game9","turn_id":"wx_00374","speaker":"Ethan","text":"I mean, there was three Liberals already on the board before two fascists came down, though.","start":552.747,"end":555.933,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00374","wx_00375","wx_00376"]}
+{"session_id":"Game9","turn_id":"wx_00377","speaker":"Mariah","text":"Okay. So maybe potential duo? I don't know.","start":555.953,"end":559.36,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00377","wx_00378","wx_00379"]}
 {"session_id":"Game9","turn_id":"wx_00380","speaker":"Manon","text":"The only person I trust in this game is Videep.","start":560.522,"end":562.411,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00380"]}
-{"session_id":"Game9","turn_id":"wx_00381","speaker":"Ethan","text":"You","start":563.175,"end":563.276,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00381"]}
-{"session_id":"Game9","turn_id":"wx_00382","speaker":"Ethan","text":"really trust","start":563.336,"end":563.758,"speaker_candidates":[],"source_ids":["wx_00382"]}
-{"session_id":"Game9","turn_id":"wx_00383","speaker":"Ethan","text":"Videep?","start":563.778,"end":564.079,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00383"]}
-{"session_id":"Game9","turn_id":"manual_5f726ccc-d623-4a8e-9553-386b01fc40a3","speaker":"Manon","text":"Yeah.","start":564.1,"end":565.778,"speaker_candidates":[],"source_ids":["manual_5f726ccc-d623-4a8e-9553-386b01fc40a3"]}
-{"session_id":"Game9","turn_id":"wx_00384","speaker":"Manon","text":"And if someone kills them,","start":566.102,"end":567.108,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00384"]}
-{"session_id":"Game9","turn_id":"wx_00385","speaker":"Manon","text":"they're","start":567.128,"end":568.294,"speaker_candidates":[],"source_ids":["wx_00385"]}
-{"session_id":"Game9","turn_id":"wx_00386","speaker":"Manon","text":"a fascist.","start":568.314,"end":568.536,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00386"]}
+{"session_id":"Game9","turn_id":"wx_00381","speaker":"Ethan","text":"You really trust Videep?","start":563.175,"end":564.079,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00381","wx_00382","wx_00383"]}
+{"session_id":"Game9","turn_id":"manual_5f726ccc-d623-4a8e-9553-386b01fc40a3","speaker":"Manon","text":"Yeah. And if someone kills them, they're a fascist.","start":564.1,"end":568.536,"speaker_candidates":["SPEAKER_02"],"source_ids":["manual_5f726ccc-d623-4a8e-9553-386b01fc40a3","wx_00384","wx_00385","wx_00386"]}
 {"session_id":"Game9","turn_id":"wx_00387","speaker":"Ethan","text":"All right. All right. Who do you want?","start":568.556,"end":569.34,"speaker_candidates":[],"source_ids":["wx_00387"]}
-{"session_id":"Game9","turn_id":"wx_00388","speaker":"Mariah","text":"I","start":570.3,"end":570.501,"speaker_candidates":[],"source_ids":["wx_00388"]}
-{"session_id":"Game9","turn_id":"wx_00389","speaker":"Mariah","text":"do agree that I trust LaVeep more because I feel like you guys","start":570.541,"end":573.044,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00389"]}
-{"session_id":"Game9","turn_id":"wx_00390","speaker":"Mariah","text":"are, like...","start":573.445,"end":575.027,"speaker_candidates":[],"source_ids":["wx_00390"]}
+{"session_id":"Game9","turn_id":"wx_00388","speaker":"Mariah","text":"I do agree that I trust LaVeep more because I feel like you guys are, like...","start":570.3,"end":575.027,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00388","wx_00389","wx_00390"]}
 {"session_id":"Game9","turn_id":"manual_648a5a9f-673c-4678-8597-64d21ca85ce8","speaker":"Ethan","text":"I... I can't be a chancellor.","start":573.445,"end":575.445,"speaker_candidates":[],"source_ids":["manual_648a5a9f-673c-4678-8597-64d21ca85ce8"]}
-{"session_id":"Game9","turn_id":"wx_00391","speaker":"Jack","text":"anyway. I trust","start":575.047,"end":575.507,"speaker_candidates":[],"source_ids":["wx_00391"]}
-{"session_id":"Game9","turn_id":"wx_00392","speaker":"Jack","text":"Videep.","start":575.527,"end":575.808,"speaker_candidates":[],"source_ids":["wx_00392"]}
-{"session_id":"Game9","turn_id":"wx_00393","speaker":"Jack","text":"Yeah. Give it to Videep.","start":575.828,"end":576.829,"speaker_candidates":[],"source_ids":["wx_00393"]}
-{"session_id":"Game9","turn_id":"wx_00394","speaker":"Mariah","text":"But, okay, the only thing...","start":576.849,"end":577.891,"speaker_candidates":[],"source_ids":["wx_00394"]}
-{"session_id":"Game9","turn_id":"wx_00395","speaker":"Mariah","text":"Yeah, I was going to say, like,","start":577.911,"end":579.473,"speaker_candidates":[],"source_ids":["wx_00395"]}
-{"session_id":"Game9","turn_id":"wx_00396","speaker":"Mariah","text":"we don't have any information about them, so I don't","start":580.254,"end":582.417,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00396"]}
-{"session_id":"Game9","turn_id":"wx_00397","speaker":"Mariah","text":"know. You don't","start":582.437,"end":582.757,"speaker_candidates":[],"source_ids":["wx_00397"]}
-{"session_id":"Game9","turn_id":"wx_00398","speaker":"Videep","text":"have any information about","start":582.777,"end":583.418,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00398"]}
-{"session_id":"Game9","turn_id":"wx_00399","speaker":"Videep","text":"Matthew?","start":583.538,"end":583.879,"speaker_candidates":[],"source_ids":["wx_00399"]}
+{"session_id":"Game9","turn_id":"wx_00391","speaker":"Jack","text":"anyway. I trust Videep. Yeah. Give it to Videep.","start":575.047,"end":576.829,"speaker_candidates":[],"source_ids":["wx_00391","wx_00392","wx_00393"]}
+{"session_id":"Game9","turn_id":"wx_00394","speaker":"Mariah","text":"But, okay, the only thing... Yeah, I was going to say, like, we don't have any information about them, so I don't know. You don't","start":576.849,"end":582.757,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00394","wx_00395","wx_00396","wx_00397"]}
+{"session_id":"Game9","turn_id":"wx_00398","speaker":"Videep","text":"have any information about Matthew?","start":582.777,"end":583.879,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00398","wx_00399"]}
 {"session_id":"Game9","turn_id":"wx_00400","speaker":"Matthew","text":"It's okay. I'm a Liberal.","start":583.899,"end":584.82,"speaker_candidates":[],"source_ids":["wx_00400"]}
-{"session_id":"Game9","turn_id":"wx_00401","speaker":"Manon","text":"find that out because...","start":585.081,"end":586.065,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00401"]}
-{"session_id":"Game9","turn_id":"wx_00402","speaker":"Manon","text":"But...","start":586.526,"end":586.727,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00402"]}
-{"session_id":"Game9","turn_id":"wx_00403","speaker":"Videep","text":"How about,","start":587.068,"end":587.671,"speaker_candidates":[],"source_ids":["wx_00403"]}
-{"session_id":"Game9","turn_id":"wx_00404","speaker":"Videep","text":"actually...","start":587.891,"end":588.393,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00404"]}
+{"session_id":"Game9","turn_id":"wx_00401","speaker":"Manon","text":"find that out because... But...","start":585.081,"end":586.727,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00401","wx_00402"]}
+{"session_id":"Game9","turn_id":"wx_00403","speaker":"Videep","text":"How about, actually...","start":587.068,"end":588.393,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00403","wx_00404"]}
 {"session_id":"Game9","turn_id":"wx_00405","speaker":"Manon","text":"We play it safe right now.","start":589.216,"end":590.18,"speaker_candidates":[],"source_ids":["wx_00405"]}
-{"session_id":"Game9","turn_id":"wx_00406","speaker":"Manon","text":"Like, we","start":591.402,"end":591.765,"speaker_candidates":[],"source_ids":["wx_00406"]}
-{"session_id":"Game9","turn_id":"wx_00407","speaker":"Manon","text":"get to the fourth Liberal guard.","start":591.785,"end":593.278,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00407"]}
-{"session_id":"Game9","turn_id":"wx_00409","speaker":"Videep","text":"No. I think y","start":594.621,"end":596.144,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00409"]}
-{"session_id":"Game9","turn_id":"wx_00410","speaker":"Videep","text":"'all don't want me to be chancellor if","start":596.966,"end":599.09,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00410"]}
-{"session_id":"Game9","turn_id":"wx_00411","speaker":"Videep","text":"it gets to three fascists","start":600.834,"end":602.056,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00411"]}
-{"session_id":"Game9","turn_id":"wx_00412","speaker":"Videep","text":"because I'm the only safe choice.","start":602.778,"end":603.88,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00412"]}
-{"session_id":"Game9","turn_id":"wx_00413","speaker":"Manon","text":"Yeah.","start":605.001,"end":605.363,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00413"]}
-{"session_id":"Game9","turn_id":"wx_00414","speaker":"Manon","text":"Like, right now... Okay.","start":605.423,"end":606.287,"speaker_candidates":[],"source_ids":["wx_00414"]}
-{"session_id":"Game9","turn_id":"wx_00415","speaker":"Mariah","text":"Whoever","start":606.327,"end":606.588,"speaker_candidates":[],"source_ids":["wx_00415"]}
-{"session_id":"Game9","turn_id":"wx_00416","speaker":"Mariah","text":"we choose right now...","start":606.608,"end":607.411,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00416"]}
-{"session_id":"Game9","turn_id":"wx_00417","speaker":"Mariah","text":"Whoever we choose right now can't be fascist next.","start":607.572,"end":609.44,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00417"]}
+{"session_id":"Game9","turn_id":"wx_00406","speaker":"Manon","text":"Like, we get to the fourth Liberal guard.","start":591.402,"end":593.278,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00406","wx_00407"]}
+{"session_id":"Game9","turn_id":"wx_00409","speaker":"Videep","text":"No. I think y 'all don't want me to be chancellor if","start":594.621,"end":599.09,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00409","wx_00410"]}
+{"session_id":"Game9","turn_id":"wx_00411","speaker":"Videep","text":"it gets to three fascists because I'm the only safe choice.","start":600.834,"end":603.88,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00411","wx_00412"]}
+{"session_id":"Game9","turn_id":"wx_00413","speaker":"Manon","text":"Yeah. Like, right now... Okay.","start":605.001,"end":606.287,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00413","wx_00414"]}
+{"session_id":"Game9","turn_id":"wx_00415","speaker":"Mariah","text":"Whoever we choose right now... Whoever we choose right now can't be fascist next.","start":606.327,"end":609.44,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00415","wx_00416","wx_00417"]}
 {"session_id":"Game9","turn_id":"wx_00418","speaker":"Manon","text":"Yeah.","start":611.06,"end":611.36,"speaker_candidates":[],"source_ids":["wx_00418"]}
 {"session_id":"Game9","turn_id":"wx_00419","speaker":"Ethan","text":"Give it to...","start":611.38,"end":612.782,"speaker_candidates":[],"source_ids":["wx_00419"]}
-{"session_id":"Game9","turn_id":"manual_432c0267-c9b3-43ad-a34d-be069f33f779","speaker":"Jack","text":"Just give it to Matthew.","start":611.409,"end":613.409,"speaker_candidates":[],"source_ids":["manual_432c0267-c9b3-43ad-a34d-be069f33f779"]}
-{"session_id":"Game9","turn_id":"wx_00420","speaker":"Jack","text":"And then if there's two Liberals, don't give him the choice.","start":612.842,"end":614.805,"speaker_candidates":[],"source_ids":["wx_00420"]}
-{"session_id":"Game9","turn_id":"wx_00421","speaker":"Matthew","text":"I'm okay with","start":614.825,"end":615.266,"speaker_candidates":[],"source_ids":["wx_00421"]}
-{"session_id":"Game9","turn_id":"wx_00422","speaker":"Matthew","text":"that.","start":615.326,"end":615.426,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00422"]}
-{"session_id":"Game9","turn_id":"wx_00423","speaker":"Matthew","text":"I","start":616.167,"end":616.227,"speaker_candidates":[],"source_ids":["wx_00423"]}
-{"session_id":"Game9","turn_id":"wx_00424","speaker":"Matthew","text":"have","start":616.267,"end":616.387,"speaker_candidates":[],"source_ids":["wx_00424"]}
-{"session_id":"Game9","turn_id":"wx_00425","speaker":"Matthew","text":"no problems","start":616.427,"end":616.968,"speaker_candidates":[],"source_ids":["wx_00425"]}
-{"session_id":"Game9","turn_id":"wx_00426","speaker":"Matthew","text":"because I'm not fascist.","start":617.188,"end":618.129,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00426"]}
+{"session_id":"Game9","turn_id":"manual_432c0267-c9b3-43ad-a34d-be069f33f779","speaker":"Jack","text":"Just give it to Matthew. And then if there's two Liberals, don't give him the choice.","start":611.409,"end":614.805,"speaker_candidates":[],"source_ids":["manual_432c0267-c9b3-43ad-a34d-be069f33f779","wx_00420"]}
+{"session_id":"Game9","turn_id":"wx_00421","speaker":"Matthew","text":"I'm okay with that. I have no problems because I'm not fascist.","start":614.825,"end":618.129,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00421","wx_00422","wx_00423","wx_00424","wx_00425","wx_00426"]}
 {"session_id":"Game9","turn_id":"wx_00427","speaker":"Jack","text":"All right.","start":618.951,"end":619.231,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00427"]}
-{"session_id":"Game9","turn_id":"wx_00428","speaker":"Jack","text":"Good","start":620.252,"end":620.413,"speaker_candidates":[],"source_ids":["wx_00428"]}
-{"session_id":"Game9","turn_id":"wx_00429","speaker":"Jack","text":"enough for me.","start":620.453,"end":621.614,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00429"]}
+{"session_id":"Game9","turn_id":"wx_00428","speaker":"Jack","text":"Good enough for me.","start":620.252,"end":621.614,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00428","wx_00429"]}
 {"session_id":"Game9","turn_id":"manual_c8f85744-6ff4-4396-8c62-8ca8fded17be","speaker":"Manon","text":"Finally.","start":621.614,"end":623.614,"speaker_candidates":[],"source_ids":["manual_c8f85744-6ff4-4396-8c62-8ca8fded17be"]}
-{"session_id":"Game9","turn_id":"wx_00430","speaker":"Videep","text":"Okay. Yeah.","start":621.734,"end":622.575,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00430"]}
-{"session_id":"Game9","turn_id":"wx_00431","speaker":"Videep","text":"All right. Is everyone fine?","start":622.595,"end":623.497,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00431"]}
-{"session_id":"Game9","turn_id":"wx_00432","speaker":"Videep","text":"I think... Oh, wait.","start":623.517,"end":624.378,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00432"]}
-{"session_id":"Game9","turn_id":"wx_00433","speaker":"Videep","text":"Which round","start":624.458,"end":624.919,"speaker_candidates":[],"source_ids":["wx_00433"]}
-{"session_id":"Game9","turn_id":"wx_00434","speaker":"Videep","text":"is this?","start":624.959,"end":625.019,"speaker_candidates":[],"source_ids":["wx_00434"]}
-{"session_id":"Game9","turn_id":"wx_00435","speaker":"Videep","text":"Shit.","start":625.039,"end":625.78,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00435"]}
+{"session_id":"Game9","turn_id":"wx_00430","speaker":"Videep","text":"Okay. Yeah. All right. Is everyone fine? I think... Oh, wait. Which round is this? Shit.","start":621.734,"end":625.78,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00430","wx_00431","wx_00432","wx_00433","wx_00434","wx_00435"]}
 {"session_id":"Game9","turn_id":"wx_00436","speaker":"Matthew","text":"I think...","start":626.06,"end":626.24,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00436"]}
 {"session_id":"Game9","turn_id":"wx_00437","speaker":"Manon","text":"I don't know. One, two, three, four, five, six.","start":626.28,"end":627.522,"speaker_candidates":[],"source_ids":["wx_00437"]}
 {"session_id":"Game9","turn_id":"wx_00438","speaker":"Ethan","text":"This is going to be round six.","start":627.542,"end":629.284,"speaker_candidates":[],"source_ids":["wx_00438"]}
 {"session_id":"Game9","turn_id":"wx_00439","speaker":"Matthew","text":"Yeah. I think there's five cards.","start":629.425,"end":630.726,"speaker_candidates":[],"source_ids":["wx_00439"]}
-{"session_id":"Game9","turn_id":"wx_00440","speaker":"Manon","text":"Yeah. This is going to be round six.","start":630.786,"end":631.748,"speaker_candidates":[],"source_ids":["wx_00440"]}
-{"session_id":"Game9","turn_id":"wx_00441","speaker":"Manon","text":"Yeah. We're good","start":631.768,"end":632.048,"speaker_candidates":[],"source_ids":["wx_00441"]}
+{"session_id":"Game9","turn_id":"wx_00440","speaker":"Manon","text":"Yeah. This is going to be round six. Yeah. We're good","start":630.786,"end":632.048,"speaker_candidates":[],"source_ids":["wx_00440","wx_00441"]}
 {"session_id":"Game9","turn_id":"wx_00442","speaker":"Videep","text":"okay","start":632.068,"end":632.248,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00442"]}
-{"session_id":"Game9","turn_id":"wx_00443","speaker":"Ethan","text":"Okay. Yeah. And also,","start":632.649,"end":633.991,"speaker_candidates":[],"source_ids":["wx_00443"]}
-{"session_id":"Game9","turn_id":"wx_00444","speaker":"Ethan","text":"as","start":634.111,"end":634.191,"speaker_candidates":[],"source_ids":["wx_00444"]}
-{"session_id":"Game9","turn_id":"wx_00445","speaker":"Ethan","text":"long as","start":634.231,"end":634.491,"speaker_candidates":[],"source_ids":["wx_00445"]}
-{"session_id":"Game9","turn_id":"wx_00446","speaker":"Ethan","text":"you just do it","start":634.511,"end":635.112,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00446"]}
-{"session_id":"Game9","turn_id":"wx_00447","speaker":"Ethan","text":"on your","start":635.232,"end":635.433,"speaker_candidates":[],"source_ids":["wx_00447"]}
-{"session_id":"Game9","turn_id":"wx_00448","speaker":"Ethan","text":"own, it doesn't really matter.","start":635.473,"end":636.694,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00448"]}
-{"session_id":"Game9","turn_id":"wx_00449","speaker":"Ethan","text":"You just do it when you feel it.","start":637.295,"end":638.256,"speaker_candidates":[],"source_ids":["wx_00449"]}
-{"session_id":"Game9","turn_id":"wx_00450","speaker":"Jack","text":"Update","start":638.276,"end":638.417,"speaker_candidates":[],"source_ids":["wx_00450"]}
-{"session_id":"Game9","turn_id":"wx_00451","speaker":"Jack","text":"it when you feel like it.","start":638.437,"end":639.058,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00451"]}
-{"session_id":"Game9","turn_id":"wx_00452","speaker":"Videep","text":"No, no. But,","start":639.098,"end":639.618,"speaker_candidates":[],"source_ids":["wx_00452"]}
-{"session_id":"Game9","turn_id":"wx_00453","speaker":"Videep","text":"like, I want to, like...","start":639.638,"end":640.92,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00453"]}
-{"session_id":"Game9","turn_id":"wx_00454","speaker":"Manon","text":"Everyone","start":641.46,"end":641.801,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00454"]}
-{"session_id":"Game9","turn_id":"wx_00455","speaker":"Manon","text":"has to update it for their own.","start":641.821,"end":641.921,"speaker_candidates":[],"source_ids":["wx_00455"]}
+{"session_id":"Game9","turn_id":"wx_00443","speaker":"Ethan","text":"Okay. Yeah. And also, as long as you just do it on your own, it doesn't really matter. You just do it when you feel it.","start":632.649,"end":638.256,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00443","wx_00444","wx_00445","wx_00446","wx_00447","wx_00448","wx_00449"]}
+{"session_id":"Game9","turn_id":"wx_00450","speaker":"Jack","text":"Update it when you feel like it.","start":638.276,"end":639.058,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00450","wx_00451"]}
+{"session_id":"Game9","turn_id":"wx_00452","speaker":"Videep","text":"No, no. But, like, I want to, like...","start":639.098,"end":640.92,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00452","wx_00453"]}
+{"session_id":"Game9","turn_id":"wx_00454","speaker":"Manon","text":"Everyone has to update it for their own.","start":641.46,"end":641.921,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00454","wx_00455"]}
 {"session_id":"Game9","turn_id":"wx_00456","speaker":"Videep","text":"to update it. I want to say, like, next round or whatever.","start":641.941,"end":643.904,"speaker_candidates":[],"source_ids":["wx_00456"]}
-{"session_id":"Game9","turn_id":"wx_00457","speaker":"Ethan","text":"Oh, yeah. You do that.","start":643.944,"end":644.945,"speaker_candidates":[],"source_ids":["wx_00457"]}
-{"session_id":"Game9","turn_id":"wx_00458","speaker":"Ethan","text":"Just as we...","start":645.046,"end":646.007,"speaker_candidates":[],"source_ids":["wx_00458"]}
+{"session_id":"Game9","turn_id":"wx_00457","speaker":"Ethan","text":"Oh, yeah. You do that. Just as we...","start":643.944,"end":646.007,"speaker_candidates":[],"source_ids":["wx_00457","wx_00458"]}
 {"session_id":"Game9","turn_id":"wx_00459","speaker":"Videep","text":"I to make sure that, yeah","start":646.027,"end":646.568,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00459"]}
-{"session_id":"Game9","turn_id":"wx_00460","speaker":"Ethan","text":"Whoever","start":646.648,"end":647.429,"speaker_candidates":[],"source_ids":["wx_00460"]}
-{"session_id":"Game9","turn_id":"wx_00461","speaker":"Ethan","text":"draws the cards, you just","start":647.449,"end":648.491,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00461"]}
-{"session_id":"Game9","turn_id":"wx_00462","speaker":"Ethan","text":"move it. And then it's up to everybody to just actually change it if they want.","start":649.212,"end":652.837,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00462"]}
+{"session_id":"Game9","turn_id":"wx_00460","speaker":"Ethan","text":"Whoever draws the cards, you just move it. And then it's up to everybody to just actually change it if they want.","start":646.648,"end":652.837,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00460","wx_00461","wx_00462"]}
 {"session_id":"Game9","turn_id":"wx_00463","speaker":"Videep","text":"Yep.","start":652.917,"end":653.098,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00463"]}
 {"session_id":"Game9","turn_id":"wx_00465","speaker":"Manon","text":"Yeah.","start":653.959,"end":654.119,"speaker_candidates":[],"source_ids":["wx_00465"]}
 {"session_id":"Game9","turn_id":"wx_00466","speaker":"Ethan","text":"It passed.","start":654.139,"end":654.68,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00466"]}
-{"session_id":"Game9","turn_id":"wx_00467","speaker":"Ethan","text":"Three, two...","start":656.281,"end":656.957,"speaker_candidates":[],"source_ids":["wx_00467"]}
-{"session_id":"Game9","turn_id":"wx_00468","speaker":"Ethan","text":"Changsoo..","start":657.88,"end":658.379,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00468"]}
+{"session_id":"Game9","turn_id":"wx_00467","speaker":"Ethan","text":"Three, two... Changsoo..","start":656.281,"end":658.379,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00467","wx_00468"]}
 {"session_id":"Game9","turn_id":"wx_00469","speaker":"Ethan","text":"He's the fascist.","start":659.462,"end":660.3,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00469"]}
-{"session_id":"Game9","turn_id":"wx_00471","speaker":"Videep","text":"He's our","start":663.491,"end":663.814,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00471"]}
-{"session_id":"Game9","turn_id":"wx_00472","speaker":"Videep","text":"exocentric view.","start":663.894,"end":664.559,"speaker_candidates":[],"source_ids":["wx_00472"]}
+{"session_id":"Game9","turn_id":"wx_00471","speaker":"Videep","text":"He's our exocentric view.","start":663.491,"end":664.559,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00471","wx_00472"]}
 {"session_id":"Game9","turn_id":"manual_ccc27e8e-3d78-43e4-a22a-8adfa955f5a3","speaker":"Ethan","text":"Shit.","start":664.559,"end":665.743,"speaker_candidates":[],"source_ids":["manual_ccc27e8e-3d78-43e4-a22a-8adfa955f5a3"]}
 {"session_id":"Game9","turn_id":"wx_00473","speaker":"Matthew","text":"Oh how the turn tables.","start":665.743,"end":667.279,"speaker_candidates":[],"source_ids":["wx_00473"]}
 {"session_id":"Game9","turn_id":"manual_c26f61ad-a595-46fd-8223-aa17487e2d56","speaker":"Manon","text":"The turn tables?","start":667.279,"end":670.061,"speaker_candidates":[],"source_ids":["manual_c26f61ad-a595-46fd-8223-aa17487e2d56"]}
 {"session_id":"Game9","turn_id":"wx_00474","speaker":"Ethan","text":"You like our GoPro up there?","start":670.061,"end":671.703,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00474"]}
-{"session_id":"Game9","turn_id":"wx_00475","speaker":"Jack","text":"There","start":671.723,"end":671.844,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00475"]}
-{"session_id":"Game9","turn_id":"wx_00476","speaker":"Jack","text":"should be two.","start":671.864,"end":672.304,"speaker_candidates":[],"source_ids":["wx_00476"]}
+{"session_id":"Game9","turn_id":"wx_00475","speaker":"Jack","text":"There should be two.","start":671.723,"end":672.304,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00475","wx_00476"]}
 {"session_id":"Game9","turn_id":"wx_00477","speaker":"Ethan","text":"Is that actually recording?","start":672.404,"end":673.226,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00477"]}
 {"session_id":"Game9","turn_id":"manual_7cf75f1c-7fa4-4d3e-b040-941abe786721","speaker":"Mariah","text":"There should be two what?","start":673.236,"end":675.236,"speaker_candidates":[],"source_ids":["manual_7cf75f1c-7fa4-4d3e-b040-941abe786721"]}
 {"session_id":"Game9","turn_id":"wx_00478","speaker":"Jack","text":"Two liberals.","start":673.366,"end":674.869,"speaker_candidates":[],"source_ids":["wx_00478"]}
@@ -509,10 +332,8 @@
 {"session_id":"Game9","turn_id":"wx_00480","speaker":"Ethan","text":"Careful. It's not in there tight.","start":675.61,"end":676.732,"speaker_candidates":[],"source_ids":["wx_00480"]}
 {"session_id":"Game9","turn_id":"wx_00481","speaker":"Matthew","text":"That was scary.","start":676.752,"end":677.313,"speaker_candidates":[],"source_ids":["wx_00481"]}
 {"session_id":"Game9","turn_id":"wx_00482","speaker":"Ethan","text":"Because it's charging at the same time.","start":677.333,"end":678.114,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00482"]}
-{"session_id":"Game9","turn_id":"wx_00483","speaker":"Jack","text":"That's interesting.","start":678.134,"end":678.956,"speaker_candidates":[],"source_ids":["wx_00483"]}
-{"session_id":"Game9","turn_id":"wx_00484","speaker":"Jack","text":"But if there's not...","start":678.976,"end":679.677,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00484"]}
-{"session_id":"Game9","turn_id":"wx_00485","speaker":"Manon","text":"You","start":680.719,"end":680.859,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00485"]}
-{"session_id":"Game9","turn_id":"wx_00486","speaker":"Manon","text":"can't speak right now.","start":680.879,"end":681.54,"speaker_candidates":[],"source_ids":["wx_00486"]}
+{"session_id":"Game9","turn_id":"wx_00483","speaker":"Jack","text":"That's interesting. But if there's not...","start":678.134,"end":679.677,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00483","wx_00484"]}
+{"session_id":"Game9","turn_id":"wx_00485","speaker":"Manon","text":"You can't speak right now.","start":680.719,"end":681.54,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00485","wx_00486"]}
 {"session_id":"Game9","turn_id":"wx_00487","speaker":"Ethan","text":"What are you looking at me for?","start":685.507,"end":686.239,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00487"]}
 {"session_id":"Game9","turn_id":"wx_00488","speaker":"Mariah","text":"Can you discard this one?","start":688.466,"end":689.339,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00488"]}
 {"session_id":"Game9","turn_id":"wx_00489","speaker":"Manon","text":"Discard?","start":693.386,"end":693.66,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00489"]}
@@ -520,8 +341,7 @@
 {"session_id":"Game9","turn_id":"wx_00491","speaker":"Ethan","text":"Ooh.","start":698.356,"end":698.44,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00491"]}
 {"session_id":"Game9","turn_id":"wx_00492","speaker":"Ethan","text":"Matthew's 0 for 2.","start":699.94,"end":700.803,"speaker_candidates":[],"source_ids":["wx_00492"]}
 {"session_id":"Game9","turn_id":"wx_00493","speaker":"Mariah","text":"I didn't give him a choice","start":700.863,"end":701.706,"speaker_candidates":[],"source_ids":["wx_00493"]}
-{"session_id":"Game9","turn_id":"wx_00494","speaker":"Matthew","text":"I have been forced","start":701.906,"end":703.311,"speaker_candidates":[],"source_ids":["wx_00494"]}
-{"session_id":"Game9","turn_id":"wx_00495","speaker":"Matthew","text":"to be 0 for 2 against my will.","start":703.331,"end":704.354,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00495"]}
+{"session_id":"Game9","turn_id":"wx_00494","speaker":"Matthew","text":"I have been forced to be 0 for 2 against my will.","start":701.906,"end":704.354,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00494","wx_00495"]}
 {"session_id":"Game9","turn_id":"wx_00496","speaker":"Mariah","text":"There were three cards. They were all fascist.","start":704.595,"end":705.298,"speaker_candidates":[],"source_ids":["wx_00496"]}
 {"session_id":"Game9","turn_id":"wx_00497","speaker":"Ethan","text":"Okay.","start":708.121,"end":708.422,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00497"]}
 {"session_id":"Game9","turn_id":"wx_00498","speaker":"Manon","text":"Okay.","start":708.863,"end":709.805,"speaker_candidates":[],"source_ids":["wx_00498"]}
@@ -531,24 +351,16 @@
 {"session_id":"Game9","turn_id":"wx_00502","speaker":"Manon","text":"The top three cards","start":710.908,"end":711.971,"speaker_candidates":[],"source_ids":["wx_00502"]}
 {"session_id":"Game9","turn_id":"wx_00503","speaker":"Matthew","text":"And I appreciate that","start":712.011,"end":712.111,"speaker_candidates":[],"source_ids":["wx_00503"]}
 {"session_id":"Game9","turn_id":"wx_00507","speaker":"Manon","text":"Yeah. And remember the order.","start":714.457,"end":715.76,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00507"]}
-{"session_id":"Game9","turn_id":"wx_00509","speaker":"Videep","text":"All right. What is it?","start":719.34,"end":719.941,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00509"]}
-{"session_id":"Game9","turn_id":"wx_00510","speaker":"Videep","text":"Oh, I can say it?","start":720.662,"end":721.283,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00510"]}
+{"session_id":"Game9","turn_id":"wx_00509","speaker":"Videep","text":"All right. What is it? Oh, I can say it?","start":719.34,"end":721.283,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00509","wx_00510"]}
 {"session_id":"Game9","turn_id":"wx_00511","speaker":"Ethan","text":"Yeah. You can.","start":721.423,"end":722.325,"speaker_candidates":[],"source_ids":["wx_00511"]}
 {"session_id":"Game9","turn_id":"wx_00512","speaker":"Mariah","text":"We have two liberals and a fascist","start":722.345,"end":723.086,"speaker_candidates":[],"source_ids":["wx_00512"]}
 {"session_id":"Game9","turn_id":"manual_926a43d5-2336-4dbd-acfe-c189804edce2","speaker":"Manon","text":"If you have to","start":722.402,"end":724.402,"speaker_candidates":[],"source_ids":["manual_926a43d5-2336-4dbd-acfe-c189804edce2"]}
 {"session_id":"Game9","turn_id":"wx_00513","speaker":"Videep","text":"Which is the top card?","start":723.146,"end":724.568,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00513"]}
-{"session_id":"Game9","turn_id":"wx_00514","speaker":"Mariah","text":"Liberal.","start":725.209,"end":726.13,"speaker_candidates":[],"source_ids":["wx_00514"]}
-{"session_id":"Game9","turn_id":"wx_00515","speaker":"Mariah","text":"Yeah. So it's","start":726.671,"end":727.071,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00515"]}
-{"session_id":"Game9","turn_id":"wx_00516","speaker":"Mariah","text":"like...","start":727.091,"end":727.632,"speaker_candidates":[],"source_ids":["wx_00516"]}
-{"session_id":"Game9","turn_id":"wx_00517","speaker":"Manon","text":"Is it liberal, liberal,","start":727.672,"end":728.433,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00517"]}
-{"session_id":"Game9","turn_id":"wx_00518","speaker":"Manon","text":"then","start":728.453,"end":728.634,"speaker_candidates":[],"source_ids":["wx_00518"]}
-{"session_id":"Game9","turn_id":"wx_00519","speaker":"Manon","text":"fascist?","start":728.674,"end":729.054,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00519"]}
+{"session_id":"Game9","turn_id":"wx_00514","speaker":"Mariah","text":"Liberal. Yeah. So it's like...","start":725.209,"end":727.632,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00514","wx_00515","wx_00516"]}
+{"session_id":"Game9","turn_id":"wx_00517","speaker":"Manon","text":"Is it liberal, liberal, then fascist?","start":727.672,"end":729.054,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00517","wx_00518","wx_00519"]}
 {"session_id":"Game9","turn_id":"wx_00520","speaker":"Mariah","text":"Yes.","start":729.355,"end":729.595,"speaker_candidates":[],"source_ids":["wx_00520"]}
-{"session_id":"Game9","turn_id":"wx_00521","speaker":"Manon","text":"Okay. So we can","start":729.895,"end":730.897,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00521"]}
-{"session_id":"Game9","turn_id":"wx_00522","speaker":"Manon","text":"skip?","start":730.917,"end":731.157,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00522"]}
-{"session_id":"Game9","turn_id":"wx_00523","speaker":"Videep","text":"So","start":731.277,"end":731.498,"speaker_candidates":[],"source_ids":["wx_00523"]}
-{"session_id":"Game9","turn_id":"wx_00524","speaker":"Videep","text":"keep on skipping until we get the next one.","start":731.578,"end":733.14,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00524"]}
-{"session_id":"Game9","turn_id":"wx_00525","speaker":"Videep","text":"And then we can keep on skipping.","start":734.081,"end":735.245,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00525"]}
+{"session_id":"Game9","turn_id":"wx_00521","speaker":"Manon","text":"Okay. So we can skip?","start":729.895,"end":731.157,"speaker_candidates":["SPEAKER_02","SPEAKER_04"],"source_ids":["wx_00521","wx_00522"]}
+{"session_id":"Game9","turn_id":"wx_00523","speaker":"Videep","text":"So keep on skipping until we get the next one. And then we can keep on skipping.","start":731.277,"end":735.245,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00523","wx_00524","wx_00525"]}
 {"session_id":"Game9","turn_id":"wx_00526","speaker":"Manon","text":"And then we won!","start":735.486,"end":735.847,"speaker_candidates":[],"source_ids":["wx_00526"]}
 {"session_id":"Game9","turn_id":"wx_00528","speaker":"Jack","text":"Keep skipping?","start":736.229,"end":736.349,"speaker_candidates":[],"source_ids":["wx_00528"]}
 {"session_id":"Game9","turn_id":"wx_00529","speaker":"Videep","text":"Yeah.","start":736.43,"end":736.891,"speaker_candidates":[],"source_ids":["wx_00529"]}
@@ -557,107 +369,70 @@
 {"session_id":"Game9","turn_id":"wx_00532","speaker":"Mariah","text":"All right.","start":738.397,"end":738.678,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00532"]}
 {"session_id":"Game9","turn_id":"wx_00533","speaker":"Jack","text":"I vote...","start":741.181,"end":741.757,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00533"]}
 {"session_id":"Game9","turn_id":"wx_00534","speaker":"Jack","text":"Videep.","start":743.76,"end":744.001,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00534"]}
-{"session_id":"Game9","turn_id":"wx_00535","speaker":"Videep","text":"Yeah. In case","start":744.341,"end":745.403,"speaker_candidates":[],"source_ids":["wx_00535"]}
-{"session_id":"Game9","turn_id":"wx_00536","speaker":"Videep","text":"like a","start":745.423,"end":745.643,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00536"]}
-{"session_id":"Game9","turn_id":"wx_00537","speaker":"Videep","text":"fascist thing comes out.","start":746.384,"end":748.267,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00537"]}
-{"session_id":"Game9","turn_id":"wx_00538","speaker":"Matthew","text":"No.","start":749.489,"end":749.829,"speaker_candidates":[],"source_ids":["wx_00538"]}
-{"session_id":"Game9","turn_id":"wx_00539","speaker":"Matthew","text":"If we get two fascists, then we can just...","start":749.97,"end":751.592,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00539"]}
-{"session_id":"Game9","turn_id":"wx_00540","speaker":"Matthew","text":"Well, the only thing we need to be careful of is if...","start":751.992,"end":754.696,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00540"]}
+{"session_id":"Game9","turn_id":"wx_00535","speaker":"Videep","text":"Yeah. In case like a fascist thing comes out.","start":744.341,"end":748.267,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00535","wx_00536","wx_00537"]}
+{"session_id":"Game9","turn_id":"wx_00538","speaker":"Matthew","text":"No. If we get two fascists, then we can just... Well, the only thing we need to be careful of is if...","start":749.489,"end":754.696,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00538","wx_00539","wx_00540"]}
 {"session_id":"Game9","turn_id":"wx_00541","speaker":"Matthew","text":"No, because it should only be one fascist.","start":755.698,"end":757.14,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00541"]}
-{"session_id":"Game9","turn_id":"wx_00542","speaker":"Matthew","text":"If somehow we kill the wrong people and then it becomes a fascist majority, then we need to be careful of people just like forcing it to stay.","start":759.481,"end":766.051,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00542"]}
-{"session_id":"Game9","turn_id":"wx_00543","speaker":"Matthew","text":"No. Because... Never mind.","start":766.452,"end":767.654,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00543"]}
-{"session_id":"Game9","turn_id":"wx_00544","speaker":"Matthew","text":"Never","start":767.854,"end":768.015,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00544"]}
-{"session_id":"Game9","turn_id":"wx_00545","speaker":"Matthew","text":"mind. Because ties even","start":768.055,"end":768.976,"speaker_candidates":[],"source_ids":["wx_00545"]}
-{"session_id":"Game9","turn_id":"wx_00546","speaker":"Matthew","text":"pass.","start":768.996,"end":769.116,"speaker_candidates":[],"source_ids":["wx_00546"]}
-{"session_id":"Game9","turn_id":"wx_00547","speaker":"Manon","text":"It's liberal, liberal,","start":769.156,"end":770.238,"speaker_candidates":[],"source_ids":["wx_00547"]}
-{"session_id":"Game9","turn_id":"wx_00548","speaker":"Manon","text":"then","start":770.258,"end":770.418,"speaker_candidates":[],"source_ids":["wx_00548"]}
-{"session_id":"Game9","turn_id":"wx_00549","speaker":"Manon","text":"fascist, right?","start":770.478,"end":771.019,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00549"]}
+{"session_id":"Game9","turn_id":"wx_00542","speaker":"Matthew","text":"If somehow we kill the wrong people and then it becomes a fascist majority, then we need to be careful of people just like forcing it to stay. No. Because... Never mind. Never mind. Because ties even pass.","start":759.481,"end":769.116,"speaker_candidates":["SPEAKER_00","SPEAKER_01"],"source_ids":["wx_00542","wx_00543","wx_00544","wx_00545","wx_00546"]}
+{"session_id":"Game9","turn_id":"wx_00547","speaker":"Manon","text":"It's liberal, liberal, then fascist, right?","start":769.156,"end":771.019,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00547","wx_00548","wx_00549"]}
 {"session_id":"Game9","turn_id":"wx_00550","speaker":"Mariah","text":"Yes.","start":771.28,"end":771.42,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00550"]}
 {"session_id":"Game9","turn_id":"wx_00551","speaker":"Videep","text":"Can we just keep on skipping?","start":772.483,"end":773.573,"speaker_candidates":[],"source_ids":["wx_00551"]}
 {"session_id":"Game9","turn_id":"wx_00553","speaker":"Jack","text":"Is there a rule against that or no?","start":775.54,"end":776.762,"speaker_candidates":[],"source_ids":["wx_00553"]}
-{"session_id":"Game9","turn_id":"wx_00554","speaker":"Ethan","text":"I don't think so.","start":776.822,"end":778.384,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00554"]}
-{"session_id":"Game9","turn_id":"wx_00555","speaker":"Ethan","text":"It's","start":778.825,"end":778.945,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00555"]}
-{"session_id":"Game9","turn_id":"wx_00556","speaker":"Ethan","text":"very ambiguous.","start":779.025,"end":779.766,"speaker_candidates":[],"source_ids":["wx_00556"]}
-{"session_id":"Game9","turn_id":"wx_00557","speaker":"Mariah","text":"Okay. Wait.","start":779.866,"end":780.848,"speaker_candidates":[],"source_ids":["wx_00557"]}
-{"session_id":"Game9","turn_id":"wx_00558","speaker":"Mariah","text":"Can I look again?","start":780.868,"end":782.009,"speaker_candidates":[],"source_ids":["wx_00558"]}
+{"session_id":"Game9","turn_id":"wx_00554","speaker":"Ethan","text":"I don't think so. It's very ambiguous.","start":776.822,"end":779.766,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00554","wx_00555","wx_00556"]}
+{"session_id":"Game9","turn_id":"wx_00557","speaker":"Mariah","text":"Okay. Wait. Can I look again?","start":779.866,"end":782.009,"speaker_candidates":[],"source_ids":["wx_00557","wx_00558"]}
 {"session_id":"Game9","turn_id":"wx_00559","speaker":"Matthew","text":"As far as we understand right now...","start":782.069,"end":783.732,"speaker_candidates":[],"source_ids":["wx_00559"]}
 {"session_id":"Game9","turn_id":"wx_00560","speaker":"Jack","text":"All right. If it's two liberals on the top...","start":783.972,"end":785.554,"speaker_candidates":[],"source_ids":["wx_00560"]}
 {"session_id":"Game9","turn_id":"wx_00561","speaker":"Mariah","text":"Wait.","start":785.574,"end":785.694,"speaker_candidates":[],"source_ids":["wx_00561"]}
-{"session_id":"Game9","turn_id":"wx_00562","speaker":"Videep","text":"Nope. You can't look","start":786.235,"end":787.136,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00562"]}
-{"session_id":"Game9","turn_id":"wx_00563","speaker":"Videep","text":"again.","start":787.196,"end":787.717,"speaker_candidates":[],"source_ids":["wx_00563"]}
+{"session_id":"Game9","turn_id":"wx_00562","speaker":"Videep","text":"Nope. You can't look again.","start":786.235,"end":787.717,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00562","wx_00563"]}
 {"session_id":"Game9","turn_id":"wx_00564","speaker":"Manon","text":"I don't think so.","start":787.977,"end":789.76,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00564"]}
 {"session_id":"Game9","turn_id":"wx_00565","speaker":"Jack","text":"No looking again.","start":789.78,"end":790.04,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00565"]}
 {"session_id":"Game9","turn_id":"wx_00567","speaker":"Mariah","text":"Okay. I didn't say anything.","start":790.601,"end":791.403,"speaker_candidates":[],"source_ids":["wx_00567"]}
-{"session_id":"Game9","turn_id":"wx_00568","speaker":"Jack","text":"We have two","start":791.424,"end":791.504,"speaker_candidates":[],"source_ids":["wx_00568"]}
-{"session_id":"Game9","turn_id":"wx_00569","speaker":"Jack","text":"liberals and","start":791.544,"end":791.825,"speaker_candidates":[],"source_ids":["wx_00569"]}
-{"session_id":"Game9","turn_id":"wx_00570","speaker":"Jack","text":"a fascist in the top three.","start":791.885,"end":792.887,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00570"]}
-{"session_id":"Game9","turn_id":"wx_00571","speaker":"Mariah","text":"Okay.","start":792.968,"end":793.108,"speaker_candidates":[],"source_ids":["wx_00571"]}
-{"session_id":"Game9","turn_id":"wx_00572","speaker":"Mariah","text":"I would have...","start":793.148,"end":793.549,"speaker_candidates":[],"source_ids":["wx_00572"]}
+{"session_id":"Game9","turn_id":"wx_00568","speaker":"Jack","text":"We have two liberals and a fascist in the top three.","start":791.424,"end":792.887,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00568","wx_00569","wx_00570"]}
+{"session_id":"Game9","turn_id":"wx_00571","speaker":"Mariah","text":"Okay. I would have...","start":792.968,"end":793.549,"speaker_candidates":[],"source_ids":["wx_00571","wx_00572"]}
 {"session_id":"Game9","turn_id":"wx_00573","speaker":"Manon","text":"Wait. Shouldn't we first...","start":793.69,"end":795.154,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00573"]}
-{"session_id":"Game9","turn_id":"wx_00574","speaker":"Videep","text":"Yeah. Okay. Let's do this.","start":795.555,"end":796.377,"speaker_candidates":[],"source_ids":["wx_00574"]}
-{"session_id":"Game9","turn_id":"wx_00575","speaker":"Videep","text":"Let's do a.","start":796.397,"end":796.898,"speaker_candidates":[],"source_ids":["wx_00575"]}
+{"session_id":"Game9","turn_id":"wx_00574","speaker":"Videep","text":"Yeah. Okay. Let's do this. Let's do a.","start":795.555,"end":796.898,"speaker_candidates":[],"source_ids":["wx_00574","wx_00575"]}
 {"session_id":"Game9","turn_id":"wx_00576","speaker":"Videep","text":"Quick. Phone.","start":798.649,"end":798.98,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00576"]}
 {"session_id":"Game9","turn_id":"wx_00577","speaker":"Jack","text":"We're doing it.","start":803.029,"end":803.4,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00577"]}
 {"session_id":"Game9","turn_id":"wx_00578","speaker":"Manon","text":"Are we skipping?","start":804.225,"end":804.679,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00578"]}
-{"session_id":"Game9","turn_id":"wx_00579","speaker":"Videep","text":"Is","start":805.563,"end":805.626,"speaker_candidates":[],"source_ids":["wx_00579"]}
-{"session_id":"Game9","turn_id":"wx_00580","speaker":"Videep","text":"that","start":805.689,"end":805.814,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00580"]}
-{"session_id":"Game9","turn_id":"wx_00581","speaker":"Videep","text":"good?","start":805.835,"end":805.94,"speaker_candidates":[],"source_ids":["wx_00581"]}
+{"session_id":"Game9","turn_id":"wx_00579","speaker":"Videep","text":"Is that good?","start":805.563,"end":805.94,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00579","wx_00580","wx_00581"]}
 {"session_id":"Game9","turn_id":"wx_00582","speaker":"Jack","text":"You're on board with it?","start":806.843,"end":807.532,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00582"]}
 {"session_id":"Game9","turn_id":"wx_00583","speaker":"Ethan","text":"Yeah. Why not?","start":807.776,"end":808.08,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00583"]}
-{"session_id":"Game9","turn_id":"wx_00584","speaker":"Videep","text":"Wait. Is","start":809.186,"end":809.512,"speaker_candidates":[],"source_ids":["wx_00584"]}
-{"session_id":"Game9","turn_id":"wx_00585","speaker":"Videep","text":"it... Wait.","start":809.573,"end":809.858,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00585"]}
-{"session_id":"Game9","turn_id":"wx_00586","speaker":"Videep","text":"Is this round seven? This is going to be seven.","start":810.922,"end":812.553,"speaker_candidates":[],"source_ids":["wx_00586"]}
-{"session_id":"Game9","turn_id":"wx_00587","speaker":"Videep","text":"So should I put a","start":812.855,"end":813.298,"speaker_candidates":[],"source_ids":["wx_00587"]}
-{"session_id":"Game9","turn_id":"wx_00588","speaker":"Videep","text":"next round?","start":813.318,"end":813.539,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00588"]}
+{"session_id":"Game9","turn_id":"wx_00584","speaker":"Videep","text":"Wait. Is it... Wait.","start":809.186,"end":809.858,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00584","wx_00585"]}
+{"session_id":"Game9","turn_id":"wx_00586","speaker":"Videep","text":"Is this round seven? This is going to be seven. So should I put a next round?","start":810.922,"end":813.539,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00586","wx_00587","wx_00588"]}
 {"session_id":"Game9","turn_id":"wx_00589","speaker":"Videep","text":"Is that one round six?","start":814.582,"end":815.41,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00589"]}
-{"session_id":"Game9","turn_id":"wx_00590","speaker":"Manon","text":"Yeah.","start":815.955,"end":816.157,"speaker_candidates":[],"source_ids":["wx_00590"]}
-{"session_id":"Game9","turn_id":"wx_00591","speaker":"Manon","text":"Yeah.","start":816.358,"end":816.52,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00591"]}
+{"session_id":"Game9","turn_id":"wx_00590","speaker":"Manon","text":"Yeah. Yeah.","start":815.955,"end":816.52,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00590","wx_00591"]}
 {"session_id":"Game9","turn_id":"wx_00592","speaker":"Videep","text":"Okay.","start":817.3,"end":817.407,"speaker_candidates":[],"source_ids":["wx_00592"]}
 {"session_id":"Game9","turn_id":"wx_00593","speaker":"Ethan","text":"Do you have your phone?","start":818.903,"end":819.023,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00593"]}
 {"session_id":"Game9","turn_id":"wx_00594","speaker":"Mariah","text":"Okay.","start":819.044,"end":819.527,"speaker_candidates":[],"source_ids":["wx_00594"]}
 {"session_id":"Game9","turn_id":"wx_00595","speaker":"Ethan","text":"Would you look up the rules on this?","start":820.051,"end":821.14,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00595"]}
-{"session_id":"Game9","turn_id":"wx_00596","speaker":"Videep","text":"It's...","start":822.68,"end":823.001,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00596"]}
-{"session_id":"Game9","turn_id":"wx_00597","speaker":"Videep","text":"It","start":823.021,"end":823.082,"speaker_candidates":[],"source_ids":["wx_00597"]}
-{"session_id":"Game9","turn_id":"wx_00598","speaker":"Videep","text":"should be on the","start":823.102,"end":823.544,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00598"]}
-{"session_id":"Game9","turn_id":"wx_00599","speaker":"Videep","text":"game.","start":823.745,"end":823.986,"speaker_candidates":[],"source_ids":["wx_00599"]}
-{"session_id":"Game9","turn_id":"wx_00600","speaker":"Ethan","text":"Spam skipping. It's very ambiguous from the...","start":824.006,"end":825.854,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00600"]}
-{"session_id":"Game9","turn_id":"wx_00601","speaker":"Ethan","text":"The game is over there, but...","start":826.054,"end":827.28,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00601"]}
+{"session_id":"Game9","turn_id":"wx_00596","speaker":"Videep","text":"It's... It should be on the game.","start":822.68,"end":823.986,"speaker_candidates":["SPEAKER_03","SPEAKER_04"],"source_ids":["wx_00596","wx_00597","wx_00598","wx_00599"]}
+{"session_id":"Game9","turn_id":"wx_00600","speaker":"Ethan","text":"Spam skipping. It's very ambiguous from the... The game is over there, but...","start":824.006,"end":827.28,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00600","wx_00601"]}
 {"session_id":"Game9","turn_id":"wx_00602","speaker":"Ethan","text":"So this vote fails, right?","start":829.582,"end":831.069,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00602"]}
-{"session_id":"Game9","turn_id":"wx_00603","speaker":"Manon","text":"Yeah. Sorry.","start":831.331,"end":832.155,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00603"]}
-{"session_id":"Game9","turn_id":"wx_00604","speaker":"Manon","text":"The counter move.","start":832.175,"end":833.2,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00604"]}
+{"session_id":"Game9","turn_id":"wx_00603","speaker":"Manon","text":"Yeah. Sorry. The counter move.","start":831.331,"end":833.2,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00603","wx_00604"]}
 {"session_id":"Game9","turn_id":"wx_00605","speaker":"Ethan","text":"Then this round does not move on that, though.","start":834.605,"end":836.16,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00605"]}
 {"session_id":"Game9","turn_id":"wx_00606","speaker":"Ethan","text":"And then President moves to Videep.","start":837.621,"end":839.006,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00606"]}
 {"session_id":"Game9","turn_id":"wx_00607","speaker":"Manon","text":"Will you skip again?","start":839.748,"end":840.711,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00607"]}
-{"session_id":"Game9","turn_id":"wx_00608","speaker":"Jack","text":"So the last","start":841.072,"end":842.315,"speaker_candidates":[],"source_ids":["wx_00608"]}
-{"session_id":"Game9","turn_id":"wx_00609","speaker":"Jack","text":"elected government was...","start":842.376,"end":843.7,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00609"]}
+{"session_id":"Game9","turn_id":"wx_00608","speaker":"Jack","text":"So the last elected government was...","start":841.072,"end":843.7,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00608","wx_00609"]}
 {"session_id":"Game9","turn_id":"wx_00610","speaker":"Videep","text":"Mariah and","start":844.981,"end":846.063,"speaker_candidates":[],"source_ids":["wx_00610"]}
-{"session_id":"Game9","turn_id":"wx_00611","speaker":"Jack","text":"And","start":846.364,"end":846.465,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00611"]}
-{"session_id":"Game9","turn_id":"wx_00612","speaker":"Jack","text":"Matthew.","start":846.485,"end":846.926,"speaker_candidates":[],"source_ids":["wx_00612"]}
+{"session_id":"Game9","turn_id":"wx_00611","speaker":"Jack","text":"And Matthew.","start":846.364,"end":846.926,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00611","wx_00612"]}
 {"session_id":"Game9","turn_id":"wx_00613","speaker":"Manon","text":"Yeah.","start":847.086,"end":847.327,"speaker_candidates":[],"source_ids":["wx_00613"]}
 {"session_id":"Game9","turn_id":"wx_00614","speaker":"Videep","text":"Okay. skip.","start":847.628,"end":847.928,"speaker_candidates":[],"source_ids":["wx_00614"]}
-{"session_id":"Game9","turn_id":"wx_00615","speaker":"Jack","text":"So I don't think you can elect him.","start":848.229,"end":849.793,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00615"]}
-{"session_id":"Game9","turn_id":"wx_00616","speaker":"Jack","text":"Oh we're skipping anyway","start":849.833,"end":850.114,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00616"]}
+{"session_id":"Game9","turn_id":"wx_00615","speaker":"Jack","text":"So I don't think you can elect him. Oh we're skipping anyway","start":848.229,"end":850.114,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00615","wx_00616"]}
 {"session_id":"Game9","turn_id":"wx_00618","speaker":"UNKNOWN","text":"He can.","start":850.475,"end":850.776,"speaker_candidates":[],"source_ids":["wx_00618"]}
 {"session_id":"Game9","turn_id":"wx_00621","speaker":"Videep","text":"Sure. Sure.","start":851.819,"end":852.2,"speaker_candidates":[],"source_ids":["wx_00621"]}
 {"session_id":"Game9","turn_id":"wx_00622","speaker":"Mariah","text":"Sure.","start":852.22,"end":852.32,"speaker_candidates":[],"source_ids":["wx_00622"]}
 {"session_id":"Game9","turn_id":"wx_00623","speaker":"Ethan","text":"This is technically moving on.","start":853.02,"end":853.846,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00623"]}
 {"session_id":"Game9","turn_id":"wx_00625","speaker":"Videep","text":"Yep.","start":854.189,"end":854.33,"speaker_candidates":[],"source_ids":["wx_00625"]}
 {"session_id":"Game9","turn_id":"wx_00626","speaker":"Manon","text":"Skip.","start":854.35,"end":854.773,"speaker_candidates":[],"source_ids":["wx_00626"]}
-{"session_id":"Game9","turn_id":"wx_00627","speaker":"Manon","text":"Okay.","start":856.961,"end":857.321,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00627"]}
-{"session_id":"Game9","turn_id":"wx_00628","speaker":"Manon","text":"You pick me.","start":858.042,"end":858.363,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00628"]}
+{"session_id":"Game9","turn_id":"wx_00627","speaker":"Manon","text":"Okay. You pick me.","start":856.961,"end":858.363,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00627","wx_00628"]}
 {"session_id":"Game9","turn_id":"wx_00629","speaker":"Videep","text":"Skip.","start":858.403,"end":858.744,"speaker_candidates":[],"source_ids":["wx_00629"]}
 {"session_id":"Game9","turn_id":"wx_00630","speaker":"Videep","text":"Now pick me.","start":859.906,"end":860.326,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00630"]}
 {"session_id":"Game9","turn_id":"wx_00631","speaker":"Manon","text":"Sure.","start":860.947,"end":861.368,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00631"]}
-{"session_id":"Game9","turn_id":"wx_00632","speaker":"Matthew","text":"Then we're skipping anyway.","start":861.388,"end":862.77,"speaker_candidates":[],"source_ids":["wx_00632"]}
-{"session_id":"Game9","turn_id":"wx_00633","speaker":"Matthew","text":"Yeah. I","start":862.81,"end":863.131,"speaker_candidates":[],"source_ids":["wx_00633"]}
-{"session_id":"Game9","turn_id":"wx_00634","speaker":"Matthew","text":"picked you.","start":863.151,"end":863.532,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00634"]}
+{"session_id":"Game9","turn_id":"wx_00632","speaker":"Matthew","text":"Then we're skipping anyway. Yeah. I picked you.","start":861.388,"end":863.532,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00632","wx_00633","wx_00634"]}
 {"session_id":"Game9","turn_id":"wx_00635","speaker":"Videep","text":"Oh. We should keep on moving forward, actually.","start":863.972,"end":865.735,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00635"]}
 {"session_id":"Game9","turn_id":"wx_00636","speaker":"Matthew","text":"Show the rounds. Yeah.","start":866.276,"end":867.178,"speaker_candidates":[],"source_ids":["wx_00636"]}
 {"session_id":"Game9","turn_id":"wx_00637","speaker":"Videep","text":"Yeah. Okay.","start":867.218,"end":867.378,"speaker_candidates":[],"source_ids":["wx_00637"]}
 {"session_id":"Game9","turn_id":"wx_00638","speaker":"Manon","text":"I don't know.","start":867.498,"end":868.58,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00638"]}
-{"session_id":"Game9","turn_id":"wx_00639","speaker":"Matthew","text":"I'm going","start":869.941,"end":870.403,"speaker_candidates":[],"source_ids":["wx_00639"]}
-{"session_id":"Game9","turn_id":"wx_00640","speaker":"Matthew","text":"to","start":870.423,"end":870.504,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00640"]}
-{"session_id":"Game9","turn_id":"wx_00641","speaker":"Matthew","text":"leave it.","start":870.524,"end":870.846,"speaker_candidates":[],"source_ids":["wx_00641"]}
+{"session_id":"Game9","turn_id":"wx_00639","speaker":"Matthew","text":"I'm going to leave it.","start":869.941,"end":870.846,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00639","wx_00640","wx_00641"]}
 {"session_id":"Game9","turn_id":"wx_00642","speaker":"Manon","text":"Okay. Skip.","start":870.866,"end":871.368,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00642"]}
 {"session_id":"Game9","turn_id":"wx_00643","speaker":"Videep","text":"Okay. Skip.","start":871.509,"end":872.052,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00643"]}
 {"session_id":"Game9","turn_id":"wx_00644","speaker":"Manon","text":"It fails.","start":872.635,"end":872.997,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00644"]}
@@ -665,75 +440,34 @@
 {"session_id":"Game9","turn_id":"wx_00646","speaker":"Jack","text":"So now we flip. Yeah.","start":875.064,"end":876.236,"speaker_candidates":[],"source_ids":["wx_00646"]}
 {"session_id":"Game9","turn_id":"wx_00647","speaker":"Manon","text":"From...","start":876.358,"end":876.56,"speaker_candidates":[],"source_ids":["wx_00647"]}
 {"session_id":"Game9","turn_id":"wx_00648","speaker":"Manon","text":"The top card there","start":883.02,"end":883.759,"speaker_candidates":[],"source_ids":["wx_00648"]}
-{"session_id":"Game9","turn_id":"wx_00649","speaker":"Mariah","text":"But I don't... Okay. There were","start":884.72,"end":885.646,"speaker_candidates":[],"source_ids":["wx_00649"]}
-{"session_id":"Game9","turn_id":"wx_00650","speaker":"Mariah","text":"definitely two side by side.","start":885.686,"end":886.974,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00650"]}
-{"session_id":"Game9","turn_id":"wx_00651","speaker":"Mariah","text":"So the next one should be safe.","start":887.015,"end":887.86,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00651"]}
+{"session_id":"Game9","turn_id":"wx_00649","speaker":"Mariah","text":"But I don't... Okay. There were definitely two side by side. So the next one should be safe.","start":884.72,"end":887.86,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00649","wx_00650","wx_00651"]}
 {"session_id":"Game9","turn_id":"wx_00652","speaker":"Manon","text":"Okay.","start":889.502,"end":889.643,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00652"]}
-{"session_id":"Game9","turn_id":"wx_00653","speaker":"Matthew","text":"That's going to be crazy when","start":889.663,"end":890.529,"speaker_candidates":[],"source_ids":["wx_00653"]}
-{"session_id":"Game9","turn_id":"wx_00654","speaker":"Matthew","text":"You guys find out, I'm actually a liberal.","start":890.55,"end":891.859,"speaker_candidates":[],"source_ids":["wx_00654"]}
+{"session_id":"Game9","turn_id":"wx_00653","speaker":"Matthew","text":"That's going to be crazy when You guys find out, I'm actually a liberal.","start":889.663,"end":891.859,"speaker_candidates":[],"source_ids":["wx_00653","wx_00654"]}
 {"session_id":"Game9","turn_id":"wx_00655","speaker":"Manon","text":"Skip.","start":892.62,"end":892.726,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00655"]}
 {"session_id":"Game9","turn_id":"wx_00656","speaker":"Videep","text":"Skip.","start":894.162,"end":894.507,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00656"]}
 {"session_id":"Game9","turn_id":"wx_00657","speaker":"Manon","text":"It fails.","start":895.175,"end":895.58,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00657"]}
-{"session_id":"Game9","turn_id":"wx_00658","speaker":"Manon","text":"Moves on.","start":897.087,"end":897.499,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00658"]}
-{"session_id":"Game9","turn_id":"wx_00659","speaker":"Manon","text":"President.","start":898.44,"end":898.779,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00659"]}
+{"session_id":"Game9","turn_id":"wx_00658","speaker":"Manon","text":"Moves on. President.","start":897.087,"end":898.779,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00658","wx_00659"]}
 {"session_id":"Game9","turn_id":"wx_00660","speaker":"Matthew","text":"I'm waiting for someone to, like, do something.","start":901.403,"end":902.82,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00660"]}
-{"session_id":"Game9","turn_id":"wx_00661","speaker":"Matthew","text":"Oh, yeah. Someone's going to stop.","start":904.461,"end":906.243,"speaker_candidates":[],"source_ids":["wx_00661"]}
-{"session_id":"Game9","turn_id":"wx_00662","speaker":"Matthew","text":"Like,","start":906.404,"end":906.764,"speaker_candidates":[],"source_ids":["wx_00662"]}
-{"session_id":"Game9","turn_id":"wx_00663","speaker":"Matthew","text":"someone","start":906.804,"end":907.125,"speaker_candidates":[],"source_ids":["wx_00663"]}
-{"session_id":"Game9","turn_id":"wx_00664","speaker":"Matthew","text":"can't just keep saying no.","start":907.145,"end":908.327,"speaker_candidates":[],"source_ids":["wx_00664"]}
+{"session_id":"Game9","turn_id":"wx_00661","speaker":"Matthew","text":"Oh, yeah. Someone's going to stop. Like, someone can't just keep saying no.","start":904.461,"end":908.327,"speaker_candidates":[],"source_ids":["wx_00661","wx_00662","wx_00663","wx_00664"]}
 {"session_id":"Game9","turn_id":"wx_00665","speaker":"Videep","text":"Skip.","start":908.347,"end":908.888,"speaker_candidates":[],"source_ids":["wx_00665"]}
-{"session_id":"Game9","turn_id":"wx_00666","speaker":"Ethan","text":"Just","start":909.068,"end":909.409,"speaker_candidates":[],"source_ids":["wx_00666"]}
-{"session_id":"Game9","turn_id":"wx_00667","speaker":"Ethan","text":"skip the formality.","start":909.569,"end":910.41,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00667"]}
-{"session_id":"Game9","turn_id":"wx_00668","speaker":"Ethan","text":"We're all about skipping, right?","start":910.43,"end":911.652,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00668"]}
+{"session_id":"Game9","turn_id":"wx_00666","speaker":"Ethan","text":"Just skip the formality. We're all about skipping, right?","start":909.068,"end":911.652,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00666","wx_00667","wx_00668"]}
 {"session_id":"Game9","turn_id":"wx_00669","speaker":"Videep","text":"No. But, like, we try to make sure that we...","start":911.853,"end":912.995,"speaker_candidates":[],"source_ids":["wx_00669"]}
 {"session_id":"Game9","turn_id":"manual_f6f87a2a-c656-4dde-a3dd-f07f22c36cd2","speaker":"Jack","text":"But she's gonna be the next presdident","start":912.995,"end":914.995,"speaker_candidates":[],"source_ids":["manual_f6f87a2a-c656-4dde-a3dd-f07f22c36cd2"]}
 {"session_id":"Game9","turn_id":"wx_00670","speaker":"Videep","text":"We know who the... Someone's got to...","start":913.015,"end":914.096,"speaker_candidates":[],"source_ids":["wx_00670"]}
-{"session_id":"Game9","turn_id":"wx_00671","speaker":"Jack","text":"So if it's","start":914.116,"end":914.417,"speaker_candidates":[],"source_ids":["wx_00671"]}
-{"session_id":"Game9","turn_id":"wx_00672","speaker":"Jack","text":"fascist, she gets to","start":914.457,"end":915.338,"speaker_candidates":[],"source_ids":["wx_00672"]}
-{"session_id":"Game9","turn_id":"wx_00673","speaker":"Jack","text":"kill somebody.","start":915.358,"end":915.939,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00673"]}
-{"session_id":"Game9","turn_id":"wx_00675","speaker":"Matthew","text":"Yeah.","start":917.701,"end":918.103,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00675"]}
-{"session_id":"Game9","turn_id":"wx_00676","speaker":"Matthew","text":"That's true.","start":918.164,"end":918.626,"speaker_candidates":[],"source_ids":["wx_00676"]}
+{"session_id":"Game9","turn_id":"wx_00671","speaker":"Jack","text":"So if it's fascist, she gets to kill somebody.","start":914.116,"end":915.939,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00671","wx_00672","wx_00673"]}
+{"session_id":"Game9","turn_id":"wx_00675","speaker":"Matthew","text":"Yeah. That's true.","start":917.701,"end":918.626,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00675","wx_00676"]}
 {"session_id":"Game9","turn_id":"wx_00677","speaker":"Videep","text":"And then let's... And then this is...","start":918.666,"end":920.154,"speaker_candidates":[],"source_ids":["wx_00677"]}
-{"session_id":"Game9","turn_id":"wx_00678","speaker":"Jack","text":"That's","start":920.174,"end":920.355,"speaker_candidates":[],"source_ids":["wx_00678"]}
-{"session_id":"Game9","turn_id":"wx_00679","speaker":"Jack","text":"it. We all vote no?","start":920.436,"end":921.2,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00679"]}
-{"session_id":"Game9","turn_id":"wx_00680","speaker":"Videep","text":"Yeah.","start":922.184,"end":922.408,"speaker_candidates":[],"source_ids":["wx_00680"]}
-{"session_id":"Game9","turn_id":"wx_00681","speaker":"Videep","text":"We all vote","start":922.428,"end":922.733,"speaker_candidates":[],"source_ids":["wx_00681"]}
-{"session_id":"Game9","turn_id":"wx_00682","speaker":"Videep","text":"no.","start":922.754,"end":922.815,"speaker_candidates":[],"source_ids":["wx_00682"]}
-{"session_id":"Game9","turn_id":"wx_00683","speaker":"Jack","text":"That's","start":922.835,"end":923.039,"speaker_candidates":[],"source_ids":["wx_00683"]}
-{"session_id":"Game9","turn_id":"wx_00684","speaker":"Jack","text":"it.","start":923.059,"end":923.12,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00684"]}
-{"session_id":"Game9","turn_id":"wx_00685","speaker":"Manon","text":"And you flip","start":924.564,"end":925.068,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00685"]}
-{"session_id":"Game9","turn_id":"wx_00686","speaker":"Manon","text":"it over.","start":925.149,"end":925.552,"speaker_candidates":[],"source_ids":["wx_00686"]}
+{"session_id":"Game9","turn_id":"wx_00678","speaker":"Jack","text":"That's it. We all vote no?","start":920.174,"end":921.2,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00678","wx_00679"]}
+{"session_id":"Game9","turn_id":"wx_00680","speaker":"Videep","text":"Yeah. We all vote no.","start":922.184,"end":922.815,"speaker_candidates":[],"source_ids":["wx_00680","wx_00681","wx_00682"]}
+{"session_id":"Game9","turn_id":"wx_00683","speaker":"Jack","text":"That's it.","start":922.835,"end":923.12,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00683","wx_00684"]}
+{"session_id":"Game9","turn_id":"wx_00685","speaker":"Manon","text":"And you flip it over.","start":924.564,"end":925.552,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00685","wx_00686"]}
 {"session_id":"Game9","turn_id":"wx_00687","speaker":"Videep","text":"Oh, we win.","start":926.037,"end":926.42,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00687"]}
 {"session_id":"Game9","turn_id":"wx_00688","speaker":"Jack","text":"It was you two?","start":927.922,"end":928.891,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00688"]}
 {"session_id":"Game9","turn_id":"wx_00689","speaker":"UNKNOWN","text":"Yeah. Oh.","start":928.972,"end":929.84,"speaker_candidates":[],"source_ids":["wx_00689"]}
-{"session_id":"Game9","turn_id":"wx_00690","speaker":"UNKNOWN","text":"That's","start":931.341,"end":931.644,"speaker_candidates":[],"source_ids":["wx_00690"]}
-{"session_id":"Game9","turn_id":"wx_00691","speaker":"UNKNOWN","text":"why...","start":931.684,"end":932.008,"speaker_candidates":[],"source_ids":["wx_00691"]}
-{"session_id":"Game9","turn_id":"wx_00692","speaker":"UNKNOWN","text":"Yeah. Yeah. I","start":932.331,"end":932.917,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00692"]}
-{"session_id":"Game9","turn_id":"wx_00693","speaker":"UNKNOWN","text":"knew","start":932.938,"end":933.019,"speaker_candidates":[],"source_ids":["wx_00693"]}
-{"session_id":"Game9","turn_id":"wx_00694","speaker":"UNKNOWN","text":"it.","start":933.039,"end":933.14,"speaker_candidates":[],"source_ids":["wx_00694"]}
-{"session_id":"Game9","turn_id":"wx_00695","speaker":"UNKNOWN","text":"At","start":934.542,"end":934.663,"speaker_candidates":[],"source_ids":["wx_00695"]}
-{"session_id":"Game9","turn_id":"wx_00696","speaker":"UNKNOWN","text":"that point,","start":934.683,"end":935.025,"speaker_candidates":[],"source_ids":["wx_00696"]}
-{"session_id":"Game9","turn_id":"wx_00697","speaker":"UNKNOWN","text":"I didn't know. When you said, oh, we could just","start":935.045,"end":936.493,"speaker_candidates":[],"source_ids":["wx_00697"]}
-{"session_id":"Game9","turn_id":"wx_00698","speaker":"UNKNOWN","text":"skip","start":936.513,"end":936.734,"speaker_candidates":[],"source_ids":["wx_00698"]}
-{"session_id":"Game9","turn_id":"wx_00699","speaker":"UNKNOWN","text":"for the final two, I was like, oh, shit.","start":936.754,"end":937.9,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00699"]}
-{"session_id":"Game9","turn_id":"wx_00700","speaker":"UNKNOWN","text":"Good game, Matthew. That's","start":939.841,"end":941.144,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00700"]}
-{"session_id":"Game9","turn_id":"wx_00701","speaker":"UNKNOWN","text":"unlucky.","start":941.164,"end":941.405,"speaker_candidates":[],"source_ids":["wx_00701"]}
-{"session_id":"Game9","turn_id":"wx_00702","speaker":"UNKNOWN","text":"I'm so glad.","start":941.445,"end":941.866,"speaker_candidates":[],"source_ids":["wx_00702"]}
-{"session_id":"Game9","turn_id":"wx_00703","speaker":"UNKNOWN","text":"I","start":941.906,"end":942.007,"speaker_candidates":[],"source_ids":["wx_00703"]}
-{"session_id":"Game9","turn_id":"wx_00704","speaker":"UNKNOWN","text":"only... I had Jack as fascist,","start":942.027,"end":943.15,"speaker_candidates":[],"source_ids":["wx_00704"]}
-{"session_id":"Game9","turn_id":"wx_00705","speaker":"UNKNOWN","text":"but","start":943.17,"end":943.31,"speaker_candidates":[],"source_ids":["wx_00705"]}
-{"session_id":"Game9","turn_id":"wx_00706","speaker":"UNKNOWN","text":"I didn't","start":943.631,"end":944.413,"speaker_candidates":["SPEAKER_01"],"source_ids":["wx_00706"]}
-{"session_id":"Game9","turn_id":"wx_00707","speaker":"UNKNOWN","text":"know. Wait, what","start":944.433,"end":944.955,"speaker_candidates":[],"source_ids":["wx_00707"]}
-{"session_id":"Game9","turn_id":"wx_00708","speaker":"UNKNOWN","text":"happened?","start":944.995,"end":945.436,"speaker_candidates":[],"source_ids":["wx_00708"]}
-{"session_id":"Game9","turn_id":"wx_00709","speaker":"UNKNOWN","text":"It feels","start":945.456,"end":945.817,"speaker_candidates":[],"source_ids":["wx_00709"]}
-{"session_id":"Game9","turn_id":"wx_00710","speaker":"UNKNOWN","text":"wrong doing","start":945.837,"end":946.338,"speaker_candidates":[],"source_ids":["wx_00710"]}
-{"session_id":"Game9","turn_id":"wx_00711","speaker":"UNKNOWN","text":"that.","start":946.358,"end":946.679,"speaker_candidates":[],"source_ids":["wx_00711"]}
-{"session_id":"Game9","turn_id":"wx_00712","speaker":"UNKNOWN","text":"But...","start":946.739,"end":946.98,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00712"]}
-{"session_id":"Game9","turn_id":"wx_00713","speaker":"UNKNOWN","text":"It... So, we","start":948.561,"end":949.324,"speaker_candidates":[],"source_ids":["wx_00713"]}
-{"session_id":"Game9","turn_id":"wx_00714","speaker":"UNKNOWN","text":"get...","start":949.364,"end":949.745,"speaker_candidates":[],"source_ids":["wx_00714"]}
-{"session_id":"Game9","turn_id":"wx_00715","speaker":"UNKNOWN","text":"Okay. Everyone, like...","start":949.826,"end":951.01,"speaker_candidates":[],"source_ids":["wx_00715"]}
-{"session_id":"Game9","turn_id":"wx_00716","speaker":"UNKNOWN","text":"I think...","start":951.331,"end":951.692,"speaker_candidates":["SPEAKER_04"],"source_ids":["wx_00716"]}
-{"session_id":"Game9","turn_id":"wx_00717","speaker":"UNKNOWN","text":"Who did I","start":951.772,"end":952.193,"speaker_candidates":[],"source_ids":["wx_00717"]}
-{"session_id":"Game9","turn_id":"wx_00718","speaker":"UNKNOWN","text":"have? Jinx, who's...","start":952.234,"end":953.438,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00718"]}
-{"session_id":"Game9","turn_id":"wx_00719","speaker":"UNKNOWN","text":"Matthew and","start":953.578,"end":954.02,"speaker_candidates":["SPEAKER_03"],"source_ids":["wx_00719"]}
-{"session_id":"Game9","turn_id":"wx_00720","speaker":"UNKNOWN","text":"Ethan.","start":954.04,"end":954.16,"speaker_candidates":[],"source_ids":["wx_00720"]}
+{"session_id":"Game9","turn_id":"wx_00690","speaker":"UNKNOWN","text":"That's why...","start":931.341,"end":932.008,"speaker_candidates":[],"source_ids":["wx_00690","wx_00691"]}
+{"session_id":"Game9","turn_id":"wx_00692","speaker":"UNKNOWN","text":"Yeah. Yeah. I knew it.","start":932.331,"end":933.14,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00692","wx_00693","wx_00694"]}
+{"session_id":"Game9","turn_id":"wx_00695","speaker":"UNKNOWN","text":"At that point, I didn't know. When you said, oh, we could just skip for the final two, I was like, oh, shit.","start":934.542,"end":937.9,"speaker_candidates":["SPEAKER_00"],"source_ids":["wx_00695","wx_00696","wx_00697","wx_00698","wx_00699"]}
+{"session_id":"Game9","turn_id":"wx_00700","speaker":"UNKNOWN","text":"Good game, Matthew. That's unlucky. I'm so glad. I only... I had Jack as fascist, but","start":939.841,"end":943.31,"speaker_candidates":["SPEAKER_02"],"source_ids":["wx_00700","wx_00701","wx_00702","wx_00703","wx_00704","wx_00705"]}
+{"session_id":"Game9","turn_id":"wx_00706","speaker":"UNKNOWN","text":"I didn't know. Wait, what happened? It feels wrong doing that. But...","start":943.631,"end":946.98,"speaker_candidates":["SPEAKER_01","SPEAKER_04"],"source_ids":["wx_00706","wx_00707","wx_00708","wx_00709","wx_00710","wx_00711","wx_00712"]}
+{"session_id":"Game9","turn_id":"wx_00713","speaker":"UNKNOWN","text":"It... So, we get... Okay. Everyone, like...","start":948.561,"end":951.01,"speaker_candidates":[],"source_ids":["wx_00713","wx_00714","wx_00715"]}
+{"session_id":"Game9","turn_id":"wx_00716","speaker":"UNKNOWN","text":"I think... Who did I have? Jinx, who's... Matthew and Ethan.","start":951.331,"end":954.16,"speaker_candidates":["SPEAKER_03","SPEAKER_04"],"source_ids":["wx_00716","wx_00717","wx_00718","wx_00719","wx_00720"]}

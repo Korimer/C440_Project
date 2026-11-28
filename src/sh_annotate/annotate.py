@@ -14,6 +14,7 @@ from pathlib import Path
 import ollama
 from pydantic import ValidationError
 
+from .keys import turn_fingerprint
 from .schema import (
     AnnotatorOutput,
     Turn,
@@ -93,16 +94,28 @@ def annotate_turn(
     raise RuntimeError(err)
 
 
-def done_keys(path: Path) -> set[tuple[str, str]]:
+def done_keys(path: Path, model: str, prompt_version: str
+              ) -> tuple[set[tuple[str, str, str]], set[tuple[str, str]]]:
+    """Return (reusable, seen).
+
+    reusable: (session, turn_id, text_hash) of labels produced by THIS model with THIS
+    prompt for exactly this turn text. Anything else in the file (old merge, other model,
+    edited prompt, legacy record without text_hash) is not reused.
+    seen: every (session, turn_id) present in the file, to report how many were ignored.
+    """
     if not path.exists():
-        return set()
-    keys = set()
+        return set(), set()
+    reusable: set[tuple[str, str, str]] = set()
+    seen: set[tuple[str, str]] = set()
     with path.open() as f:
         for line in f:
             if line.strip():
                 d = json.loads(line)
-                keys.add((d["session_id"], d["turn_id"]))
-    return keys
+                seen.add((d["session_id"], d["turn_id"]))
+                if (d.get("text_hash") and d.get("model") == model
+                        and d.get("prompt_version") == prompt_version):
+                    reusable.add((d["session_id"], d["turn_id"], d["text_hash"]))
+    return reusable, seen
 
 
 def annotate_file(
@@ -123,7 +136,12 @@ def annotate_file(
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     errors_path = out_path.with_suffix(".errors.jsonl")
-    done = done_keys(out_path)
+    done, seen = done_keys(out_path, model, prompt_version)
+    n_stale = sum(1 for t in turns if (t.session_id, t.turn_id) in seen
+                  and (t.session_id, t.turn_id, turn_fingerprint(t.speaker, t.text)) not in done)
+    if n_stale:
+        print(f"{n_stale} turns have older labels in {out_path.name} (different text, model or "
+              f"prompt); they will be re-annotated and the old records ignored.", file=sys.stderr)
     client = ollama.Client()  # honors OLLAMA_HOST
 
     # Preflight: fail fast with a clear message instead of logging one error per turn.
@@ -150,7 +168,8 @@ def annotate_file(
             context = build_context(hist, context_turns)
             hist.append(turn)
 
-            if (turn.session_id, turn.turn_id) in done:
+            fp = turn_fingerprint(turn.speaker, turn.text)
+            if (turn.session_id, turn.turn_id, fp) in done:
                 n_skip += 1
                 continue
             try:
@@ -164,6 +183,7 @@ def annotate_file(
                     speaker=turn.speaker,
                     model=model,
                     prompt_version=prompt_version,
+                    text_hash=fp,
                 )
                 fout.write(record.model_dump_json() + "\n")
                 fout.flush()

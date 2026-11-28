@@ -105,6 +105,8 @@ class UtteranceLabel(AnnotatorOutput):
     prompt_version: str
     codebook_version: str = CODEBOOK_VERSION
     text_hash: str = ""  # keys.turn_fingerprint(speaker, text); "" on legacy records
+    attempts: int = 1  # model calls used; 1 on legacy records (count was not logged)
+    retry_reasons: list[str] = Field(default_factory=list)  # why each rejected attempt failed
 
 
 def _norm(s: str) -> str:

@@ -25,6 +25,7 @@
         # data + evaluation (kappa, F1, confusion matrices)
         pandas
         numpy
+        matplotlib      # results figure (python -m results)
         scikit-learn
         pyyaml
 

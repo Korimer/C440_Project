@@ -7,7 +7,8 @@ from . import run_pipeline
 def main() -> None:
     ap = argparse.ArgumentParser(prog="python -m sh_annotate",
                                  description="Ingest a transcript export, annotate it, write a review CSV.")
-    ap.add_argument("raw", help="raw transcript CSV (id,start_s,end_s,speaker_name,excluded,text,...)")
+    ap.add_argument("raw", help="raw transcript CSV (id,start_s,end_s,speaker_name,excluded,text,...) "
+                    "or an annotator sheet (utt_id,time,speaker,text,...): one turn per row")
     ap.add_argument("--model", required=True)
     ap.add_argument("--prompt", default="prompts/annotator.md")
     ap.add_argument("--turns-out", help="default: data/turns/<name>.jsonl")
@@ -19,7 +20,8 @@ def main() -> None:
     ap.add_argument("--master-out", help="also write the master CSV (excluded rows dropped)")
     ap.add_argument("--sheet-out", help="also write the annotator sheet for human annotators")
     ap.add_argument("--session", help="override session id (default: GameN from filename)")
-    ap.add_argument("--context-turns", type=int, default=6)
+    ap.add_argument("--context-turns", type=int, default=5,
+                    help="preceding turns shown as context (protocol: 5)")
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--limit", type=int, help="annotate (and export) only the first N turns")
     ap.add_argument("--detail", action="store_true", help="add detail columns to the CSV")

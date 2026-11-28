@@ -18,12 +18,12 @@ def run_pipeline(
     master_out: str | Path | None = None,
     sheet_out: str | Path | None = None,
     session: str | None = None,
-    context_turns: int = 6,
+    context_turns: int = 5,
     num_ctx: int = 8192,
     limit: int | None = None,
     detail: bool = False,
 ) -> Path:
-    """Ingest raw CSV -> annotate -> export CSV. Returns the CSV path.
+    """Ingest raw CSV or annotator sheet -> annotate -> export CSV. Returns the CSV path.
 
     Defaults: data/turns/<name>.jsonl, data/out/<name>.labels.jsonl (full detail,
     the source of truth) and the review CSV at

@@ -1,0 +1,466 @@
+utt_id,time,speaker,text,ID,ACC,INT,CFA,DEF,EVI,NONE,unsure,note,source_ids
+manual_a436a52f-0178-4afd-b629-47d3d077197f,0:05,Mariah,It was Ethan,,1,,,,,,,,manual_a436a52f-0178-4afd-b629-47d3d077197f
+wx_00001,0:21,VIdeep,Is everyone still in the game?,,,,,,,1,,,wx_00001
+wx_00003,0:22,Ethan,huh.,,,,,,,1,,,wx_00003
+wx_00004,0:24,VIdeep,Where's my phone?,,,,,,,1,,,wx_00004;wx_00005;wx_00006
+wx_00007,0:25,Ethan,"EA Sports, get your head in the game.",,,,,,,1,,,wx_00007
+wx_00008,0:28,(unknown),Everyone has cards.,,,,,,,1,,,wx_00008
+wx_00009,0:29,VIdeep,Where's my phone?,,,,,,,1,,,wx_00009;wx_00010
+wx_00011,0:29,Matthew,Of course Hitler would meow.,,1,,,,,,,,wx_00011;wx_00012
+wx_00013,0:31,Ethan,"Oh, Hitler.",,,,,,,1,,,wx_00013
+wx_00015,0:32,VIdeep,"Oh, yeah.",,,,,,,1,,,wx_00015
+wx_00016,0:33,Ethan,Don't throw that shit at me.,,,,,1,,,,,wx_00016;wx_00017
+manual_887d9da5-12c0-4650-b01d-8a9371be8603,0:33,Matthew,Fascists would Meow.,,1,,,,,,,,manual_887d9da5-12c0-4650-b01d-8a9371be8603
+wx_00020,0:34,VIdeep,"Alright, I'm gonna start a new game.",,,,,,,1,,,wx_00020
+wx_00021,0:36,Ethan,I didn't know what I was doing. He said he was gonna run the economy.,,,,,,,1,,,wx_00021;wx_00022
+wx_00023,0:38,VIdeep,"Oh wait, never mind. Alright, everyone take a look at your roll.",,,,,,,1,,,wx_00023;wx_00024
+wx_00025,0:43,Matthew,"Oh wait, that's not my roll. But ok",,,,,,,1,,,wx_00025;wx_00026
+wx_00027,0:46,Manon,What do you mean that's not your roll?,,,,,,,1,,,wx_00027
+wx_00028,0:47,Matthew,I was looking at my phone.,,,,,,,1,,,wx_00028;wx_00029;wx_00030
+wx_00031,0:49,Ethan,"Uh, who ended as president? Mariah Jacks's president, or what?",,,,,,,1,,,wx_00031;wx_00032;wx_00033;wx_00034
+wx_00035,0:52,Matthew,I'm a liberal.,1,,,,,,,,,wx_00035;wx_00036;wx_00037
+wx_00038,0:52,VIdeep,"Alright, I'm gonna start the game in 3, 2, 1, start.",,,,,,,1,,,wx_00038
+wx_00040,0:57,VIdeep,Select your roll.,,,,,,,1,,,wx_00040
+wx_00041,0:58,Manon,It didn't ask me for a roll.,,,,,,,1,,,wx_00041
+wx_00042,1:04,Ethan,It did for me.,,,,,,,1,,,wx_00042
+wx_00043,1:05,Manon,It didn't ask me for a roll.,,,,,,,1,,,wx_00043
+wx_00044,1:08,VIdeep,It asked me for a roll.,,,,,,,1,,,wx_00044
+wx_00045,1:09,Jack,It asked me.,,,,,,,1,,,wx_00045
+wx_00046,1:11,Manon,Should I restart?,,,,,,,1,,,wx_00046
+wx_00048,1:13,Ethan,"We could just end the game and restart. It doesn't matter, right?",,,,,,,1,,,wx_00048;wx_00049;wx_00050
+manual_b6933bcd-e958-43e4-bd13-4b36076b1901,1:14,(unknown),"Yeah, let's just end game.",,,,,,,1,,,manual_b6933bcd-e958-43e4-bd13-4b36076b1901
+wx_00051,1:19,VIdeep,We new game.,,,,,,,1,,,wx_00051
+wx_00053,1:21,Ethan,Delete that CSV.,,,,,,,1,,,wx_00053
+wx_00054,1:23,VIdeep,"Yeah, yeah, okay. Start game in 3, 2, 1.",,,,,,,1,,,wx_00054
+manual_684b74d3-1778-46cc-be5b-da6f98538366,1:28,VIdeep,It ask you?,,,,,,,1,,,manual_684b74d3-1778-46cc-be5b-da6f98538366
+manual_5db20f88-8c60-4309-a6ce-d29760191873,1:29,Manon,Yeah.,,,,,,,1,,,manual_5db20f88-8c60-4309-a6ce-d29760191873
+manual_4f689f41-d820-4a54-bee4-34193814271c,1:29,VIdeep,Cool.,,,,,,,1,,,manual_4f689f41-d820-4a54-bee4-34193814271c
+wx_00058,1:34,Ethan,"once Jack's ready, everybody will close their eyes,",,,,,,,1,,,wx_00058
+wx_00059,1:37,Jack,"ready,",,,,,,,1,,,wx_00059
+wx_00060,1:37,Ethan,Alright.,,,,,,,1,,,wx_00060
+wx_00061,1:37,VIdeep,"Alright,",,,,,,,1,,,wx_00061
+wx_00062,1:37,Ethan,"everybody close your eyes,",,,,,,,1,,,wx_00062;wx_00063
+wx_00064,1:40,Ethan,"fascists and Hitler both wake up and look at each other,",,,,,,,1,,,wx_00064;wx_00065
+wx_00066,1:46,Ethan,"and everybody close your eyes,",,,,,,,1,,,wx_00066
+wx_00067,1:49,Ethan,"everybody wake up,",,,,,,,1,,,wx_00067
+wx_00068,1:51,Ethan,"all right, Jack, you are our president,",,,,,,,1,,,wx_00068
+wx_00069,1:55,VIdeep,"me,",,,,,,,1,,,wx_00069
+wx_00070,1:55,Ethan,"statistically, Videep is over",,,,,,1,,,,wx_00070
+wx_00072,1:57,(unknown),"50 % Hitler, right,",,,,,,1,,,,wx_00072
+manual_93ba1a40-4122-489f-b25f-d95d2d176b02,1:58,Ethan,And he wasn't Hitler last game.,,,,,,1,,,,manual_93ba1a40-4122-489f-b25f-d95d2d176b02
+wx_00073,1:59,VIdeep,"no, no, I think it's, I think, I think I'm closer to 49 now,",,,,,1,,,,,wx_00073;wx_00074
+wx_00075,2:02,Mariah,"49%,",,,,,,,1,,,wx_00075
+manual_ea75932b-cfc0-48bc-a024-57280a24550c,2:03,Jack,49%?,,,,,,,1,,,manual_ea75932b-cfc0-48bc-a024-57280a24550c
+wx_00077,2:04,Matthew,"You know, that's impressive.",,,,,,,1,,,wx_00077
+wx_00078,2:05,VIdeep,"yeah, like, I",,,,,,,1,,,wx_00078
+wx_00079,2:06,Manon,"You already just chose him, like, without thinking,",,,,,,,1,,,wx_00079
+wx_00080,2:09,Jack,"what, Ethan?",,,,,,,1,,,wx_00080
+wx_00081,2:09,Ethan,"Ethan, I'm like one of the UFC card holders,",,,,,,,1,,,wx_00081;wx_00082
+manual_9b9cb0a5-dd55-47f7-a6a9-6a6364c8fc97,2:14,VIdeep,"Actually yeah, I, I would say no.",,,,,,,1,,,manual_9b9cb0a5-dd55-47f7-a6a9-6a6364c8fc97
+manual_1df12c98-8d35-4a2c-8e85-a4e6e88af0c7,2:14,Jack,He's the ringman.,,1,,,,,,,,manual_1df12c98-8d35-4a2c-8e85-a4e6e88af0c7
+wx_00083,2:15,Ethan,"Except I'm way cuter,",,,,,,,1,,,wx_00083
+manual_199eb085-0197-493b-9179-b3f3c9fd5669,2:16,Mariah,"Wait, why? I want to know.",,,1,,,,,,,manual_199eb085-0197-493b-9179-b3f3c9fd5669
+manual_e05a238c-5ad6-4fee-95ae-d8c912cbdaa6,2:16,Ethan,Right off the bat?,,,1,,,,,,,manual_e05a238c-5ad6-4fee-95ae-d8c912cbdaa6
+manual_10e8213d-6d28-4342-b0fe-b5fa0321cd8e,2:17,VIdeep,Too Quick. It was too quick.,,1,,,,,,,,manual_10e8213d-6d28-4342-b0fe-b5fa0321cd8e
+manual_14c280f1-68f6-4292-9f4c-119faa452da9,2:17,Manon,"He just- it was too quick of a decision, yeah.",,1,,,,,,,,manual_14c280f1-68f6-4292-9f4c-119faa452da9
+manual_34609c1a-7d90-4d6c-b25b-5b142569a31a,2:18,Mariah,Ok. Ok.,,,,,,,1,,,manual_34609c1a-7d90-4d6c-b25b-5b142569a31a
+manual_1db57a7b-0b1e-4d2e-94b6-4890a9b0b913,2:19,Jack,Too fast?,,,,,,,1,,,manual_1db57a7b-0b1e-4d2e-94b6-4890a9b0b913
+wx_00091,2:21,Ethan,"why, we have a connection,",,,,,,,1,,,wx_00091
+wx_00092,2:22,Jack,"yeah, exactly, he voted me chancellor last time.",,,,,1,,,,,wx_00092
+manual_710d2cce-3192-4097-aa55-2e736f7c0a9b,2:23,Mariah,why do you have a connection?,,,1,,,,,,,manual_710d2cce-3192-4097-aa55-2e736f7c0a9b
+manual_cf9b3dc7-7e92-47be-8bc3-d22e3dbb1d41,2:23,VIdeep,A Fascist Connection!,,1,,,,,,,,manual_cf9b3dc7-7e92-47be-8bc3-d22e3dbb1d41
+manual_61d50205-1152-4b62-803c-8cbf36d61934,2:27,Jack,Liberal connection.,1,,,,1,,,,,manual_61d50205-1152-4b62-803c-8cbf36d61934
+wx_00093,2:27,Matthew,Just like last game.,,1,,,,,,,,wx_00093
+wx_00094,2:28,VIdeep,"Alright, go go go, it passes, though.",,,,,,,1,,,wx_00094
+manual_b97719d1-07ea-4ac3-b519-36d5e84c7208,2:31,Matthew,Cuz they were both fascists last game.,,,,,,,1,,,manual_b97719d1-07ea-4ac3-b519-36d5e84c7208
+manual_dcdd3d85-d4ca-48fb-b948-ee9ce13b49c3,2:33,Ethan,Jack has to pass it to me.,,,,,,,1,,,manual_dcdd3d85-d4ca-48fb-b948-ee9ce13b49c3
+wx_00096,2:34,Mariah,"wait, no, they weren't, though- but they,",,,,,1,,,,,wx_00096
+manual_868a788f-2736-4b1c-9ca5-115eb14e8a1c,2:35,Matthew,"No they weren't, exactly, that's my point.",,,,,,,1,,,manual_868a788f-2736-4b1c-9ca5-115eb14e8a1c
+wx_00097,2:38,Matthew,"they're just having a fun time, that means nothing about the game, it's just their vibe,",,,,,,,1,,,wx_00097;wx_00098;wx_00099
+wx_00100,2:43,Mariah,"I know, I really thought that it was Jack last time, I feel like I",,,,,,,1,,,wx_00100
+manual_8500dc90-0635-485c-92dc-3fa204500c9d,2:46,VIdeep,"I, I knew it, yeah.",,,,,,,1,,,manual_8500dc90-0635-485c-92dc-3fa204500c9d
+wx_00101,2:46,Mariah,should be able to read him.,,,,,,,1,,,wx_00101
+wx_00102,2:48,Ethan,"don't screw me on this,",,,,,,,1,,,wx_00102
+wx_00103,2:50,Matthew,Jack is back to being odd.,,1,,,,,,,,wx_00103
+wx_00104,2:57,Manon,"Let's go, yes, let's go, nice, I was going, I was like, why are you playing fascist guard.",,,,,,,1,,,wx_00104;wx_00105;manual_fc7af8ad-6b68-4717-9e01-d276165d7965
+manual_29b61309-474c-45cc-9160-4dab6dbfddac,3:01,Mariah,Did you give him a choice?,,,1,,,,,,,manual_29b61309-474c-45cc-9160-4dab6dbfddac
+manual_55770dfe-a908-4fdb-8edd-147b4e96c499,3:03,Jack,I did.,,,,,1,,,,,manual_55770dfe-a908-4fdb-8edd-147b4e96c499
+manual_bb5c7be0-4657-4864-8fe5-a01189655031,3:03,Ethan,"I had a choice, I don't know what he discarded, though.",,,,,1,,,,,manual_bb5c7be0-4657-4864-8fe5-a01189655031
+manual_9999b31e-5adf-452b-b408-313d9e033ecf,3:05,Jack,I gave him a choice.,,,,,1,,,,,manual_9999b31e-5adf-452b-b408-313d9e033ecf
+manual_7011be79-bfc5-46f9-9512-d01f74245a88,3:05,Mariah,Ok. What did you discard?,,,1,,,,,,,manual_7011be79-bfc5-46f9-9512-d01f74245a88
+manual_394893bd-b3d2-49de-bf22-623ba76a0f40,3:06,Ethan,Ok. What did you discard?,,,1,,,,,,,manual_394893bd-b3d2-49de-bf22-623ba76a0f40
+manual_58cbd476-c32a-450f-be68-31a5865029e2,3:07,Jack,Fascist. Yep.,,,,,,,1,,,manual_58cbd476-c32a-450f-be68-31a5865029e2
+manual_ea7c785a-ef6b-4108-9dc2-c24c9d1c8b58,3:08,Ethan,Fascist? Cool.,,,,,,,1,,,manual_ea7c785a-ef6b-4108-9dc2-c24c9d1c8b58
+manual_7f181283-f65c-4482-97e5-4459a7a1a795,3:09,Manon,What did you discard?,,,1,,,,,,,manual_7f181283-f65c-4482-97e5-4459a7a1a795
+manual_f24701bb-32af-4db9-8f72-bd053ed7c4aa,3:10,Ethan,I discarded a fascist.,,,,,1,,,,,manual_f24701bb-32af-4db9-8f72-bd053ed7c4aa
+wx_00108,3:11,Jack,"yeah, he did, he did,",,,,,,,1,,,wx_00108;wx_00109
+wx_00110,3:13,VIdeep,"okay, so, Chancellor, Mariah?",,,,,,,1,,,wx_00110;manual_ed976ff4-8c06-43d0-ba8a-5b9b1b3db0d8;manual_f6066d30-793a-4f72-9e2d-228ccc8acee6
+wx_00111,3:15,Ethan,"Cannot be me,",,,,,1,,,,,wx_00111
+wx_00112,3:17,Matthew,"apparently, there is a Star Wars version of this game,",,,,,,,1,,,wx_00112;wx_00113;wx_00114
+wx_00115,3:19,VIdeep,"yeah,",,,,,,,1,,,wx_00115
+wx_00116,3:19,Matthew,"it's like Palpatine,",,,,,,,1,,,wx_00116;wx_00117
+wx_00118,3:21,Ethan,"I thought, we could 3D print it. it, but, I was asking, I actually brought that to Jack. we could, see if we wanted to 3d print it a version, it'd be funny.",,,,,,,1,,,wx_00118;wx_00119;wx_00121
+wx_00123,3:28,Jack,"yeah,",,,,,,,1,,,wx_00123
+wx_00125,3:35,Ethan,we skip that round?,,,,,,,1,,,wx_00125
+wx_00126,3:38,VIdeep,"oh, yeah, you're right. Alright, everyone, do your thing. it's good,",,,,,,,1,,,wx_00126;wx_00127
+wx_00129,3:48,VIdeep,"everyone, is everyone good,",,,,,,,1,,,wx_00129;wx_00130
+wx_00131,3:49,Ethan,ready,,,,,,,1,,,wx_00131
+wx_00132,3:49,Jack,"yeah, I'm ready,",,,,,,,1,,,wx_00132
+wx_00133,3:51,VIdeep,"yeah, cool, all right,",,,,,,,1,,,wx_00133
+wx_00134,3:53,Ethan,"all right,",,,,,,,1,,,wx_00134
+wx_00135,4:02,Mariah,He did,,,,,,,1,,,wx_00135
+wx_00136,4:03,Manon,"ah, you it back in the draw pile.",,,,,,,1,,,wx_00136;wx_00137
+wx_00138,4:09,Ethan,"let me just stack this fascist on top real quick,",,,,,,,1,,,wx_00138;wx_00139;wx_00140;wx_00141;wx_00142;wx_00143
+wx_00144,4:13,VIdeep,"no, but, like, that was her, so, like, I was, I forced her",,,,,,,1,,,wx_00144;wx_00145
+manual_63064e53-ec1b-41ee-8930-d2833c2d7dd2,4:15,Jack,"Wait, what?",,,,,,,1,,,manual_63064e53-ec1b-41ee-8930-d2833c2d7dd2
+manual_a31d67b7-a8a5-476a-baa8-c9f1948e2617,4:16,Matthew,"Wait, who hasn't been chancellor yet?",,,,,,,1,,,manual_a31d67b7-a8a5-476a-baa8-c9f1948e2617
+wx_00146,4:17,Manon,"are there four cards, there",,,,,,,1,,,wx_00146;wx_00147;wx_00148;wx_00149
+manual_5da89c38-a181-4a76-b9d7-05e93cb92499,4:18,Jack,"There should, there's four cards there.",,,,,,,1,,,manual_5da89c38-a181-4a76-b9d7-05e93cb92499
+wx_00151,4:19,Ethan,"Only Manon has not been President or Chancellor,",,,,,,,1,,,wx_00151
+wx_00152,4:23,Jack,"okay, Manon,",,,,,,,1,,,wx_00152
+manual_2fa87b90-8f5a-4b3f-8b0f-49d349d30c55,4:24,Matthew,"welcome back,",,,,,,,1,,,manual_2fa87b90-8f5a-4b3f-8b0f-49d349d30c55
+wx_00153,4:25,Manon,"thank you,",,,,,,,1,,,wx_00153
+wx_00154,4:25,Mariah,"And, what did you discard?",,,1,,,,,,,wx_00154
+manual_9e06c22e-0ea4-44df-ae86-6b11b7230abe,4:26,VIdeep,A fascist card.,,,,,1,,,,,manual_9e06c22e-0ea4-44df-ae86-6b11b7230abe
+wx_00155,4:28,Matthew,"Oh, we have both.",,,,,,,1,,,wx_00155;wx_00156
+wx_00157,4:32,VIdeep,Do we have to do it for,,,,,,,1,,,wx_00157
+wx_00158,4:33,Manon,this round?,,,,,,,1,,,wx_00158
+manual_91d97f32-bbb7-4b28-b4b8-7047c95102bb,4:33,Ethan,There's a lot of fascist cards in this deck.,,,,,,,1,,,manual_91d97f32-bbb7-4b28-b4b8-7047c95102bb
+manual_53c8edff-aa38-469c-994f-2d30bb384844,4:34,Manon,We have to do it for this round.,,,,,,,1,,,manual_53c8edff-aa38-469c-994f-2d30bb384844
+wx_00160,4:37,VIdeep,What am I doing?,,,,,,,1,,,wx_00160
+wx_00161,4:38,Jack,"there's only, what, three liberal",,,,,,,1,,,wx_00161;wx_00162
+manual_bb9f1713-948e-416e-9fe9-5959e24b2577,4:41,Matthew,"All of you are liberal, even though that's literally impossible.",,,,,,1,,,,manual_bb9f1713-948e-416e-9fe9-5959e24b2577
+wx_00164,4:45,Jack,Did you discard a fascist?,,,1,,,,,,,wx_00164
+wx_00165,4:47,VIdeep,"I discarded a fascist. Well, you know what? Was, like, you know,",,,,,1,,,,,wx_00165;wx_00166;wx_00167
+wx_00168,4:51,Matthew,"a good point, but I know that that's not true.",,,,,,,1,,,wx_00168
+wx_00169,4:53,Ethan,"Alright, it passed. Three cards to Sir Manon.",,,,,,,1,,,wx_00169;wx_00170
+wx_00171,4:56,Ethan,Or should I say a Doctrine of Manon?,,,,,,,1,,,wx_00171
+wx_00172,4:58,Manon,Either way works.,,,,,,,1,,,wx_00172
+wx_00173,5:04,Matthew,Discard.,,,,,,,1,,,wx_00173
+wx_00174,5:05,Ethan,Pleasure.,,,,,,,1,,,wx_00174
+wx_00175,5:07,Ethan,You look very happy for this. Whatever this comes out to be.,,1,,,,,,,,wx_00175;wx_00176
+wx_00177,5:10,Manon,There's someone at the door. I think it's Junk 2.,,,,,,,1,,,wx_00177;wx_00178
+wx_00179,5:12,Jack,"Oh, yeah.",,,,,,,1,,,wx_00179
+wx_00180,5:14,Ethan,Which one are you playing? Play?,,,,,,,1,,,wx_00180
+wx_00181,5:17,Jack,Darn.,,,,,,,1,,,wx_00181
+wx_00182,5:18,Manon,I was not given a choice.,1,,,,,,,,,wx_00182;wx_00183
+wx_00184,5:20,Ethan,"Alright, we have a moderator.",,,,,,,1,,,wx_00184;wx_00185;wx_00186;wx_00187
+wx_00188,5:22,Matthew,not given a choice.,1,,,,,,,,,wx_00188
+wx_00189,5:23,Ethan,Not given a choice. Matthew also said he was Not given a choice.,,,,,,1,,,,wx_00189;wx_00190;wx_00191
+wx_00192,5:27,Ethan,Okay.,,,,,,,1,,,wx_00192
+wx_00193,5:28,Jack,Matthew's not... Okay.,,,,,,,1,,,wx_00193
+wx_00194,5:31,Ethan,Very suspicious.,,1,,,,,,,,wx_00194
+manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e,5:32,Matthew,"I am not fascist, though.",1,,,,1,,,,,manual_16296196-54cc-4a4a-b0ea-c05656c2cc2e;wx_00195
+wx_00196,5:36,Manon,"I mean, so was Hester.",,,,,,,1,,,wx_00196;wx_00197
+wx_00198,5:37,Mariah,But you think all of us are liberal.,,1,,,,,,,,wx_00198
+wx_00199,5:37,Manon,He was sponsored by the church.,,,,,,,1,,,wx_00199
+wx_00202,5:40,Matthew,"Yeah, because you've all played liberal cards.",,,,,,1,,,,wx_00202
+wx_00203,5:42,Ethan,"Alright, Manon, who do you want your Chancellor to be?",,,,,,,1,,,wx_00203
+wx_00204,5:44,Mariah,Not me.,,,,,,,1,,,wx_00204
+wx_00205,5:45,Matthew,I'm very tired.,,,,,,,1,,,wx_00205
+wx_00206,5:47,Manon,I'll go with you.,,,,,,,1,,,wx_00206
+wx_00207,5:50,Matthew,"You know, I'm mixing it up.",,,,,,,1,,,wx_00207
+wx_00208,5:51,Ethan,I'll trust him for once.,,,,,,,1,,,wx_00208
+manual_7ddefe05-630d-482c-a767-784e27354c3a,5:52,Matthew,It's a good time.,,,,,,,1,,,manual_7ddefe05-630d-482c-a767-784e27354c3a
+wx_00209,5:55,VIdeep,"Alright, everyone finish your thing.",,,,,,,1,,,wx_00209;wx_00210
+wx_00211,5:56,Manon,"Alright, dude. Yeah,",,,,,,,1,,,wx_00211;wx_00212
+wx_00213,5:58,Ethan,I'm not necessarily... I already had,,,,,,,1,,,wx_00213;wx_00214;wx_00215
+manual_a145ee3c-e5f7-4530-8169-3243d8f97ef8,6:00,VIdeep,Yep. I just did round four now.,,,,,,,1,,,manual_a145ee3c-e5f7-4530-8169-3243d8f97ef8
+wx_00216,6:00,(unknown),Matthew as Fascist.,,1,,,,,,,,wx_00216
+wx_00217,6:03,Matthew,"Alright, Ethan thinks I am fascist.",,,,,,1,,,,wx_00217;wx_00218
+wx_00219,6:08,Matthew,By process of elimination.,,,,,,1,,,,wx_00219
+wx_00221,6:16,Manon,It's gone.,,,,,,,1,,,wx_00221
+wx_00222,6:19,Manon,Nice. let's,,,,,,,1,,,wx_00222
+wx_00223,6:20,Jack,cool.,,,,,,,1,,,wx_00223
+manual_d9a56cdd-053d-4337-b180-131eb087f304,6:20,Matthew,Yes.,,,,,,,1,,,manual_d9a56cdd-053d-4337-b180-131eb087f304
+wx_00225,6:21,Jack,did you discard a fascist?,,,1,,,,,,,wx_00225
+wx_00226,6:23,Ethan,"I was going to give Vadip a chance to be my Chancellor. But now, here we are.",,,,,,,1,,,wx_00226;wx_00227;wx_00228
+wx_00229,6:27,Jack,What did you discard?,,,1,,,,,,,wx_00229;wx_00230
+wx_00231,6:28,Manon,A fascist. Okay.,,,,,1,,,,,wx_00231;wx_00232
+wx_00233,6:31,Jack,"Everyone's discarding a lot of fascists. Fascists, yeah.",,1,,,,,,,,wx_00233;wx_00234;wx_00235
+manual_e463a242-b73a-4430-8080-030da06848ef,6:35,Manon,Isn't that how we win?,,,,,1,,,,,manual_e463a242-b73a-4430-8080-030da06848ef
+wx_00237,6:38,Ethan,Alright.,,,,,,,1,,,wx_00237
+manual_dd0bada1-bec5-472a-a0bd-a189519e6b49,6:38,Matthew,I feel like that's just what everyone's going to say.,,,,,,,1,,,manual_dd0bada1-bec5-472a-a0bd-a189519e6b49
+wx_00238,6:40,Manon,Why are you so...,,1,,,,,,,,wx_00238
+wx_00239,6:41,Matthew,Interesting.,,,,,,,1,,,wx_00239
+wx_00240,6:44,Matthew,"That is a good point, though.",,,,,,,1,,,wx_00240
+wx_00241,6:45,Manon,This is going to be round five.,,,,,,,1,,,wx_00241;wx_00242;wx_00243
+wx_00244,6:46,Matthew,"If you hink about it, though.",,,,,,,1,,,wx_00244
+wx_00245,6:48,VIdeep,Is everyone done?,,,,,,,1,,,wx_00245
+wx_00246,6:49,Matthew,"If you think about it, that means...",,,,,,1,,,,wx_00246;wx_00247;wx_00248;wx_00249
+wx_00250,6:50,Jack,There's two more left in there.,,,,,,1,,,,wx_00250
+wx_00251,6:51,Matthew,That makes me think...,,,,,,,1,,,wx_00251
+wx_00252,6:51,Ethan,Who should I give a choice to? Jack,,,,,,,1,,,wx_00252;wx_00253
+wx_00255,6:53,VIdeep,Is everyone good?,,,,,,,1,,,wx_00255
+wx_00254,6:53,Ethan,or Matthew?,,,,,,,1,,,wx_00254
+wx_00256,6:54,Matthew,Yes.,,,,,,,1,,,wx_00256
+wx_00257,6:54,Ethan,I know the least about you. Do you want to do it?,,,1,,,,,,,wx_00257;wx_00258
+wx_00259,6:57,Matthew,Yeah. I think you need more information about me.,,,,,,,1,,,wx_00259
+wx_00260,7:01,Ethan,I have a lot of friends.,1,,,,,,,,,wx_00260
+wx_00261,7:02,Matthew,I'm being very honest.,1,,,,1,,,,,wx_00261
+wx_00262,7:03,Manon,These two things were just sus.,,1,,,,,,,,wx_00262
+wx_00263,7:04,Matthew,I think you need more information.,,,,,,,1,,,wx_00263
+wx_00264,7:05,Manon,"They were pretty sus. What? it to me. And he was like, yeah, give it to me. You need more information about me. Just give it to Mariah.",,1,,,,,,,,wx_00264;wx_00266;wx_00267;wx_00268;wx_00269
+manual_92ac4d63-8d06-4865-ab87-11dbb876a961,7:11,Jack,You can give it to me because I'll play Liberal.,1,,,,,,,,,manual_92ac4d63-8d06-4865-ab87-11dbb876a961
+wx_00270,7:12,Ethan,You want me to give it to Mariah?,,,1,,,,,,,wx_00270
+wx_00271,7:13,Manon,Yeah.,,,,,,,1,,,wx_00271
+wx_00272,7:14,Mariah,I guess...,,,,,,,1,,,wx_00272;wx_00273
+manual_71124063-90e9-4994-b7e9-b20c42c5dcfc,7:15,Matthew,I'm saying that because I've played fascist,,,,,,1,,,,manual_71124063-90e9-4994-b7e9-b20c42c5dcfc
+wx_00274,7:16,Mariah,"I... I wan't given a choice, but he was.",,,,,,1,,,,wx_00274
+wx_00275,7:17,Jack,I think he's trying to avoid Liberals.,,1,,,,,,,,wx_00275
+wx_00277,7:19,VIdeep,He's trying to what?,,,,,,,1,,,wx_00277
+wx_00278,7:20,Jack,He's trying to avoid the Liberals.,,1,,,,,,,,wx_00278;wx_00279;wx_00280
+manual_cfefd72b-49f8-4336-9bd4-d5dc136a4f95,7:21,Manon,That's why I played Matthew- Videep chancellor.,1,,,,,1,,,,manual_cfefd72b-49f8-4336-9bd4-d5dc136a4f95
+wx_00281,7:22,Ethan,So you're not Liberal?,,1,,,,,,,,wx_00281
+wx_00282,7:24,Jack,"No, I said he's trying to avoid the Liberals.",,,,,1,,,,,wx_00282
+wx_00283,7:26,Mariah,Who has been given a choice so far?,,,1,,,,,,,wx_00283;wx_00284;wx_00285
+wx_00286,7:29,Mariah,"Like, who has",,,1,,,,,,,wx_00286
+wx_00287,7:30,(unknown),gotten a choice at,,,1,,,,,,,wx_00287
+wx_00288,7:30,Mariah,some point?,,,1,,,,,,,wx_00288;wx_00289
+wx_00290,7:32,Ethan,I have. Jack gave me a choice. That's why I kind of...,1,,,,1,,,,,wx_00290;wx_00291;wx_00292;wx_00293;wx_00294
+manual_63063b27-a36e-4ab2-b1a0-300d663d2abe,7:33,Mariah,"You've had a choice. Ok, so,",,,,,,,1,,,manual_63063b27-a36e-4ab2-b1a0-300d663d2abe
+wx_00295,7:34,Ethan,Give it to Jack. Jack gave me a choice.,,,,,,,1,,,wx_00295;wx_00296;wx_00297;wx_00298
+wx_00299,7:36,Jack,All right.,,,,,,,1,,,wx_00299
+wx_00300,7:38,Matthew,Okay.,,,,,,,1,,,wx_00300
+wx_00301,7:41,Ethan,"Somebody should still suss out Matthew, though.",,,,1,,,,,,wx_00301
+wx_00302,7:43,Ethan,All right. It passes.,,,,,,,1,,,wx_00302;wx_00303
+manual_1b95c8fe-e9af-4203-b14b-8d4057f5ad57,7:44,Mariah,"Well, I'll be next, so...",,,,,,,1,,,manual_1b95c8fe-e9af-4203-b14b-8d4057f5ad57
+wx_00304,7:45,Matthew,I think I know.,,,,,,,1,,,wx_00304
+wx_00305,7:46,Mariah,But I think either of you two.,,1,,,,,,,,wx_00305;wx_00306;wx_00307
+manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48,7:48,Ethan,"Which one's wrong? No, this one. Ok.",,,,,,,1,,,manual_2d148c9f-17ac-4ca1-b99a-c33f025f8a48;wx_00308
+manual_5684da6f-7a40-421c-8ff1-62c5839bf9a5,7:50,Jack,"Yeah, yeah, yeah.",,,,,,,1,,,manual_5684da6f-7a40-421c-8ff1-62c5839bf9a5
+wx_00309,7:50,Matthew,This is a big one.,,,,,,,1,,,wx_00309;wx_00310;wx_00311
+wx_00312,7:52,Manon,One more.,,,,,,,1,,,wx_00312
+wx_00313,7:53,Manon,"Yeah. See, now there are like two left. I think somebody put one card back",,,,,,,1,,,wx_00313;wx_00314
+wx_00315,7:59,Manon,in the last game.,,,,,,,1,,,wx_00315
+wx_00316,8:00,Matthew,Mm -hmm.,,,,,,,1,,,wx_00316
+wx_00317,8:02,Mariah,"Oh, like on the deck? Yeah.",,,,,,,1,,,wx_00317
+wx_00318,8:07,Jack,Hmm.,,,,,,,1,,,wx_00318
+wx_00319,8:12,Manon,Were you giving a choice?,,,1,,,,,,,wx_00319
+wx_00320,8:12,Jack,No.,,,,,1,,,,,wx_00320
+wx_00321,8:14,Ethan,"No, he wasn't.",,,,,1,,,,,wx_00321
+wx_00322,8:15,Jack,Three Liberals.,,,,,,1,,,,wx_00322
+manual_8fb71286-2333-40f9-91d4-9de7db754613,8:16,Manon,Did you have a,,,1,,,,,,,manual_8fb71286-2333-40f9-91d4-9de7db754613
+wx_00323,8:16,Jack,Three...,,,,,,,1,,,wx_00323
+wx_00324,8:16,Manon,choice to give him? No.,,,1,,,,,,,wx_00324
+wx_00325,8:18,Jack,Three fascists.,,,,,1,,,,,wx_00325
+wx_00326,8:19,Mariah,What does that make you feel? I have three,,1,1,,,,,,,wx_00326;wx_00327
+wx_00328,8:20,Manon,fascists.,,,,,,,1,,,wx_00328
+wx_00329,8:23,Ethan,You can't mark yourself as fascist.,,,,,,1,,,,wx_00329;wx_00330
+wx_00331,8:27,VIdeep,Is everyone,,,,,,,1,,,wx_00331
+wx_00332,8:28,(unknown),"good? Oh, no.",,,,,,,1,,,wx_00332
+wx_00333,8:30,Ethan,"Yeah, I'm sorry, Jack.",,,,,,,1,,,wx_00333
+wx_00334,8:32,Jack,It's okay.,,,,,,,1,,,wx_00334;wx_00335
+wx_00336,8:34,VIdeep,Everyone good? Okay.,,,,,,,1,,,wx_00336
+manual_72b2afa4-1baf-42ab-b01c-7cebbaeb1d6d,8:35,Mariah,"Ok, so you still say you were not given a choice.",,,1,,,,,,,manual_72b2afa4-1baf-42ab-b01c-7cebbaeb1d6d
+wx_00337,8:37,Jack,"Yeah, I wasn't.",,,,,1,,,,,wx_00337
+wx_00338,8:38,Ethan,He was not given a choice.,,,,,,,1,,,wx_00338
+wx_00339,8:39,Jack,"Yeah. So there's two Liberals right there. Right, guys?",,1,,,,1,,,,wx_00339;wx_00340;wx_00341
+manual_bf740d13-80f0-4d0a-aae7-5ecd2fd20698,8:42,Manon,You never know.,,,,,,,1,,,manual_bf740d13-80f0-4d0a-aae7-5ecd2fd20698
+wx_00342,8:43,Matthew,I'm not a How I keep ending up in these situations.,,,,,,,1,,,wx_00342;wx_00343;wx_00344
+wx_00345,8:44,Manon,I don't trust the mouth of a fascist. I don't trust the mouth of a fascist. I'm a Liberal.,1,1,,,,,,,,wx_00345;wx_00346;wx_00347;wx_00348;wx_00349;wx_00350
+wx_00351,8:49,Mariah,I don't trust,,,,,,,1,,,wx_00351;wx_00352
+manual_547ce630-d635-489d-97a0-6fa14f2a3cc8,8:50,Matthew,I'm convinced.,,,,,,,1,,,manual_547ce630-d635-489d-97a0-6fa14f2a3cc8
+manual_f9a529c5-9e36-43a8-b6da-ecaa28da34f3,8:50,Manon,I don't trust fascist mouths.,,1,,,,,,,,manual_f9a529c5-9e36-43a8-b6da-ecaa28da34f3
+wx_00355,8:52,VIdeep,fascists.,,,,,,,1,,,wx_00355
+wx_00356,8:54,Mariah,"Who? Okay, wait. Ethan, you put down... Well, okay. You were president. I play both a Liberal and a fascist now. But you were president for both of the fascists, right?",,,1,,,,,,,wx_00356;wx_00357;wx_00358;wx_00359;wx_00360
+wx_00361,9:01,Jack,"No, no, no. Who was",,,1,,,,,,,wx_00361
+wx_00362,9:03,Mariah,fascist?,,,1,,,,,,,wx_00362
+wx_00363,9:04,Manon,That was me.,1,,,,1,,,,,wx_00363;wx_00364
+wx_00365,9:04,Ethan,Matthew was president for that.,,,,,,,1,,,wx_00365;wx_00366;wx_00367
+wx_00368,9:05,Matthew,We did.,,,,,,,1,,,wx_00368
+wx_00369,9:06,Manon,"Yeah, I didn't have a choice for that one. Okay.",,,,,1,,,,,wx_00369;wx_00370
+wx_00371,9:08,Matthew,And I did not have a choice.,,,,,1,,,,,wx_00371
+manual_3b5ba2d1-6b71-48ff-81a1-a2d0c3e9c19d,9:10,Ethan,I didn't either.,,,,,1,,,,,manual_3b5ba2d1-6b71-48ff-81a1-a2d0c3e9c19d
+wx_00372,9:10,Mariah,And these two say they also didn't have a choice.,,,,,,,1,,,wx_00372;wx_00373
+wx_00374,9:12,Ethan,"I mean, there was three Liberals already on the board before two fascists came down, though.",,,,,1,1,,,,wx_00374;wx_00375;wx_00376
+wx_00377,9:15,Mariah,Okay. So maybe potential duo? I don't know.,,1,,,,,,,,wx_00377;wx_00378;wx_00379
+wx_00380,9:20,Manon,The only person I trust in this game is Videep.,1,,,,,,,,,wx_00380
+wx_00381,9:23,Ethan,You really trust Videep?,,,1,,,,,,,wx_00381;wx_00382;wx_00383
+manual_5f726ccc-d623-4a8e-9553-386b01fc40a3,9:24,Manon,"Yeah. And if someone kills them, they're a fascist.",,1,,,,,,,,manual_5f726ccc-d623-4a8e-9553-386b01fc40a3;wx_00384;wx_00385;wx_00386
+wx_00387,9:28,Ethan,All right. All right. Who do you want?,,,,,,,1,,,wx_00387
+wx_00388,9:30,Mariah,"I do agree that I trust LaVeep more because I feel like you guys are, like...",,,,,,,1,,,wx_00388;wx_00389;wx_00390
+manual_648a5a9f-673c-4678-8597-64d21ca85ce8,9:33,Ethan,I... I can't be a chancellor.,,,,,,,1,,,manual_648a5a9f-673c-4678-8597-64d21ca85ce8
+wx_00391,9:35,Jack,anyway. I trust Videep. Yeah. Give it to Videep.,1,,,,,,,,,wx_00391;wx_00392;wx_00393
+wx_00394,9:36,Mariah,"But, okay, the only thing... Yeah, I was going to say, like, we don't have any information about them, so I don't know. You don't",,,,,,,1,,,wx_00394;wx_00395;wx_00396;wx_00397
+wx_00398,9:42,VIdeep,have any information about Matthew?,,,,,,,1,,,wx_00398;wx_00399
+wx_00400,9:43,Matthew,It's okay. I'm a Liberal.,1,,,,,,,,,wx_00400
+wx_00401,9:45,Manon,find that out because... But...,,,,,,,1,,,wx_00401;wx_00402
+wx_00403,9:47,VIdeep,"How about, actually...",,,,,,,1,,,wx_00403;wx_00404
+wx_00405,9:49,Manon,We play it safe right now.,,,,1,,,,,,wx_00405
+wx_00406,9:51,Manon,"Like, we get to the fourth Liberal guard.",,,,1,,,,,,wx_00406;wx_00407
+wx_00409,9:54,VIdeep,No. I think y 'all don't want me to be chancellor if,,,,,,1,,,,wx_00409;wx_00410
+wx_00411,10:00,VIdeep,it gets to three fascists because I'm the only safe choice.,1,,,,,1,,,,wx_00411;wx_00412
+wx_00413,10:05,Manon,"Yeah. Like, right now... Okay.",,,,,,,1,,,wx_00413;wx_00414
+wx_00415,10:06,Mariah,Whoever we choose right now... Whoever we choose right now can't be fascist next.,,,,,,1,,,,wx_00415;wx_00416;wx_00417
+wx_00418,10:11,Manon,Yeah.,,,,,,,1,,,wx_00418
+wx_00419,10:11,Ethan,Give it to...,,,,,,,1,,,wx_00419
+manual_432c0267-c9b3-43ad-a34d-be069f33f779,10:11,Jack,"Just give it to Matthew. And then if there's two Liberals, don't give him the choice.",,,,1,,,,,,manual_432c0267-c9b3-43ad-a34d-be069f33f779;wx_00420
+wx_00421,10:14,Matthew,I'm okay with that. I have no problems because I'm not fascist.,1,,,,,,,,,wx_00421;wx_00422;wx_00423;wx_00424;wx_00425;wx_00426
+wx_00427,10:18,Jack,All right.,,,,,,,1,,,wx_00427
+wx_00428,10:20,Jack,Good enough for me.,,,,,,,1,,,wx_00428;wx_00429
+manual_c8f85744-6ff4-4396-8c62-8ca8fded17be,10:21,Manon,Finally.,,,,,,,1,,,manual_c8f85744-6ff4-4396-8c62-8ca8fded17be
+wx_00430,10:21,VIdeep,"Okay. Yeah. All right. Is everyone fine? I think... Oh, wait. Which round is this? Shit.",,,,,,,1,,,wx_00430;wx_00431;wx_00432;wx_00433;wx_00434;wx_00435
+wx_00436,10:26,Matthew,I think...,,,,,,,1,,,wx_00436
+wx_00437,10:26,Manon,"I don't know. One, two, three, four, five, six.",,,,,,,1,,,wx_00437
+wx_00438,10:27,Ethan,This is going to be round six.,,,,,,,1,,,wx_00438
+wx_00439,10:29,Matthew,Yeah. I think there's five cards.,,,,,,,1,,,wx_00439
+wx_00440,10:30,Manon,Yeah. This is going to be round six. Yeah. We're good,,,,,,,1,,,wx_00440;wx_00441
+wx_00442,10:32,VIdeep,okay,,,,,,,1,,,wx_00442
+wx_00443,10:32,Ethan,"Okay. Yeah. And also, as long as you just do it on your own, it doesn't really matter. You just do it when you feel it.",,,,,,,1,,,wx_00443;wx_00444;wx_00445;wx_00446;wx_00447;wx_00448;wx_00449
+wx_00450,10:38,Jack,Update it when you feel like it.,,,,,,,1,,,wx_00450;wx_00451
+wx_00452,10:39,VIdeep,"No, no. But, like, I want to, like...",,,,,,,1,,,wx_00452;wx_00453
+wx_00454,10:41,Manon,Everyone has to update it for their own.,,,,,,,1,,,wx_00454;wx_00455
+wx_00456,10:41,VIdeep,"to update it. I want to say, like, next round or whatever.",,,,,,,1,,,wx_00456
+wx_00457,10:43,Ethan,"Oh, yeah. You do that. Just as we...",,,,,,,1,,,wx_00457;wx_00458
+wx_00459,10:46,VIdeep,"I to make sure that, yeah",,,,,,,1,,,wx_00459
+wx_00460,10:46,Ethan,"Whoever draws the cards, you just move it. And then it's up to everybody to just actually change it if they want.",,,,,,,1,,,wx_00460;wx_00461;wx_00462
+wx_00463,10:52,VIdeep,Yep.,,,,,,,1,,,wx_00463
+wx_00465,10:53,Manon,Yeah.,,,,,,,1,,,wx_00465
+wx_00466,10:54,Ethan,It passed.,,,,,,,1,,,wx_00466
+wx_00467,10:56,Ethan,"Three, two... Changsoo..",,,,,,,1,,,wx_00467;wx_00468
+wx_00469,10:59,Ethan,He's the fascist.,,1,,,,,,,,wx_00469
+wx_00471,11:03,VIdeep,He's our exocentric view.,,,,,,,1,,,wx_00471;wx_00472
+manual_ccc27e8e-3d78-43e4-a22a-8adfa955f5a3,11:04,Ethan,Shit.,,,,,,,1,,,manual_ccc27e8e-3d78-43e4-a22a-8adfa955f5a3
+wx_00473,11:05,Matthew,Oh how the turn tables.,,,,,,,1,,,wx_00473
+manual_c26f61ad-a595-46fd-8223-aa17487e2d56,11:07,Manon,The turn tables?,,,,,,,1,,,manual_c26f61ad-a595-46fd-8223-aa17487e2d56
+wx_00474,11:10,Ethan,You like our GoPro up there?,,,,,,,1,,,wx_00474
+wx_00475,11:11,Jack,There should be two.,,,,,,1,,,,wx_00475;wx_00476
+wx_00477,11:12,Ethan,Is that actually recording?,,,,,,,1,,,wx_00477
+manual_7cf75f1c-7fa4-4d3e-b040-941abe786721,11:13,Mariah,There should be two what?,,,,,,,1,,,manual_7cf75f1c-7fa4-4d3e-b040-941abe786721
+wx_00478,11:13,Jack,Two liberals.,,,,,,1,,,,wx_00478
+wx_00479,11:14,VIdeep,Ah!,,,,,,,1,,,wx_00479
+wx_00480,11:15,Ethan,Careful. It's not in there tight.,,,,,,,1,,,wx_00480
+wx_00481,11:16,Matthew,That was scary.,,,,,,,1,,,wx_00481
+wx_00482,11:17,Ethan,Because it's charging at the same time.,,,,,,,1,,,wx_00482
+wx_00483,11:18,Jack,That's interesting. But if there's not...,,,,,,,1,,,wx_00483;wx_00484
+wx_00485,11:20,Manon,You can't speak right now.,,,,,,,1,,,wx_00485;wx_00486
+wx_00487,11:25,Ethan,What are you looking at me for?,,,,,,,1,,,wx_00487
+wx_00488,11:28,Mariah,Can you discard this one?,,,,,,,1,,,wx_00488
+wx_00489,11:33,Manon,Discard?,,,,,,,1,,,wx_00489
+wx_00490,11:34,Matthew,Discard that and then play that.,,,,,,,1,,,wx_00490
+wx_00491,11:38,Ethan,Ooh.,,,,,,,1,,,wx_00491
+wx_00492,11:39,Ethan,Matthew's 0 for 2.,,1,,,,1,,,,wx_00492
+wx_00493,11:40,Mariah,I didn't give him a choice,,,,,1,,,,,wx_00493
+wx_00494,11:41,Matthew,I have been forced to be 0 for 2 against my will.,,,,,1,,,,,wx_00494;wx_00495
+wx_00496,11:44,Mariah,There were three cards. They were all fascist.,,,,,1,1,,,,wx_00496
+wx_00497,11:48,Ethan,Okay.,,,,,,,1,,,wx_00497
+wx_00498,11:48,Manon,Okay.,,,,,,,1,,,wx_00498
+wx_00499,11:49,Ethan,"So, Mariah.",,,,,,,1,,,wx_00499
+wx_00500,11:50,Matthew,You're being honest,,1,,,,,,,,wx_00500
+wx_00501,11:50,Ethan,"Mariah, look at the top three",,,,,,,1,,,wx_00501
+wx_00502,11:50,Manon,The top three cards,,,,,,,1,,,wx_00502
+wx_00503,11:52,Matthew,And I appreciate that,,,,,,,1,,,wx_00503
+wx_00507,11:54,Manon,Yeah. And remember the order.,,,,,,,1,,,wx_00507
+wx_00509,11:59,VIdeep,"All right. What is it? Oh, I can say it?",,,,,,,1,,,wx_00509;wx_00510
+wx_00511,12:01,Ethan,Yeah. You can.,,,,,,,1,,,wx_00511
+wx_00512,12:02,Mariah,We have two liberals and a fascist,,,,,,,1,,,wx_00512
+manual_926a43d5-2336-4dbd-acfe-c189804edce2,12:02,Manon,If you have to,,,,,,,1,,,manual_926a43d5-2336-4dbd-acfe-c189804edce2
+wx_00513,12:03,VIdeep,Which is the top card?,,,,,,,1,,,wx_00513
+wx_00514,12:05,Mariah,Liberal. Yeah. So it's like...,,,,,,,1,,,wx_00514;wx_00515;wx_00516
+wx_00517,12:07,Manon,"Is it liberal, liberal, then fascist?",,,,,,,1,,,wx_00517;wx_00518;wx_00519
+wx_00520,12:09,Mariah,Yes.,,,,,,,1,,,wx_00520
+wx_00521,12:09,Manon,Okay. So we can skip?,,,,,,,1,,,wx_00521;wx_00522
+wx_00523,12:11,VIdeep,So keep on skipping until we get the next one. And then we can keep on skipping.,,,,1,,,,,,wx_00523;wx_00524;wx_00525
+wx_00526,12:15,Manon,And then we won!,,,,,,,1,,,wx_00526
+wx_00528,12:16,Jack,Keep skipping?,,,,,,,1,,,wx_00528
+wx_00529,12:16,VIdeep,Yeah.,,,,,,,1,,,wx_00529
+wx_00530,12:17,Jack,Let's go.,,,,,,,1,,,wx_00530
+wx_00531,12:17,Matthew,Okay. Okay.,,,,,,,1,,,wx_00531
+wx_00532,12:18,Mariah,All right.,,,,,,,1,,,wx_00532
+wx_00533,12:21,Jack,I vote...,,,,,,,1,,,wx_00533
+wx_00534,12:23,Jack,Videep.,,,,,,,1,,,wx_00534
+wx_00535,12:24,VIdeep,Yeah. In case like a fascist thing comes out.,,,,,,,1,,,wx_00535;wx_00536;wx_00537
+wx_00538,12:29,Matthew,"No. If we get two fascists, then we can just... Well, the only thing we need to be careful of is if...",,,,,,,1,,,wx_00538;wx_00539;wx_00540
+wx_00541,12:35,Matthew,"No, because it should only be one fascist.",,,,,,,1,,,wx_00541
+wx_00542,12:39,Matthew,"If somehow we kill the wrong people and then it becomes a fascist majority, then we need to be careful of people just like forcing it to stay. No. Because... Never mind. Never mind. Because ties even pass.",,,,,,1,,,,wx_00542;wx_00543;wx_00544;wx_00545;wx_00546
+wx_00547,12:49,Manon,"It's liberal, liberal, then fascist, right?",,,,,,,1,,,wx_00547;wx_00548;wx_00549
+wx_00550,12:51,Mariah,Yes.,,,,,,,1,,,wx_00550
+wx_00551,12:52,VIdeep,Can we just keep on skipping?,,,,,,,1,,,wx_00551
+wx_00553,12:55,Jack,Is there a rule against that or no?,,,,,,,1,,,wx_00553
+wx_00554,12:56,Ethan,I don't think so. It's very ambiguous.,,,,,,,1,,,wx_00554;wx_00555;wx_00556
+wx_00557,12:59,Mariah,Okay. Wait. Can I look again?,,,,,,,1,,,wx_00557;wx_00558
+wx_00559,13:02,Matthew,As far as we understand right now...,,,,,,,1,,,wx_00559
+wx_00560,13:03,Jack,All right. If it's two liberals on the top...,,,,,,,1,,,wx_00560
+wx_00561,13:05,Mariah,Wait.,,,,,,,1,,,wx_00561
+wx_00562,13:06,VIdeep,Nope. You can't look again.,,,,,,,1,,,wx_00562;wx_00563
+wx_00564,13:07,Manon,I don't think so.,,,,,,,1,,,wx_00564
+wx_00565,13:09,Jack,No looking again.,,,,,,,1,,,wx_00565
+wx_00567,13:10,Mariah,Okay. I didn't say anything.,,,,,,,1,,,wx_00567
+wx_00568,13:11,Jack,We have two liberals and a fascist in the top three.,,,,,,1,,,,wx_00568;wx_00569;wx_00570
+wx_00571,13:12,Mariah,Okay. I would have...,,,,,,,1,,,wx_00571;wx_00572
+wx_00573,13:13,Manon,Wait. Shouldn't we first...,,,,,,,1,,,wx_00573
+wx_00574,13:15,VIdeep,Yeah. Okay. Let's do this. Let's do a.,,,,1,,,,,,wx_00574;wx_00575
+wx_00576,13:18,VIdeep,Quick. Phone.,,,,,,,1,,,wx_00576
+wx_00577,13:23,Jack,We're doing it.,,,,1,,,,,,wx_00577
+wx_00578,13:24,Manon,Are we skipping?,,,,,,,1,,,wx_00578
+wx_00579,13:25,VIdeep,Is that good?,,,,,,,1,,,wx_00579;wx_00580;wx_00581
+wx_00582,13:26,Jack,You're on board with it?,,,1,,,,,,,wx_00582
+wx_00583,13:27,Ethan,Yeah. Why not?,,,,,,,1,,,wx_00583
+wx_00584,13:29,VIdeep,Wait. Is it... Wait.,,,,,,,1,,,wx_00584;wx_00585
+wx_00586,13:30,VIdeep,Is this round seven? This is going to be seven. So should I put a next round?,,,,,,,1,,,wx_00586;wx_00587;wx_00588
+wx_00589,13:34,VIdeep,Is that one round six?,,,,,,,1,,,wx_00589
+wx_00590,13:35,Manon,Yeah. Yeah.,,,,,,,1,,,wx_00590;wx_00591
+wx_00592,13:37,VIdeep,Okay.,,,,,,,1,,,wx_00592
+wx_00593,13:38,Ethan,Do you have your phone?,,,,,,,1,,,wx_00593
+wx_00594,13:39,Mariah,Okay.,,,,,,,1,,,wx_00594
+wx_00595,13:40,Ethan,Would you look up the rules on this?,,,,,,,1,,,wx_00595
+wx_00596,13:42,VIdeep,It's... It should be on the game.,,,,,,,1,,,wx_00596;wx_00597;wx_00598;wx_00599
+wx_00600,13:44,Ethan,"Spam skipping. It's very ambiguous from the... The game is over there, but...",,,,,,,1,,,wx_00600;wx_00601
+wx_00602,13:49,Ethan,"So this vote fails, right?",,,,,,,1,,,wx_00602
+wx_00603,13:51,Manon,Yeah. Sorry. The counter move.,,,,,,,1,,,wx_00603;wx_00604
+wx_00605,13:54,Ethan,"Then this round does not move on that, though.",,,,,,,1,,,wx_00605
+wx_00606,13:57,Ethan,And then President moves to Videep.,,,,,,,1,,,wx_00606
+wx_00607,13:59,Manon,Will you skip again?,,,,,,,1,,,wx_00607
+wx_00608,14:01,Jack,So the last elected government was...,,,,,,,1,,,wx_00608;wx_00609
+wx_00610,14:04,VIdeep,Mariah and,,,,,,,1,,,wx_00610
+wx_00611,14:06,Jack,And Matthew.,,,,,,,1,,,wx_00611;wx_00612
+wx_00613,14:07,Manon,Yeah.,,,,,,,1,,,wx_00613
+wx_00614,14:07,VIdeep,Okay. skip.,,,,,,,1,,,wx_00614
+wx_00615,14:08,Jack,So I don't think you can elect him. Oh we're skipping anyway,,,,,,,1,,,wx_00615;wx_00616
+wx_00618,14:10,(unknown),He can.,,,,,,,1,,,wx_00618
+wx_00621,14:11,VIdeep,Sure. Sure.,,,,,,,1,,,wx_00621
+wx_00622,14:12,Mariah,Sure.,,,,,,,1,,,wx_00622
+wx_00623,14:13,Ethan,This is technically moving on.,,,,,,,1,,,wx_00623
+wx_00625,14:14,VIdeep,Yep.,,,,,,,1,,,wx_00625
+wx_00626,14:14,Manon,Skip.,,,,,,,1,,,wx_00626
+wx_00627,14:16,Manon,Okay. You pick me.,,,,,,,1,,,wx_00627;wx_00628
+wx_00629,14:18,VIdeep,Skip.,,,,,,,1,,,wx_00629
+wx_00630,14:19,VIdeep,Now pick me.,,,,,,,1,,,wx_00630
+wx_00631,14:20,Manon,Sure.,,,,,,,1,,,wx_00631
+wx_00632,14:21,Matthew,Then we're skipping anyway. Yeah. I picked you.,,,,,,,1,,,wx_00632;wx_00633;wx_00634
+wx_00635,14:23,VIdeep,"Oh. We should keep on moving forward, actually.",,,,,,,1,,,wx_00635
+wx_00636,14:26,Matthew,Show the rounds. Yeah.,,,,,,,1,,,wx_00636
+wx_00637,14:27,VIdeep,Yeah. Okay.,,,,,,,1,,,wx_00637
+wx_00638,14:27,Manon,I don't know.,,,,,,,1,,,wx_00638
+wx_00639,14:29,Matthew,I'm going to leave it.,,,,,,,1,,,wx_00639;wx_00640;wx_00641
+wx_00642,14:30,Manon,Okay. Skip.,,,,,,,1,,,wx_00642
+wx_00643,14:31,VIdeep,Okay. Skip.,,,,,,,1,,,wx_00643
+wx_00644,14:32,Manon,It fails.,,,,,,,1,,,wx_00644
+wx_00645,14:34,Manon,Reset.,,,,,,,1,,,wx_00645
+wx_00646,14:35,Jack,So now we flip. Yeah.,,,,,,,1,,,wx_00646
+wx_00647,14:36,Manon,From...,,,,,,,1,,,wx_00647
+wx_00648,14:43,Manon,The top card there,,,,,,,1,,,wx_00648
+wx_00649,14:44,Mariah,But I don't... Okay. There were definitely two side by side. So the next one should be safe.,,,,,,,1,,,wx_00649;wx_00650;wx_00651
+wx_00652,14:49,Manon,Okay.,,,,,,,1,,,wx_00652
+wx_00653,14:49,Matthew,"That's going to be crazy when You guys find out, I'm actually a liberal.",1,,,,,,,,,wx_00653;wx_00654
+wx_00655,14:52,Manon,Skip.,,,,,,,1,,,wx_00655
+wx_00656,14:54,VIdeep,Skip.,,,,,,,1,,,wx_00656
+wx_00657,14:55,Manon,It fails.,,,,,,,1,,,wx_00657
+wx_00658,14:57,Manon,Moves on. President.,,,,,,,1,,,wx_00658;wx_00659
+wx_00660,15:01,Matthew,"I'm waiting for someone to, like, do something.",,,,,,,1,,,wx_00660
+wx_00661,15:04,Matthew,"Oh, yeah. Someone's going to stop. Like, someone can't just keep saying no.",,,,1,,,,,,wx_00661;wx_00662;wx_00663;wx_00664
+wx_00665,15:08,VIdeep,Skip.,,,,,,,1,,,wx_00665
+wx_00666,15:09,Ethan,"Just skip the formality. We're all about skipping, right?",,,,,,,1,,,wx_00666;wx_00667;wx_00668
+wx_00669,15:11,VIdeep,"No. But, like, we try to make sure that we...",,,,,,,1,,,wx_00669
+manual_f6f87a2a-c656-4dde-a3dd-f07f22c36cd2,15:12,Jack,But she's gonna be the next presdident,,,,,,,1,,,manual_f6f87a2a-c656-4dde-a3dd-f07f22c36cd2
+wx_00670,15:13,VIdeep,We know who the... Someone's got to...,,,,,,1,,,,wx_00670
+wx_00671,15:14,Jack,"So if it's fascist, she gets to kill somebody.",,,,,,,1,,,wx_00671;wx_00672;wx_00673
+wx_00675,15:17,Matthew,Yeah. That's true.,,,,,,,1,,,wx_00675;wx_00676
+wx_00677,15:18,VIdeep,And then let's... And then this is...,,,,,,,1,,,wx_00677
+wx_00678,15:20,Jack,That's it. We all vote no?,,,,1,,,,,,wx_00678;wx_00679
+wx_00680,15:22,VIdeep,Yeah. We all vote no.,,,,1,,,,,,wx_00680;wx_00681;wx_00682
+wx_00683,15:22,Jack,That's it.,,,,,,,1,,,wx_00683;wx_00684
+wx_00685,15:24,Manon,And you flip it over.,,,,,,,1,,,wx_00685;wx_00686
+wx_00687,15:26,VIdeep,"Oh, we win.",,,,,,,1,,,wx_00687
+wx_00688,15:27,Jack,It was you two?,,,,,,,1,,,wx_00688

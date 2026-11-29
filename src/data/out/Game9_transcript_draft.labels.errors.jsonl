@@ -20,3 +20,8 @@
 {"session_id": "Game9", "turn_id": "wx_00681", "error": "CFA: span not found in turn: 'We all vote no'"}
 {"session_id": "Game9", "turn_id": "wx_00684", "error": "CFA: span not found in turn: 'it. We all vote no?'"}
 {"session_id": "Game9", "turn_id": "wx_00078", "error": "ID: span not found in turn: '49% now'"}
+{"session_id": "Game9", "turn_id": "wx_00271", "error": "ACC: span not found in turn: 'Yeah. you need more information about me.'"}
+{"session_id": "Game9", "turn_id": "wx_00317", "error": "EVI: span not found in turn: 'Yeah. Oh, like on the deck? Yeah.'"}
+{"session_id": "Game9", "turn_id": "wx_00351", "error": "ACC: span not found in turn: \"I don't trust the mouth of a fascist.\""}
+{"session_id": "Game9", "turn_id": "wx_00489", "error": "DEF: span not found in turn: \"You can't speak right now\""}
+{"session_id": "Game9", "turn_id": "wx_00577", "error": "CFA: span not found in turn: \"Let's do this. Let's do a.\""}

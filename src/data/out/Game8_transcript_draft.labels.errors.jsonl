@@ -11,3 +11,9 @@
 {"session_id": "Game8", "turn_id": "wx_00670", "error": "INT: span not found in turn: 'why would we trust Videep Like why would we blindly Trust Videep anyways'; DEF: span not found in turn: 'that would be'"}
 {"session_id": "Game8", "turn_id": "wx_00041", "error": "DEF: span not found in turn: 'like two games ago I was Liberal'"}
 {"session_id": "Game8", "turn_id": "wx_00403", "error": "EVI: span not found in turn: 'all of these are fascist cards.'"}
+{"session_id": "Game8", "turn_id": "wx_00041", "error": "DEF: span not found in turn: 'like two games ago I was Liberal'"}
+{"session_id": "Game8", "turn_id": "wx_00189", "error": "CFA: span not found in turn: 'Yeah. Can I get Chancellor?'"}
+{"session_id": "Game8", "turn_id": "manual_03a8abb9-4800-4993-9972-023da9c6d7c5", "error": "ACC: span not found in turn: 'You just said! now its bad.'"}
+{"session_id": "Game8", "turn_id": "wx_00351", "error": "INT: span not found in turn: 'have been chancellor'"}
+{"session_id": "Game8", "turn_id": "wx_00403", "error": "EVI: span not found in turn: \"Yeah. it's very likely that there's, like, all of these are fascist cards.\""}
+{"session_id": "Game8", "turn_id": "wx_00523", "error": "ACC: span not found in turn: \"I'd be surprised if those three were all fascist.\""}

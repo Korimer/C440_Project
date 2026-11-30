@@ -50,4 +50,4 @@ python -m compare_annotations
 usage: python -m compare_annotations [-h] [--names NAME_A NAME_B] [--out OUT] file_a file_b
 
 
-Co-Authored-By: 
+[Co-Authored-By: ](https://github.com/Korimer/C440_Project)

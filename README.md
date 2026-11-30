@@ -49,5 +49,9 @@ usage: python -m results [-h] [--rater NAME=CSV] [--agent NAME=CSV] [--labels JS
 python -m compare_annotations
 usage: python -m compare_annotations [-h] [--names NAME_A NAME_B] [--out OUT] file_a file_b
 
+## Results (Game 8, preliminary)
+
+Human–human α ranged from 0.05 (EVI) to 0.57 (ID). See the report for full tables.
+
 
 [Co-Authored-By: ](https://github.com/Korimer/C440_Project)
